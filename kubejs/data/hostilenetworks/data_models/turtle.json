@@ -1,0 +1,32 @@
+{
+  "entity": "minecraft:turtle",
+  "name": {
+    "translate": "entity.minecraft.turtle",
+    "color": "#3EA141"
+  },
+  "attunement": {
+    "attunable": true,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.turtle",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:turtle_scute",
+      "count": 16
+    },
+    {
+      "id": "minecraft:turtle_egg",
+      "count": 8
+    }
+  ]
+}

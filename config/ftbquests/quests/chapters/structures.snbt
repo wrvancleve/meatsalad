@@ -1,0 +1,2017 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "structures"
+	group: "0710BABB2D188F3F"
+	icon: {
+		id: "explorerscompass:explorerscompass"
+	}
+	id: "1708A466902F8A46"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "64CB873C4EFED348"
+			rewards: [
+				{
+					id: "6B51EC8CB845370C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6FDB561E8EA2596B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "ae2:sky_stone_block"
+				}
+				id: "62B02369C999A5EF"
+				structure: "ae2:meteorite"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			id: "128BE53EC6508904"
+			rewards: [
+				{
+					id: "75EDB33036A485DF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0AB5FA2FEB15CCA5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:echo_shard"
+				}
+				id: "035CC3B8ACD1D653"
+				structure: "minecraft:ancient_city"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			id: "3108AB3ECC1E2C26"
+			rewards: [
+				{
+					id: "2B520B6267C05D99"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "65817E3587F6D517"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:netherite_upgrade_smithing_template"
+				}
+				id: "25F2D74437EB6BAB"
+				structure: "minecraft:bastion_remnant"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			id: "0E4BB8B12C8EF393"
+			rewards: [
+				{
+					id: "2691D13FA2CC182B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0FF9D17A1E28A767"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:heart_of_the_sea"
+				}
+				id: "1556A1A1491393C3"
+				structure: "minecraft:buried_treasure"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			id: "1AE2A29B8E53E92E"
+			rewards: [
+				{
+					id: "015B6EECEE4BB5B1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "23675975ED946169"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:chiseled_sandstone"
+				}
+				id: "09A3BF4144AF7D58"
+				structure: "betterdeserttemples:desert_temple"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			id: "2C0832C1245469E9"
+			rewards: [
+				{
+					id: "11EA5FA03E58D98A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4FA20191843D1EED"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:elytra"
+				}
+				id: "21C7139259A88080"
+				structure: "minecraft:end_city"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "48D3E71856D99BF7"
+			rewards: [
+				{
+					id: "43FF58D98DC7C779"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6CD4820C2E57B34B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "3FB380708F255A49"
+				structure: "betterfortresses:fortress"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			id: "3E10D6961F226A70"
+			rewards: [
+				{
+					id: "26560EAFB5EA8D94"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "022A85917FF875F4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:brewing_stand"
+				}
+				id: "66326EF9FFC2DC10"
+				structure: "minecraft:igloo"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			id: "13A823509EAF5B77"
+			rewards: [
+				{
+					id: "1B21EA841D8F0056"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1135709EDDF3B040"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:mossy_stone_bricks"
+				}
+				id: "604F355EE0D65704"
+				structure: "betterjungletemples:jungle_temple"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			id: "04A2791C6CAC5C04"
+			rewards: [
+				{
+					id: "61A0CF8452AA4B07"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "13D03F576AEE30C7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:totem_of_undying"
+				}
+				id: "1133ACF4BB2B782F"
+				structure: "minecraft:mansion"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			id: "5F3A982257E5C917"
+			rewards: [
+				{
+					id: "0112DCDC3991DDE6"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5E694A5308306CFB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:wet_sponge"
+				}
+				id: "5985BC886F20256F"
+				structure: "betteroceanmonuments:ocean_monument"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			id: "2151CA7E5AC7578A"
+			rewards: [
+				{
+					id: "38E2FC6657049F42"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2E337A4109DA9D32"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:chest_minecart"
+				}
+				id: "70A35C0C93AF1F52"
+				structure: "#bettermineshafts:better_mineshafts"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			id: "212F53A573634553"
+			rewards: [
+				{
+					id: "66103125F1EFDA6E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "54837CD0BE5D314D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:bone_block"
+				}
+				id: "4F5AA3F8CB1FBF5B"
+				structure: "minecraft:nether_fossil"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			id: "04258E45FBE558F7"
+			rewards: [
+				{
+					id: "1950A19AC901C295"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "00E19CE61E4E476A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:sniffer_egg"
+				}
+				id: "1994A3EBA4068EF4"
+				structure: "#minecraft:ocean_ruin"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			id: "69100D03D170A908"
+			rewards: [
+				{
+					id: "1B19433587AD9994"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5446F3896727A99D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:crying_obsidian"
+				}
+				id: "5B14B7BC1005677A"
+				structure: "#minecraft:ruined_portal"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "4E78D4962F969531"
+			rewards: [
+				{
+					id: "538431833B74A37C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7CAB5BFA525E0680"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:dark_oak_trapdoor"
+				}
+				id: "4437E607B45FEC70"
+				structure: "#minecraft:shipwreck"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			id: "4BDAFDBC9D791612"
+			rewards: [
+				{
+					id: "26CA333FADB4AE9F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "706865E1DED46AB4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:ender_eye"
+				}
+				id: "1DA69DA47AFE884E"
+				structure: "betterstrongholds:stronghold"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "5CF000D5B3CD289F"
+			rewards: [
+				{
+					id: "218B83F330DFC547"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1AE282DCD8571E4C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:cauldron"
+				}
+				id: "7C53E8BB5A6624AB"
+				structure: "betterwitchhuts:witch_hut"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			id: "1AF8A0CE30251E8C"
+			rewards: [
+				{
+					id: "0EE5248449A7CF56"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "31C2B1475B74432C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:music_disc_relic"
+				}
+				id: "049A4FC6D5C96791"
+				structure: "minecraft:trail_ruins"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "43DA5B24E800EEF8"
+			rewards: [
+				{
+					id: "0238CB81C5760234"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4517F543E4C135CF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:trial_key"
+				}
+				id: "02537C4DDC125C2A"
+				structure: "minecraft:trial_chambers"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			id: "3870335F4FFD951A"
+			rewards: [
+				{
+					id: "390BB5BB2227E592"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63638217B14F72C0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:emerald"
+				}
+				id: "60B41CADF3C741F9"
+				structure: "#ctov:village"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			id: "613B47BB54094D2C"
+			rewards: [
+				{
+					id: "4DB917A804B49D25"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7B018A817265D139"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:crossbow"
+				}
+				id: "1CA1500C335D5D5E"
+				structure: "#ctov:pillager_outpost"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			id: "24392AFF608808FA"
+			rewards: [
+				{
+					id: "5EAA5F7F59E2C3AC"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0DAA8D273A8A050B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "allthemodium:piglich_heart"
+				}
+				id: "6D954FC50DD5D950"
+				structure: "allthemodium:ancient_pyramid"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "5D57120DD48E38FD"
+			rewards: [
+				{
+					id: "55EFD754341507E0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6B16A3A75C213F19"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "allthemodium:ancient_stone_bricks"
+				}
+				id: "3CBE348DA5260FB4"
+				structure: "allthemodium:dungeon"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "2C68BEFBEB806768"
+			rewards: [
+				{
+					id: "69774829DE7926ED"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "48C094B00065DDE3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:gold_block"
+				}
+				id: "176169DB706B82F2"
+				structure: "allthemodium:piglin_village"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "6D63058E92F77FDE"
+			rewards: [
+				{
+					id: "606CFC0E50F0EF53"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "22B5E85AA62D0EDC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					components: {
+						"apotheosis:gem": "apotheosis:core/ballast"
+						"apotheosis:purity": "cracked"
+					}
+					id: "apotheosis:gem"
+				}
+				id: "7F878C7ABF92A33A"
+				structure: "#apotheosis:tower"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			id: "1CC1462106088883"
+			rewards: [
+				{
+					id: "7F64042D14EEE03F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "67416CCD32E49E23"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:crimson_hyphae"
+				}
+				id: "425E165A0D4979AD"
+				structure: "hearths:crimson_tower"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "468EFDFA22A61F8B"
+			rewards: [
+				{
+					id: "0142D2C40EB29F02"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1A4F9BF3FF7058C8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:warped_hyphae"
+				}
+				id: "27CBCEC774B0AD7D"
+				structure: "hearths:warped_tower"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			id: "52E9A3BD70426428"
+			rewards: [
+				{
+					id: "4D13720E38469B6A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "25959E28C59D09B7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:gilded_blackstone"
+				}
+				id: "46AAA43CF5D9CB77"
+				structure: "mes:astral_meteorite"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "701480F2507FBC85"
+			rewards: [
+				{
+					id: "29C0B85A6A49749C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6DCFF62375C3DCEA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:spire_armor_trim_smithing_template"
+				}
+				id: "2E9D1F30F84CFF66"
+				structure: "mes:enderkeep_courtyard"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "05B79DEF4DAB2644"
+			rewards: [
+				{
+					id: "616996980A4321B7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4D2F81D623411593"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:magenta_stained_glass"
+				}
+				id: "3D00AD9BB4A0D978"
+				structure: "mes:enderwatch_tower"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "7EF082DD85577E15"
+			rewards: [
+				{
+					id: "3ADB686A03D5B081"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6795C84D32927A78"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:polished_blackstone"
+				}
+				id: "14B40D3B69E25131"
+				structure: "mes:monolith"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			id: "44E7B18EEEF87D1B"
+			rewards: [
+				{
+					id: "671B5C0CA95AA42A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7766A3CE9F1B97E9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:candle"
+				}
+				id: "617A2EDD62BADAFC"
+				structure: "mes:mystical_archway"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			id: "4BE0CC893A633765"
+			rewards: [
+				{
+					id: "51460628C2E50510"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2243E40658997296"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:phantom_membrane"
+				}
+				id: "6463FEB31D6CB2D7"
+				structure: "mes:phantom_citadel"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			id: "2DF27C0507F33710"
+			rewards: [
+				{
+					id: "64E4FF80DC0540DF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "036A363C3AC7148C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:end_rod"
+				}
+				id: "7B6A9A18481EAEDD"
+				structure: "mes:starlight_voyager"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			id: "46F9A5119574843E"
+			rewards: [
+				{
+					id: "50C844A616871188"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "39A5E9E52B1B9945"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:spyglass"
+				}
+				id: "7797C46B3A8D5BBD"
+				structure: "#mes:mega_ship"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			id: "50871B582F95B577"
+			rewards: [
+				{
+					id: "3DF26AE81D83F4D2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6633CCAB71405CD2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:cobbled_deepslate"
+				}
+				id: "7ED713DFA0A60DA9"
+				structure: "#mes:mega_ship_crashed"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			id: "0D14EA7971CF85E8"
+			rewards: [
+				{
+					id: "153598DA4000D618"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "105EA2312594BF0A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "legendary_monsters:cloud_rod"
+				}
+				id: "110058A020A0F3FD"
+				structure: "legendary_monsters:cloudy_temple"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			id: "16C94CF2EFE94BA8"
+			rewards: [
+				{
+					id: "5FA52971DD6342AC"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "69942055C738D054"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "legendary_monsters:somber_key"
+				}
+				id: "14092BCA750D23DD"
+				structure: "legendary_monsters:collapsed_kingdom"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			id: "1F0A67306F53795F"
+			rewards: [
+				{
+					id: "60B7F10D5D4A86B6"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "202F082CE702698E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "legendary_monsters:eye_crystal"
+				}
+				id: "471614E87EBDBCB2"
+				structure: "legendary_monsters:space_station"
+				type: "structure"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "06F2A04430D847AF"
+			rewards: [
+				{
+					id: "37C64B3D225CE5BB"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "22E5FC2FC1B5B0A1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "irons_spellbooks:armor_pile"
+				}
+				id: "580C08FBA9B94094"
+				structure: "irons_spellbooks:ancient_battleground"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "1A37714EB978BECE"
+			rewards: [
+				{
+					id: "404D91C8D29A4196"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "59B8039A4D81F86A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "irons_spellbooks:bone_key"
+				}
+				id: "67776B57909DDC1A"
+				structure: "irons_spellbooks:catacombs"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			id: "59A2B9944F79E371"
+			rewards: [
+				{
+					id: "603DDAE37B5DB8E4"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "740A2C2ED78061EF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "irons_spellbooks:cinderous_soulcaller"
+				}
+				id: "606D925C1D1098EB"
+				structure: "irons_spellbooks:citadel"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			id: "4436235BAB3ADF17"
+			rewards: [
+				{
+					id: "1EE291E11DCFD545"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1AA9164AF25905A4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					components: {
+						"irons_spellbooks:spell_container": {
+							data: [
+								{
+									id: "irons_spellbooks:fang_strike"
+									index: 0
+									level: 6
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:fang_ward"
+									index: 1
+									level: 4
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:summon_vex"
+									index: 2
+									level: 4
+									locked: 1b
+								}
+							]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+					id: "irons_spellbooks:evoker_spell_book"
+				}
+				id: "733CAA4309FF6351"
+				structure: "irons_spellbooks:evoker_fort"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			id: "67E8E446857A0A86"
+			rewards: [
+				{
+					id: "0C916CFD9984DF10"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "339F750E215EB7BE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "irons_spellbooks:ice_spider_egg"
+				}
+				id: "16FF09DFD3991180"
+				structure: "irons_spellbooks:ice_spider_den"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			id: "289356E8E71BFD83"
+			rewards: [
+				{
+					id: "4D17341AD7940953"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7273BDF23B3CEA28"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "irons_spellbooks:permafrost_shard"
+				}
+				id: "72A89D85FF2A58EF"
+				structure: "irons_spellbooks:impaled_icebreaker"
+				type: "structure"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "407CBDA1975164EA"
+			rewards: [
+				{
+					id: "1C6AAB0E58337848"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4343B7C7D875A8E5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "irons_spellbooks:netherward_tincture"
+				}
+				id: "5A76F729E06A779C"
+				structure: "irons_spellbooks:mangrove_hut"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			id: "785B49AB5C0BA8C8"
+			rewards: [
+				{
+					id: "5FC237D39595C987"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "05957D7CAEE42665"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "irons_spellbooks:frozen_bone"
+				}
+				id: "018D92D3158B338D"
+				structure: "irons_spellbooks:mountain_tower"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "2B9CEA9D48A3A834"
+			rewards: [
+				{
+					id: "411A708FB778E3A4"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2FAC137E1677A23B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:magma_cream"
+				}
+				id: "504C6304E6EE3710"
+				structure: "irons_spellbooks:pyromancer_tower"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "62440D1B37A422F1"
+			rewards: [
+				{
+					id: "752F33F167D81DCF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "349660EFEBBD65FA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:ominous_trial_key"
+				}
+				id: "7392A59AD2082C65"
+				structure: "hellish_trials:nether_trial"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			id: "317C738730AD9000"
+			rewards: [
+				{
+					id: "19085167D68B8434"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "499E5F96654C3A15"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:heavy_core"
+				}
+				id: "625FAB2E22E8B71A"
+				structure: "notenoughtrials:vertical_trial_chambers"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			id: "2A41ACE994B7C565"
+			rewards: [
+				{
+					id: "02463179C6EB4DED"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "71ADD6A9E186FC4A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:chiseled_stone_bricks"
+				}
+				id: "6952F15772DC14A1"
+				structure: "dungeoncrawl:dungeon"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			id: "5D8A5127EBB52EDA"
+			rewards: [
+				{
+					id: "430E2291A9370AA4"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0C4D3E0D4E6E7B7C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:draugr_head"
+				}
+				id: "086188FACD87E826"
+				structure: "cataclysm:abandoned_spire"
+				type: "structure"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "599A1A6C66ABC094"
+			rewards: [
+				{
+					id: "023F4BE02994711C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2B409A79B71072AC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:berserker_soul_amulet"
+				}
+				id: "145E3988E1C724D6"
+				structure: "cataclysm:abandoned_temple"
+				type: "structure"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "29075507A6DB105C"
+			rewards: [
+				{
+					id: "54A40C0FB849BD1A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2CF28A55117347B1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:black_steel_targe"
+				}
+				id: "52446748E422EAF7"
+				structure: "cataclysm:abandoned_village"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "31ED0F373DE16EB4"
+			rewards: [
+				{
+					id: "2DE7EDEF2E25AEE7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "11360CB362E4A51D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:storm_eye"
+				}
+				id: "4284568144642708"
+				structure: "cataclysm:acropolis"
+				type: "structure"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			id: "30B2A0CC22214DE6"
+			rewards: [
+				{
+					id: "34A697B1F3753BC1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4A3100636A1C528F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:blessed_amethyst_crab_meat"
+				}
+				id: "57F200AF2A5604DA"
+				structure: "cataclysm:amethyst_nest"
+				type: "structure"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "6B40B5245750BCA7"
+			rewards: [
+				{
+					id: "0AC38E279EB396FE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0FFF79F03E9AD54A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:mech_eye"
+				}
+				id: "5C1350310A05860F"
+				structure: "cataclysm:ancient_factory"
+				type: "structure"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "5425256A0838B4EC"
+			rewards: [
+				{
+					id: "5073F430E372DA9D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4829E312CD4FE47B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:flame_eye"
+				}
+				id: "3546242B77A00235"
+				structure: "cataclysm:burning_arena"
+				type: "structure"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "52DC65E60F76F277"
+			rewards: [
+				{
+					id: "50F33896CCC266E4"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6BA81E2A8C436A80"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:desert_eye"
+				}
+				id: "2E17D151E5CEEBEA"
+				structure: "cataclysm:cursed_pyramid"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			id: "16BAD4127AD81FC1"
+			rewards: [
+				{
+					id: "31B7206F935CD0BC"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "35FA17431FD0F1D3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:vitality_ankh"
+				}
+				id: "7B9C11161BC1884D"
+				structure: "cataclysm:desert_occupied_village"
+				type: "structure"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "52B6CCB79D4CFDDC"
+			rewards: [
+				{
+					id: "4CA1CA0297FFAB34"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5D267E77D23DE5A8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:koboleton_bone"
+				}
+				id: "61995AB1E35E211C"
+				structure: "cataclysm:desert_site"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "55C1AC560918002C"
+			rewards: [
+				{
+					id: "5FF422BB34420AD4"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "111700C5CB9B9BD1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:unbreakable_skull"
+				}
+				id: "77AB4DAA26A6437D"
+				structure: "cataclysm:desert_temple"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			id: "2C2118C44B4D6975"
+			rewards: [
+				{
+					id: "35FDF97950421DB1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "15D8E669BD054D63"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:cursed_eye"
+				}
+				id: "5CA371E2EE101E8A"
+				structure: "cataclysm:frosted_prison"
+				type: "structure"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			id: "02B28FFE94A0CF40"
+			rewards: [
+				{
+					id: "640C0683C06A15A9"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "421F5AB920B78BBC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:void_eye"
+				}
+				id: "37F3E07766F0CA4F"
+				structure: "cataclysm:ruined_citadel"
+				type: "structure"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "77F27AA1037F30C7"
+			rewards: [
+				{
+					id: "4BAABFD44945DC11"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "46702E3E838FC398"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:monstrous_eye"
+				}
+				id: "678A546FFCA6244B"
+				structure: "cataclysm:soul_black_smith"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			id: "56D7DB793A1E2F05"
+			rewards: [
+				{
+					id: "795BBD0676C7B09D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "417684E2BFF5CD3A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cataclysm:abyss_eye"
+				}
+				id: "0A5D6BC8B637AB14"
+				structure: "cataclysm:sunken_city"
+				type: "structure"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6D63058E92F77FDE"
+				"2151CA7E5AC7578A"
+				"613B47BB54094D2C"
+				"3870335F4FFD951A"
+				"46F9A5119574843E"
+				"50871B582F95B577"
+				"04258E45FBE558F7"
+				"69100D03D170A908"
+				"4E78D4962F969531"
+				"64CB873C4EFED348"
+				"24392AFF608808FA"
+				"5D57120DD48E38FD"
+				"2C68BEFBEB806768"
+				"1AE2A29B8E53E92E"
+				"48D3E71856D99BF7"
+				"13A823509EAF5B77"
+				"5F3A982257E5C917"
+				"4BDAFDBC9D791612"
+				"5CF000D5B3CD289F"
+				"5D8A5127EBB52EDA"
+				"599A1A6C66ABC094"
+				"29075507A6DB105C"
+				"31ED0F373DE16EB4"
+				"30B2A0CC22214DE6"
+				"6B40B5245750BCA7"
+				"5425256A0838B4EC"
+				"52DC65E60F76F277"
+				"16BAD4127AD81FC1"
+				"52B6CCB79D4CFDDC"
+				"55C1AC560918002C"
+				"2C2118C44B4D6975"
+				"02B28FFE94A0CF40"
+				"77F27AA1037F30C7"
+				"56D7DB793A1E2F05"
+				"2A41ACE994B7C565"
+				"1CC1462106088883"
+				"468EFDFA22A61F8B"
+				"62440D1B37A422F1"
+				"06F2A04430D847AF"
+				"1A37714EB978BECE"
+				"59A2B9944F79E371"
+				"4436235BAB3ADF17"
+				"67E8E446857A0A86"
+				"289356E8E71BFD83"
+				"407CBDA1975164EA"
+				"785B49AB5C0BA8C8"
+				"2B9CEA9D48A3A834"
+				"0D14EA7971CF85E8"
+				"16C94CF2EFE94BA8"
+				"1F0A67306F53795F"
+				"317C738730AD9000"
+				"52E9A3BD70426428"
+				"701480F2507FBC85"
+				"05B79DEF4DAB2644"
+				"7EF082DD85577E15"
+				"44E7B18EEEF87D1B"
+				"4BE0CC893A633765"
+				"2DF27C0507F33710"
+				"128BE53EC6508904"
+				"3108AB3ECC1E2C26"
+				"0E4BB8B12C8EF393"
+				"2C0832C1245469E9"
+				"3E10D6961F226A70"
+				"04A2791C6CAC5C04"
+				"212F53A573634553"
+				"1AF8A0CE30251E8C"
+				"43DA5B24E800EEF8"
+			]
+			id: "26958E96928C3CA1"
+			rewards: [
+				{
+					count: 128
+					id: "08D0D71441A5D78C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5301F818DCF6788F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "octagon"
+			size: 3.0d
+			tasks: [{
+				id: "428B71E2CCC5E847"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

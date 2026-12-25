@@ -1,0 +1,13 @@
+{
+  "group": "MeatSalad",
+  "display_name": {
+    "text": "Cloud Golem Treasure Bag"
+  },
+  "loot_table": "meatsalad:bags/cloud_golem",
+  "rarity": "rare",
+  "bag_color": "#FFB4E2F6",
+  "bag_overlay_color": "#FFE4F7FF",
+  "bag_string_color": "#FFFFFFFF",
+  "drops_from_groups": [],
+  "visible": true
+}

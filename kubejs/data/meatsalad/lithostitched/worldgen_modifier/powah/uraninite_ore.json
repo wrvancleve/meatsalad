@@ -1,0 +1,10 @@
+{
+  "type": "lithostitched:remove_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "powah:uraninite_ore",
+    "powah:uraninite_ore_dense",
+    "powah:uraninite_ore_poor"
+  ],
+  "step": "underground_ores"
+}

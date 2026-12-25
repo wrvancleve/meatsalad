@@ -1,6 +1,6 @@
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "mes:ruined_pillar",
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "mes:ruined_pillar",
   "structures": [
     "mes:ruined_pillar"
   ]

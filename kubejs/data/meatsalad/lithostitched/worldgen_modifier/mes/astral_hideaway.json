@@ -1,6 +1,6 @@
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "mes:astral_hideaway",
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "mes:astral_hideaway",
   "structures": [
     "mes:astral_hideaway"
   ]

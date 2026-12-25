@@ -1,0 +1,29 @@
+{
+    "type": "apotheosis:attribute",
+    "attribute": "minecraft:generic.knockback_resistance",
+    "categories": [
+        "apotheosis:shield"
+    ],
+    "definition": {
+        "affix_type": "stat",
+        "exclusive_set": [],
+        "weights": {
+            "weight": 25
+        }
+    },
+    "operation": "add_value",
+    "values": {
+        "ancientreforging:ancient": {
+            "min": 0.31,
+            "max": 0.40
+        },
+        "ancientreforging:celestial": {
+            "min": 0.40,
+            "max": 0.46
+        },
+        "ancientreforging:empyrean": {
+            "min": 0.5,
+            "max": 0.7
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+  "placement": {
+    "type": "yungsapi:enhanced_random_spread",
+    "salt": 94251327,
+    "separation": 12,
+    "spacing": 34,
+    "enhanced_exclusion_zone": {
+      "other_set": "#minecraft:trial_chambers_avoid",
+      "chunk_count": 10
+    }
+  },
+  "structures": [
+    {
+      "structure": "minecraft:trial_chambers",
+      "weight": 1
+    },
+    {
+      "structure": "notenoughtrials:vertical_trial_chambers",
+      "weight": 10
+    }
+  ]
+}

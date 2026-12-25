@@ -1,0 +1,2192 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "biomes"
+	group: "0710BABB2D188F3F"
+	icon: {
+		id: "naturescompass:naturescompass"
+	}
+	id: "29D4F4CFB3AE0443"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "00C1182ADFB0ED2A"
+			rewards: [
+				{
+					id: "6B5B0D7FB29C58AE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "71C6ABD32E6DC1F0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:badlands"
+				icon: {
+					id: "minecraft:red_sand"
+				}
+				id: "08C46F50BCEB5F85"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			id: "372CEC28CC512C12"
+			rewards: [
+				{
+					id: "7F41FA5DCBE05484"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "176CCAC8BDC14EA7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:bamboo_jungle"
+				icon: {
+					id: "minecraft:bamboo"
+				}
+				id: "511BD8C50A287789"
+				type: "biome"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			id: "6343BCBF06A33384"
+			rewards: [
+				{
+					id: "1830AB46727C10A7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63F50803B474CF43"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:beach"
+				icon: {
+					id: "minecraft:sand"
+				}
+				id: "194E2384AB9AB1BB"
+				type: "biome"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			id: "365504DBBE8B4C18"
+			rewards: [
+				{
+					id: "0DC0E4887304422E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "400275E4D775AD6B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:birch_forest"
+				icon: {
+					id: "minecraft:birch_log"
+				}
+				id: "56E06288AF76C28A"
+				type: "biome"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			id: "3CB6C43038CF1FFA"
+			rewards: [
+				{
+					id: "42B88CFEEBC6FA6A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "290F238642687CEF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:cherry_grove"
+				icon: {
+					id: "minecraft:pink_petals"
+				}
+				id: "3247C5AC3B8C61B5"
+				type: "biome"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			id: "4DCB94EC31226BFD"
+			rewards: [
+				{
+					id: "085ADE21A6EEFD21"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7CB4B6733288D055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:dark_forest"
+				icon: {
+					id: "minecraft:dark_oak_log"
+				}
+				id: "6872B162BDCC73F3"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			id: "49A26A9B3278D6CD"
+			rewards: [
+				{
+					id: "4A39A58031EB25FE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7B3F94B40D407DC0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:deep_dark"
+				icon: {
+					id: "minecraft:sculk_shrieker"
+				}
+				id: "0A2980B76488DADE"
+				type: "biome"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			id: "548C5B8326073B43"
+			rewards: [
+				{
+					id: "6F809F6050F2F78F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "686C0D4774049CE9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:desert"
+				icon: {
+					id: "minecraft:cactus"
+				}
+				id: "565F3EE765F9693B"
+				type: "biome"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			id: "0807F9E3C370B820"
+			rewards: [
+				{
+					id: "3B26DBE91D2704A1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3D807F08C3270F8B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:dripstone_caves"
+				icon: {
+					id: "minecraft:pointed_dripstone"
+				}
+				id: "3F29BF64AE19B0AC"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			id: "17038E5A315A1727"
+			rewards: [
+				{
+					id: "09AB23C01D086E85"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "71EC0867FE9F1E36"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:eroded_badlands"
+				icon: {
+					id: "minecraft:gold_ore"
+				}
+				id: "12FD1711EEF88F05"
+				type: "biome"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			id: "694D0D66B66E190A"
+			rewards: [
+				{
+					id: "12FF814EDBB0BB68"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0C73175DBD602EBE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:flower_forest"
+				icon: {
+					id: "minecraft:allium"
+				}
+				id: "4396B12E9950A596"
+				type: "biome"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "3A773071982D525F"
+			rewards: [
+				{
+					id: "16CA3A662883B0CE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7031EAAF9EEA9152"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:forest"
+				icon: {
+					id: "minecraft:oak_log"
+				}
+				id: "0A67A472BEF4EEA9"
+				type: "biome"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			id: "59411A360B7E4F73"
+			rewards: [
+				{
+					id: "566C3C51E7F24A3A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "26644DEC30A85475"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:frozen_peaks"
+				icon: {
+					id: "minecraft:blue_ice"
+				}
+				id: "0D9501283DF48CD8"
+				type: "biome"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "6767AC56AB448A5C"
+			rewards: [
+				{
+					id: "4CF745A09A8E26AB"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "16654AF6DDBAA1AC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:grove"
+				icon: {
+					id: "minecraft:powder_snow_bucket"
+				}
+				id: "584AE36C2A499283"
+				type: "biome"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			id: "5FAF9AB32D7E5696"
+			rewards: [
+				{
+					id: "4F23E1A3B9F4B5F7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "31BA61825D5E030B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:ice_spikes"
+				icon: {
+					id: "minecraft:packed_ice"
+				}
+				id: "7D3E6AAF3C532EC6"
+				type: "biome"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			id: "2595484334BAC195"
+			rewards: [
+				{
+					id: "49D7EEFCFBE51462"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2E5D42E5F6337CB0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:jagged_peaks"
+				icon: {
+					id: "minecraft:emerald_ore"
+				}
+				id: "1E0C870FCB535B28"
+				type: "biome"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			id: "446DFAD85C35F93E"
+			rewards: [
+				{
+					id: "5470C6BE76A8AAFB"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4C8C00DB64302AA7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:jungle"
+				icon: {
+					id: "minecraft:cocoa_beans"
+				}
+				id: "3A25C0A54785ACCB"
+				type: "biome"
+			}]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			id: "402482FF6A1D1056"
+			rewards: [
+				{
+					id: "07031E9BF5679029"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3DB0A156FC1F371E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:lush_caves"
+				icon: {
+					id: "minecraft:spore_blossom"
+				}
+				id: "5746B6C9C7DAA821"
+				type: "biome"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			id: "6743634E7CBEF195"
+			rewards: [
+				{
+					id: "2450134FB000D4FC"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4B8D72ED87847A54"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:mangrove_swamp"
+				icon: {
+					id: "minecraft:mangrove_roots"
+				}
+				id: "45E166994F46466A"
+				type: "biome"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			id: "7850F45FD599F872"
+			rewards: [
+				{
+					id: "769CDDC4E595CDBD"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3FD1C6139AB54B41"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:meadow"
+				icon: {
+					id: "minecraft:bee_nest"
+				}
+				id: "577963C74A9E8FBA"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			id: "58305FE4062CAE02"
+			rewards: [
+				{
+					id: "6747132BDFB8AFDD"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2865068A05E9C266"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:mushroom_fields"
+				icon: {
+					id: "minecraft:mycelium"
+				}
+				id: "7FA60EA0E75CFF40"
+				type: "biome"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			id: "683658BA98B90E5D"
+			rewards: [
+				{
+					id: "61FB586D735BEF91"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "500E5B81F071FC09"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:old_growth_birch_forest"
+				icon: {
+					id: "minecraft:suspicious_gravel"
+				}
+				id: "3D6F5237D4419FAC"
+				type: "biome"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			id: "76BC76396EC1E518"
+			rewards: [
+				{
+					id: "4E61769854B93264"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2483BE9F1DA312BE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:old_growth_pine_taiga"
+				icon: {
+					id: "minecraft:podzol"
+				}
+				id: "2730E7ABF5F7F042"
+				type: "biome"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			id: "49EFCF99C77631B5"
+			rewards: [
+				{
+					id: "0AC2D253550F1FBF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3ABBEFA25865179E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:old_growth_spruce_taiga"
+				icon: {
+					id: "minecraft:mossy_cobblestone"
+				}
+				id: "3C4A2835B6A6AF28"
+				type: "biome"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "375B3B6E88A9F092"
+			rewards: [
+				{
+					id: "506C76991D642BDF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "471E28DA88A1471F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:plains"
+				icon: {
+					id: "minecraft:dandelion"
+				}
+				id: "19B1BBA4CA9F97B1"
+				type: "biome"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			id: "47358DDA8D50E4FD"
+			rewards: [
+				{
+					id: "2F9B281D683DF0F5"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3D23538D528A0E61"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:savanna"
+				icon: {
+					id: "minecraft:acacia_log"
+				}
+				id: "4981F384C936863F"
+				type: "biome"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			id: "233B0D92012BFDCC"
+			rewards: [
+				{
+					id: "3F81D8438BF72D2D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5CF70BFD44C99612"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:savanna_plateau"
+				icon: {
+					id: "minecraft:coarse_dirt"
+				}
+				id: "67332D0DB9964965"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "1E8376935D96E9F3"
+			rewards: [
+				{
+					id: "6E8F1C1006F1D0CA"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "12535DD2AEAEBB45"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:snowy_beach"
+				icon: {
+					id: "minecraft:turtle_scute"
+				}
+				id: "75758310C9A7B6F3"
+				type: "biome"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			id: "5CFC16F59F452F73"
+			rewards: [
+				{
+					id: "0CD833EA4CD69961"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7DAFF1D9D713364E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:snowy_plains"
+				icon: {
+					id: "minecraft:snow_block"
+				}
+				id: "7FA5C7F7259A5E5A"
+				type: "biome"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "13CFE6211D078769"
+			rewards: [
+				{
+					id: "3D7C8540D6BFFE69"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3F721FA0130594B4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:snowy_slopes"
+				icon: {
+					components: {
+						"minecraft:instrument": "minecraft:ponder_goat_horn"
+					}
+					id: "minecraft:goat_horn"
+				}
+				id: "6995E5B8FAB06AD0"
+				type: "biome"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			id: "7BAA3350B5A005DB"
+			rewards: [
+				{
+					id: "3A7E4C18A976C3D2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5FA9B20036131CBB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:snowy_taiga"
+				icon: {
+					id: "minecraft:birch_log"
+				}
+				id: "1BDEB56E07B6D1EE"
+				type: "biome"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			id: "42FA4EE718E14CFD"
+			rewards: [
+				{
+					id: "20CB7D75A71C899B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5696799E92E997FA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:sparse_jungle"
+				icon: {
+					id: "minecraft:melon"
+				}
+				id: "5379EF31BA14245D"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			id: "245964972507ED98"
+			rewards: [
+				{
+					id: "3C9EF2B7FD32847E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "337A407B2830D5B6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:stony_peaks"
+				icon: {
+					id: "minecraft:calcite"
+				}
+				id: "7A4BD39E3460C035"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			id: "4FB3CBCED768D29B"
+			rewards: [
+				{
+					id: "6A0BF6B0D226DDC6"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2AE0F4471944B8F6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:stony_shore"
+				icon: {
+					id: "minecraft:stone"
+				}
+				id: "0CC6BDD95B0B6FAF"
+				type: "biome"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			id: "5C73843FD131E300"
+			rewards: [
+				{
+					id: "5963DAE5A6A6F9F7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6B615EF28422670A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:sunflower_plains"
+				icon: {
+					id: "minecraft:sunflower"
+				}
+				id: "606CB78D7FF1B800"
+				type: "biome"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			id: "18BDC0E0A2D77C44"
+			rewards: [
+				{
+					id: "32D06DCAE69C80C9"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2A0934036574875F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:swamp"
+				icon: {
+					id: "minecraft:blue_orchid"
+				}
+				id: "0C321B4280C02B59"
+				type: "biome"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			id: "41897488DD2E480A"
+			rewards: [
+				{
+					id: "46F615670D6788A0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "69C863B236917131"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:taiga"
+				icon: {
+					id: "minecraft:sweet_berries"
+				}
+				id: "44BE719E1F88A102"
+				type: "biome"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			id: "6CB4BB6F7604A719"
+			rewards: [
+				{
+					id: "0BE9FF3201A62623"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "34F5C1518D870078"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:warm_ocean"
+				icon: {
+					id: "minecraft:sea_pickle"
+				}
+				id: "39FC011D5D3EB749"
+				type: "biome"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "00155136BBA11A79"
+			rewards: [
+				{
+					id: "1BC918667B50F94E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "181640B270569BD8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:windswept_forest"
+				icon: {
+					id: "minecraft:wind_charge"
+				}
+				id: "5E99F1C522B3FD7E"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "67DE4544FE3C2ABE"
+			rewards: [
+				{
+					id: "51FCF7663165464F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7665DAD41EE84E39"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:windswept_gravelly_hills"
+				icon: {
+					id: "minecraft:gravel"
+				}
+				id: "79EA4DD3A10718E2"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "19B64C70CCBE1AA2"
+			rewards: [
+				{
+					id: "014E7DB514ED8438"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3E1020E1D0C02FCF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:windswept_hills"
+				icon: {
+					id: "minecraft:infested_stone"
+				}
+				id: "22E3D83719753ED1"
+				type: "biome"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "1B1573F8D564DC27"
+			rewards: [
+				{
+					id: "69B6D5331AA25774"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "62DAD18D34C2B25A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:windswept_savanna"
+				icon: {
+					id: "minecraft:armadillo_scute"
+				}
+				id: "7DF4F07BD8CAD4C8"
+				type: "biome"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "5E5501C51B3CE7EF"
+			rewards: [
+				{
+					id: "0BB3F0B497025CD6"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4D510E7E73A195D5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:wooded_badlands"
+				icon: {
+					id: "minecraft:terracotta"
+				}
+				id: "36DC95525E8D1872"
+				type: "biome"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "6990ED0548F98C9C"
+			rewards: [
+				{
+					id: "199A58AAAA0DC73D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "18F80029AC557AE8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:cold_ocean"
+				icon: {
+					id: "minecraft:cod_bucket"
+				}
+				id: "0670EB16B78CAA20"
+				type: "biome"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			id: "6955D9DF469036A4"
+			rewards: [
+				{
+					id: "2D6D9A3B6E86D128"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "06A6FCDFAA2E1B95"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:deep_cold_ocean"
+				icon: {
+					id: "minecraft:prismarine_shard"
+				}
+				id: "7347BF1997320204"
+				type: "biome"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			id: "129FF7EDEDE245C1"
+			rewards: [
+				{
+					id: "090F87C4100F5D53"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "226334E6D9BD6455"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:deep_frozen_ocean"
+				icon: {
+					id: "minecraft:nautilus_shell"
+				}
+				id: "23AEF8AD55F77C18"
+				type: "biome"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			id: "5A852FA618EE7403"
+			rewards: [
+				{
+					id: "1067E0915AE32248"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "704DB55A948288C3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:deep_lukewarm_ocean"
+				icon: {
+					id: "minecraft:brain_coral_block"
+				}
+				id: "2696FEDED5BCB16A"
+				type: "biome"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			id: "75C366DB9C0FAAB3"
+			rewards: [
+				{
+					id: "17934D9D18096550"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "23008D2C525A9BC8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:deep_ocean"
+				icon: {
+					id: "minecraft:heart_of_the_sea"
+				}
+				id: "1CA0196C7A874E15"
+				type: "biome"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			id: "3BE551A87680B176"
+			rewards: [
+				{
+					id: "23D5F8F9F17A7B7C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "716CC88D1AA4AE28"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:frozen_ocean"
+				icon: {
+					id: "minecraft:salmon_bucket"
+				}
+				id: "6F5D2CA3F2427E89"
+				type: "biome"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "502CA72B91540FDB"
+			rewards: [
+				{
+					id: "0D20C95346607D61"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4AB5348AB6257E80"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:frozen_river"
+				icon: {
+					id: "minecraft:ice"
+				}
+				id: "13482226A4DD31E2"
+				type: "biome"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "63BF61D82C3E117F"
+			rewards: [
+				{
+					id: "30B55D8CFB1E4166"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "751717C82D2E5CD1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:lukewarm_ocean"
+				icon: {
+					id: "minecraft:pufferfish_bucket"
+				}
+				id: "3AD3FC3787E4EE39"
+				type: "biome"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			id: "72366CE156F8ED7D"
+			rewards: [
+				{
+					id: "3E4FD4A9E45C98B2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "32C69C0D49C5DEB8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:basalt_deltas"
+				icon: {
+					id: "minecraft:basalt"
+				}
+				id: "134F3CD538A283F0"
+				type: "biome"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			id: "1550455940E3F96C"
+			rewards: [
+				{
+					id: "33AFA2526F5AEF7F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "16D53CA66AE3ACDC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:crimson_forest"
+				icon: {
+					id: "minecraft:crimson_stem"
+				}
+				id: "142A4CA987EE6BBC"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "378868AD402FB6DA"
+			rewards: [
+				{
+					id: "60674C6989B8606B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7D5DD8F63AB4F3AB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:end_barrens"
+				icon: {
+					id: "minecraft:popped_chorus_fruit"
+				}
+				id: "11A27EDEF5C5046D"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "6A3105600B615768"
+			rewards: [
+				{
+					id: "6E50A1AE4508C98E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "59429CC182FBCC19"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:end_highlands"
+				icon: {
+					id: "minecraft:chorus_fruit"
+				}
+				id: "22FE64B564BE4AA3"
+				type: "biome"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "1D292241E0C4BCE8"
+			rewards: [
+				{
+					id: "0D6F9C17991C5045"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4FF3DC87993D3F62"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:end_midlands"
+				icon: {
+					id: "minecraft:purpur_block"
+				}
+				id: "70BD913A336A23E8"
+				type: "biome"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "096E523C36B89F05"
+			rewards: [
+				{
+					id: "3E677C9CDA89310B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "602F8087FD7DB5B7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:nether_wastes"
+				icon: {
+					id: "minecraft:nether_quartz_ore"
+				}
+				id: "779A12703572CC1B"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "7C867C3D8BD5ECE8"
+			rewards: [
+				{
+					id: "4EDA8C97E7BE4F56"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2647C081AEED4D3F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:soul_sand_valley"
+				icon: {
+					id: "minecraft:soul_sand"
+				}
+				id: "3F1A5A6DF2E7F0AA"
+				type: "biome"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			id: "5FC533721374D49F"
+			rewards: [
+				{
+					id: "0E05B3EA75036204"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5FA3A704CFB031B0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:the_end"
+				icon: {
+					id: "minecraft:dragon_egg"
+				}
+				id: "1A4E5A0C8C9EE9D9"
+				type: "biome"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "42F2C37C031A994D"
+			rewards: [
+				{
+					id: "25AD9E8DBC9C8AFF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6027354E3B63E2BA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:small_end_islands"
+				icon: {
+					id: "minecraft:ender_pearl"
+				}
+				id: "4F051EC4FF147D71"
+				type: "biome"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			id: "7C087DBA08EC1121"
+			rewards: [
+				{
+					id: "38C3A91FEAE45B33"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7C31C67E3DA54F91"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:warped_forest"
+				icon: {
+					id: "minecraft:warped_stem"
+				}
+				id: "747A3FB005035169"
+				type: "biome"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "00234268B3A42E1E"
+			rewards: [
+				{
+					id: "6B80773E1EB1307E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3C22E53C1B8E3A63"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:ocean"
+				icon: {
+					id: "minecraft:kelp"
+				}
+				id: "5D870B30B0318414"
+				type: "biome"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			id: "0265648FD9B0DE33"
+			rewards: [
+				{
+					id: "1AC3C6510542C2D8"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1886E80CC02654D5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:river"
+				icon: {
+					id: "minecraft:clay"
+				}
+				id: "3B78FC0888CF55FC"
+				type: "biome"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "7BB8681BF8B55888"
+			rewards: [
+				{
+					id: "2FD5968D50466C5F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7447E813614EB0E8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "nullscape:crystal_peaks"
+				icon: {
+					id: "minecraft:amethyst_block"
+				}
+				id: "6A99B62274F158C0"
+				type: "biome"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "7E69FE4C3E536C1A"
+			rewards: [
+				{
+					id: "70F91F754FD3B329"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "34AB267CE5C8A94F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "nullscape:shadowlands"
+				icon: {
+					id: "minecraft:dead_brain_coral_block"
+				}
+				id: "5C6076636267A8AE"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "1D8E1BB0E0DD5C77"
+			rewards: [
+				{
+					id: "497CFBB25F1C6FE7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6DA95F575BAEAA79"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "nullscape:void_barrens"
+				icon: {
+					id: "minecraft:blackstone"
+				}
+				id: "3C6A8975A234017A"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "23E48829C7D55230"
+			rewards: [
+				{
+					id: "49BAC6784CAE844B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "102B19618DE17D8C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "quark:glimmering_weald"
+				icon: {
+					id: "quark:glow_shroom_block"
+				}
+				id: "623825A6E178DD81"
+				type: "biome"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "06F097DEEBF8DE76"
+			rewards: [
+				{
+					id: "113725E38EDFFB84"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7C3CA251B625996E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "allthemodium:the_other"
+				icon: {
+					id: "allthemodium:piglich_heart"
+				}
+				id: "5B97632EA63CCF4A"
+				type: "biome"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "15FC21355140229D"
+			rewards: [
+				{
+					id: "18DB7054BCF424F7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "313A3A83CE482950"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "allthemodium:basalt_deltas"
+				icon: {
+					id: "minecraft:magma_block"
+				}
+				id: "299D373E7F0F35D3"
+				type: "biome"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			id: "7196154EA219D376"
+			rewards: [
+				{
+					id: "37266E3A72C7AC5A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0AEF0E5684B2D8CA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "allthemodium:crimson_forest"
+				icon: {
+					id: "minecraft:shroomlight"
+				}
+				id: "7389C395AFC16FF3"
+				type: "biome"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			id: "1FDE86B23845AEB4"
+			rewards: [
+				{
+					id: "2E60D9018C539466"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5A47290B6AFCB770"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "allthemodium:desert"
+				icon: {
+					id: "minecraft:sandstone"
+				}
+				id: "5DAA1CDADE067765"
+				type: "biome"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "4FA3B145F1494E04"
+			rewards: [
+				{
+					id: "27EDDA37FF356B8C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "01562421D05EC8A3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "allthemodium:desert_hills"
+				icon: {
+					id: "allthemodium:other_vibranium_ore"
+				}
+				id: "001837A053EE8AC5"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "2AA244C80989A9BA"
+			rewards: [
+				{
+					id: "0EF67D9274B4A275"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7BB6E6B663E76806"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "allthemodium:soul_sand_valley"
+				icon: {
+					id: "minecraft:soul_soil"
+				}
+				id: "1D1449456962496B"
+				type: "biome"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "73FB230C4E647170"
+			rewards: [
+				{
+					id: "69F337F093AB2BB5"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6D3BCDD73DEF9738"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "allthemodium:warped_forest"
+				icon: {
+					id: "minecraft:warped_wart_block"
+				}
+				id: "1F7998888242A8A8"
+				type: "biome"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"15FC21355140229D"
+				"7196154EA219D376"
+				"1FDE86B23845AEB4"
+				"4FA3B145F1494E04"
+				"2AA244C80989A9BA"
+				"06F097DEEBF8DE76"
+				"73FB230C4E647170"
+				"00C1182ADFB0ED2A"
+				"372CEC28CC512C12"
+				"72366CE156F8ED7D"
+				"6343BCBF06A33384"
+				"365504DBBE8B4C18"
+				"3CB6C43038CF1FFA"
+				"6990ED0548F98C9C"
+				"1550455940E3F96C"
+				"4DCB94EC31226BFD"
+				"6955D9DF469036A4"
+				"49A26A9B3278D6CD"
+				"129FF7EDEDE245C1"
+				"5A852FA618EE7403"
+				"75C366DB9C0FAAB3"
+				"548C5B8326073B43"
+				"0807F9E3C370B820"
+				"378868AD402FB6DA"
+				"6A3105600B615768"
+				"1D292241E0C4BCE8"
+				"17038E5A315A1727"
+				"694D0D66B66E190A"
+				"3A773071982D525F"
+				"3BE551A87680B176"
+				"59411A360B7E4F73"
+				"502CA72B91540FDB"
+				"6767AC56AB448A5C"
+				"5FAF9AB32D7E5696"
+				"2595484334BAC195"
+				"446DFAD85C35F93E"
+				"63BF61D82C3E117F"
+				"402482FF6A1D1056"
+				"6743634E7CBEF195"
+				"7850F45FD599F872"
+				"58305FE4062CAE02"
+				"096E523C36B89F05"
+				"00234268B3A42E1E"
+				"683658BA98B90E5D"
+				"76BC76396EC1E518"
+				"49EFCF99C77631B5"
+				"375B3B6E88A9F092"
+				"0265648FD9B0DE33"
+				"47358DDA8D50E4FD"
+				"233B0D92012BFDCC"
+				"42F2C37C031A994D"
+				"1E8376935D96E9F3"
+				"13CFE6211D078769"
+				"7BAA3350B5A005DB"
+				"7C867C3D8BD5ECE8"
+				"42FA4EE718E14CFD"
+				"245964972507ED98"
+				"4FB3CBCED768D29B"
+				"5C73843FD131E300"
+				"18BDC0E0A2D77C44"
+				"41897488DD2E480A"
+				"5FC533721374D49F"
+				"6CB4BB6F7604A719"
+				"7C087DBA08EC1121"
+				"00155136BBA11A79"
+				"67DE4544FE3C2ABE"
+				"1B1573F8D564DC27"
+				"19B64C70CCBE1AA2"
+				"5E5501C51B3CE7EF"
+				"7BB8681BF8B55888"
+				"7E69FE4C3E536C1A"
+				"1D8E1BB0E0DD5C77"
+				"23E48829C7D55230"
+				"5CFC16F59F452F73"
+			]
+			id: "191D4877FE2FD2E1"
+			rewards: [
+				{
+					count: 128
+					id: "2C1EFBDD69A7606C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0E208CE71EE7F19A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "octagon"
+			size: 3.0d
+			tasks: [{
+				id: "26E2B43060939EB0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

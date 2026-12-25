@@ -1,0 +1,47 @@
+{
+  "entity": "minecraft:warden",
+  "name": {
+    "translate": "data_models.meatsalad.warden_augmented",
+    "color": "#05343F"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "y_offset": -0.15,
+    "scale": 0.65
+  },
+  "sim_cost": 2560,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.warden",
+  "fabricator_drops": [
+    {
+      "id": "apothic_enchanting:warden_tendril",
+      "optional": true,
+      "count": 2
+    },
+    {
+      "id": "minecraft:echo_shard",
+      "count": 6
+    },
+    {
+      "id": "minecraft:sculk_catalyst",
+      "count": 3
+    },
+    {
+      "optional": true,
+      "id": "bhc:yellow_heart",
+      "count": 2
+    }
+  ]
+}

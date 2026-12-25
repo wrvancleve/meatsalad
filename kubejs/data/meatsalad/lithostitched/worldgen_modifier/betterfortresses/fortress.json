@@ -1,6 +1,6 @@
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "betterfortresses:fortress",
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "betterfortresses:fortress",
   "structures": [
     "betterfortresses:fortress"
   ]

@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Otherside Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/otherside",
+  "loot_table": "meatsalad:bags/otherside",
   "rarity": "rare",
-  "bagColor": "#012A39",
-  "bagOverlayColor": "#1699AB",
-  "bagStringColor": "#0F1026",
-  "dropsFromGroups": []
+  "bag_color": "#FF012A39",
+  "bag_overlay_color": "#FF1699AB",
+  "bag_string_color": "#FF0F1026",
+  "drops_from_groups": [],
+  "visible": true
 }

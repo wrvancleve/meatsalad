@@ -1,0 +1,37 @@
+{
+  "entity": "minecraft:creeper",
+  "name": {
+    "translate": "data_models.meatsalad.creeper_augmented",
+    "color": "#70DC5D"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.creeper",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:gunpowder",
+      "count": 48
+    },
+    {
+      "id": "minecraft:creeper_head",
+      "count": 6
+    },
+    {
+      "optional": true,
+      "id": "irons_spellbooks:lightning_bottle",
+      "count": 6
+    }
+  ]
+}

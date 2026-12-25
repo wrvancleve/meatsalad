@@ -1,0 +1,3225 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "monster_hunter"
+	group: "0710BABB2D188F3F"
+	icon: {
+		id: "minecraft:zombie_head"
+	}
+	id: "23EE46D8EA65331C"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4CF6ED36EB260AE2"
+			rewards: [
+				{
+					id: "6F5E05CAD501EB05"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "51D6217884C54A5C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "allthemodium:piglich"
+				icon: {
+					id: "allthemodium:piglich_heart"
+				}
+				id: "488A193DC9337B3D"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			id: "53B0930676852586"
+			rewards: [
+				{
+					id: "0B0B18ACCC0F7DD2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5EB86D8A49BC259C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				icon: {
+					id: "minecraft:wet_sponge"
+				}
+				id: "1D9642702CF64FFB"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "65A294655464D962"
+			rewards: [
+				{
+					id: "5439E7BF53238D0B"
+					item: {
+						count: 1
+						id: "allthemodium:allthemodium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3E11BD225EAB96BC"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6E8D02305D2CAFB4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:warden"
+				icon: {
+					id: "minecraft:sculk_shrieker"
+				}
+				id: "487456429DEE2FF4"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.0d
+			y: 1.0d
+		}
+		{
+			id: "4229ED0A74B7CFFD"
+			rewards: [
+				{
+					id: "53562A426785115F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5EF99118ED15EEF6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:ender_golem"
+				icon: {
+					id: "cataclysm:void_core"
+				}
+				id: "371FA0AFDED8ECB2"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			id: "20CDF0E23E002C81"
+			rewards: [
+				{
+					id: "1862D0A766B68DA8"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2A3A507223FB0648"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:ignited_revenant"
+				icon: {
+					id: "cataclysm:burning_ashes"
+				}
+				id: "0BEEDFC4F73F4D59"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			id: "5FCFCE695F91E9A6"
+			rewards: [
+				{
+					id: "5E7AD519EBC468B2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4023DA9683506988"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:the_prowler"
+				icon: {
+					components: {
+						"cataclysm:laser_gatling": 0b
+					}
+					id: "cataclysm:laser_gatling"
+				}
+				id: "1FDC55FA8937BDEE"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			id: "4BBDCDE592BC2685"
+			rewards: [
+				{
+					id: "45FEA1BE297DAE4D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "21EC267D45FB67FC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:kobolediator"
+				icon: {
+					id: "cataclysm:kobolediator_skull"
+				}
+				id: "763F6D71CBA42A89"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "752FF8086948428A"
+			rewards: [
+				{
+					id: "69A7A63951F0FD6E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "31589911BCEA7340"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:wadjet"
+				icon: {
+					id: "cataclysm:ancient_metal_ingot"
+				}
+				id: "5ADCFEB5A0B7BA07"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			id: "4989C5E90959C32C"
+			rewards: [
+				{
+					id: "5B2862879BF5AE85"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3EABF8EB0782BE41"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:amethyst_crab"
+				icon: {
+					id: "cataclysm:amethyst_crab_shell"
+				}
+				id: "3235B065C926FF4B"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.5d
+			y: 3.0d
+		}
+		{
+			id: "6BB1F8758F810A07"
+			rewards: [
+				{
+					id: "51948939C7A9FCAE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "69B15B18AB052B8F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:coralssus"
+				icon: {
+					id: "cataclysm:crystallized_coral"
+				}
+				id: "60FDDBD7B4E08ED2"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			id: "3E41466AEE803CF0"
+			rewards: [
+				{
+					id: "44EBE30E0A45166F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "44213CDC22C85A30"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:aptrgangr"
+				icon: {
+					id: "cataclysm:black_steel_ingot"
+				}
+				id: "4B0DC74A4211A2B1"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			id: "00A3FF55694E642E"
+			rewards: [
+				{
+					id: "2F159F89A12CE8ED"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "17AD99880AC84363"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:clawdian"
+				icon: {
+					id: "cataclysm:chitin_claw"
+				}
+				id: "40F1C8590E998724"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "33C447EEF74B2C28"
+			rewards: [
+				{
+					id: "7F48B08B7F303374"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4CD854894B3BC605"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:piglin_brute"
+				icon: {
+					id: "minecraft:gilded_blackstone"
+				}
+				id: "002103FC80044D16"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			id: "6390A02F0016D3C0"
+			rewards: [
+				{
+					id: "7C42B19226204297"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "478107EABCC80E54"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ravager"
+				icon: {
+					id: "minecraft:saddle"
+				}
+				id: "364D3429D8C77354"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: 1.0d
+		}
+		{
+			id: "105F53827B461276"
+			rewards: [
+				{
+					id: "2AA3141B6E2E74E2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5CBCD616B80F2AC3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:blaze"
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "52201F07A326DE24"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: -3.0d
+		}
+		{
+			id: "33CD81F3B26A6419"
+			rewards: [
+				{
+					id: "5A09C618CB74F7B7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5046EB34F3E4575C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:bogged"
+				icon: {
+					id: "minecraft:brown_mushroom"
+				}
+				id: "4088731C4BFB6A7E"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			id: "4C2895343FA48FD8"
+			rewards: [
+				{
+					id: "563D8606D7B62C23"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0CAB61692E809955"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:breeze"
+				icon: {
+					id: "minecraft:breeze_rod"
+				}
+				id: "7DC0165F8B7BCE82"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			id: "2A5A1EE7DA1D622C"
+			rewards: [
+				{
+					id: "6FE6F4D5C9BA0410"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6D4BC6C9C9A43DD9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:cave_spider"
+				icon: {
+					id: "minecraft:cobweb"
+				}
+				id: "767CBE82FAE1E90E"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			id: "5946481C4D4DF429"
+			rewards: [
+				{
+					id: "30D402B909C8CBF3"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "081CA11F86C7D53A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:creeper"
+				icon: {
+					id: "minecraft:gunpowder"
+				}
+				id: "435B9445AFF0330C"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			id: "4C6D99662F6E1648"
+			rewards: [
+				{
+					id: "5935997FAEE0A36E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2063593636EE9680"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:drowned"
+				icon: {
+					id: "minecraft:trident"
+				}
+				id: "3FC2361D53699720"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			id: "5C4062150BF387E2"
+			rewards: [
+				{
+					id: "193BB86665FE679F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "54EAC60C364AC5A5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:enderman"
+				icon: {
+					id: "minecraft:ender_pearl"
+				}
+				id: "269918955A1BF463"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "492959D0F9CF089C"
+			rewards: [
+				{
+					id: "6D7F8B6823D9D0BD"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2D006ED987DB12DF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:endermite"
+				icon: {
+					id: "minecraft:chorus_fruit"
+				}
+				id: "7DBE384B2381537B"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			id: "4F548EDAFED2B7A4"
+			rewards: [
+				{
+					id: "5098A51281C607D3"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2298B567B04E8FC7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:evoker"
+				icon: {
+					id: "minecraft:totem_of_undying"
+				}
+				id: "021861F59027DFE6"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			id: "33EC7D5E7450C655"
+			rewards: [
+				{
+					id: "57AD30C5508AC6F8"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0C98D6DB2FE10C3D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ghast"
+				icon: {
+					id: "minecraft:ghast_tear"
+				}
+				id: "29109A9848193F5E"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			id: "73E37DDE552159C8"
+			rewards: [
+				{
+					id: "66F952178BEE5E9C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1171BE1455B7D192"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:guardian"
+				icon: {
+					id: "minecraft:prismarine_crystals"
+				}
+				id: "6DB3BAA14FFB7DCC"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			id: "7BE97C0F6BE92CD9"
+			rewards: [
+				{
+					id: "7B0D1B8AA3AEB3A7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1411D32681D3AFDF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:hoglin"
+				icon: {
+					id: "irons_spellbooks:hogskin"
+				}
+				id: "56D22CEE4D1ACBE2"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			id: "4AE3EC06F3299013"
+			rewards: [
+				{
+					id: "42D99B7FDE92C310"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "094A356966DF1D13"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:husk"
+				icon: {
+					id: "minecraft:sand"
+				}
+				id: "633F6889A4B97782"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			id: "7CA3B869C6FCA38A"
+			rewards: [
+				{
+					id: "117C5EBB0D6E59F7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "320B81A2B7EC001B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:illusioner"
+				icon: {
+					id: "minecraft:bow"
+				}
+				id: "62B6534D78AC7374"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			id: "67571F6DD1ABB9D0"
+			rewards: [
+				{
+					id: "183AD364CE216461"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3A8BBD4410895426"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:magma_cube"
+				icon: {
+					id: "minecraft:magma_cream"
+				}
+				id: "6DA6176EC75EAE03"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			id: "10B0DFAA54A7003D"
+			rewards: [
+				{
+					id: "7E9F808D3B43E8EE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "01B4DAFB4048523C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:phantom"
+				icon: {
+					id: "minecraft:phantom_membrane"
+				}
+				id: "537A8C07BF13DA3F"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			id: "714283896E91CE4B"
+			rewards: [
+				{
+					id: "4D4E6376F7EE8EC2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "373F408929D16592"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:piglin"
+				icon: {
+					id: "minecraft:gold_ingot"
+				}
+				id: "0446AD5522F9B4ED"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			id: "515D1686E4D7DC61"
+			rewards: [
+				{
+					id: "2CA11E81A91CA623"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "763443FBA3136FFA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:pillager"
+				icon: {
+					id: "minecraft:crossbow"
+				}
+				id: "339DF891A648E84A"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			id: "4AC47873719E12DF"
+			rewards: [
+				{
+					id: "3812A1C17DE6D57E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4E20284B13B3DCFD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:shulker"
+				icon: {
+					id: "minecraft:shulker_shell"
+				}
+				id: "2A170F33F71E9AC7"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			id: "5EC4FEC474F35207"
+			rewards: [
+				{
+					id: "3BEFF6DFB9687E49"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "797C7E8AA01604D4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:silverfish"
+				icon: {
+					id: "minecraft:chiseled_stone_bricks"
+				}
+				id: "5D8E578EFBFA6C80"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			id: "009E52973BC09326"
+			rewards: [
+				{
+					id: "0FE93442A6351338"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "04834B6D7CE98FBD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:skeleton"
+				icon: {
+					id: "minecraft:bone"
+				}
+				id: "7910C3B18C847F43"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			id: "40CA833C07355594"
+			rewards: [
+				{
+					id: "392FC4D1A9783DA4"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5CA997A995EB0A31"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:skeleton_horse"
+				icon: {
+					id: "minecraft:saddle"
+				}
+				id: "1D15DBFCD4253774"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			id: "7A88FB03C724ECE5"
+			rewards: [
+				{
+					id: "7966FC41B214973A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "594144867135D9B2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:slime"
+				icon: {
+					id: "minecraft:slime_ball"
+				}
+				id: "35672881A37196C3"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			id: "7A0C08F7BD7C4153"
+			rewards: [
+				{
+					id: "2DC3DE819AF6199B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1E19A37E9FB28FBC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:spider"
+				icon: {
+					id: "minecraft:string"
+				}
+				id: "007D769CDE376478"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			id: "7D3BAD95817BB485"
+			rewards: [
+				{
+					id: "0DA2C22FB6DF50EA"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "22C253F32F6B0A50"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:stray"
+				icon: {
+					components: {
+						"minecraft:potion_contents": {
+							potion: "minecraft:mundane"
+						}
+					}
+					id: "minecraft:tipped_arrow"
+				}
+				id: "47077D6E0729EF8B"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			id: "7256A57EE9AD9837"
+			rewards: [
+				{
+					id: "1AB2A45DD7DBD2AE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "070CC41F2B418D83"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:vex"
+				icon: {
+					id: "minecraft:iron_sword"
+				}
+				id: "70B7C5ED02F889A1"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			id: "32E1C29975D16642"
+			rewards: [
+				{
+					id: "1897339B8D730956"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "000C45F9D10F12CD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:vindicator"
+				icon: {
+					id: "minecraft:iron_axe"
+				}
+				id: "431D758DEBAC4F77"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			id: "01BA9DC41EE18FA9"
+			rewards: [
+				{
+					id: "24A8EE986CBA07F7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1DCA44A7CFD55766"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:witch"
+				icon: {
+					id: "minecraft:glass_bottle"
+				}
+				id: "6A28062D0CDDE7C0"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			id: "544E7839965AB022"
+			rewards: [
+				{
+					id: "095E60379725A473"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4DE3432CB1D06E7D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				icon: {
+					id: "bhc:wither_bone"
+				}
+				id: "67B6CB53DD31BE11"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "1DC319174805A872"
+			rewards: [
+				{
+					id: "5ADDCA00863E7618"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2F653545DDB8B64C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zoglin"
+				icon: {
+					id: "minecraft:crimson_nylium"
+				}
+				id: "4AFAFEA632356596"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			id: "09E42B149E29BA61"
+			rewards: [
+				{
+					id: "305C44A57CFABCAD"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "31CC22853CCE8660"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					id: "minecraft:rotten_flesh"
+				}
+				id: "429BE6FB983F7EB1"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			id: "09B95E2A69F1C52D"
+			rewards: [
+				{
+					id: "381D5BB6DEF12B2B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "699A1B50227B08EF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie_horse"
+				icon: {
+					id: "minecraft:zombie_horse_spawn_egg"
+				}
+				id: "43A800CC0AC43810"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "5AD1B53F0406C5F3"
+			rewards: [
+				{
+					id: "269A6FF0FC077FE5"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "33E6762F405D7F3C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie_villager"
+				icon: {
+					id: "minecraft:golden_apple"
+				}
+				id: "4B378200E595E480"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "7C0D023472204193"
+			rewards: [
+				{
+					id: "0B8BBB5E7B996243"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "076EBDF0438F25F3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombified_piglin"
+				icon: {
+					id: "minecraft:golden_sword"
+				}
+				id: "1D684AC5761F2E9A"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			id: "4E408A479DFBC608"
+			rewards: [
+				{
+					id: "395867CC5D16F991"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "77B23711245258B5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:ambusher"
+				icon: {
+					id: "legendary_monsters:ancient_spike"
+				}
+				id: "01DFE5B767B9CA11"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			id: "7036D9BB8A283B7B"
+			rewards: [
+				{
+					id: "41A7D5894753B2D2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "15F4E8F64275815C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:ancient_guardian"
+				icon: {
+					id: "legendary_monsters:monstrous_anchor"
+				}
+				id: "4B4946D8E57094B7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			id: "4E6F54E397F1D221"
+			rewards: [
+				{
+					id: "0D0B2402C1E6D91C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4E51272CC59DEC47"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:citadel_keeper"
+				icon: {
+					id: "irons_spellbooks:cinder_essence"
+				}
+				id: "19BE210A1852AD60"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			id: "50E19A8CF8450050"
+			rewards: [
+				{
+					id: "44B2D89AFF593072"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "07905526F30740BA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:annihilation_pursuer"
+				icon: {
+					id: "legendary_monsters:eye_crystal"
+				}
+				id: "071F6B8CA37FF78D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			id: "334F8AF3C00AA17B"
+			rewards: [
+				{
+					id: "56CB07D867CCEFBF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "59330EE1971E9C95"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:apothecarist"
+				icon: {
+					id: "irons_spellbooks:timeless_slurry"
+				}
+				id: "11394D2085C9FD02"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			id: "3BB7AE366D3B5219"
+			rewards: [
+				{
+					id: "7AFAC8C9381C3D15"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "54141FA899BCB325"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:archevoker"
+				icon: {
+					id: "irons_spellbooks:archevoker_helmet"
+				}
+				id: "477712569688776B"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			id: "2F888597FC423257"
+			rewards: [
+				{
+					id: "7C52C432735331E4"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "59571EC161A3EC93"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:beheaded_knight"
+				icon: {
+					id: "legendary_monsters:somber_key_blade"
+				}
+				id: "47A4C1F250D965B8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			id: "7A5F79867C64CD6F"
+			rewards: [
+				{
+					id: "40EC157D06265EF1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3B414150CFA4C6F1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:endersent"
+				icon: {
+					id: "legendary_monsters:chorus_crystal"
+				}
+				id: "0435DA643FD1089A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			id: "4D6032BCFF137387"
+			rewards: [
+				{
+					id: "7DAC229F24E015B5"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2D8F53658D6315C4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:chorusling"
+				icon: {
+					id: "legendary_monsters:infected_chorus_fruit"
+				}
+				id: "21E96A4AFD69631A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "47BFF018062692DF"
+			rewards: [
+				{
+					id: "37A043F2E7EBC000"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "269E7C156A667E48"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:cindaria"
+				icon: {
+					id: "cataclysm:astrape"
+				}
+				id: "03BF239732CAEA3C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			id: "460F19AC7C7CEF99"
+			rewards: [
+				{
+					id: "6F572387CD198B9E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5FC7ECBCADC587CB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:coral_golem"
+				icon: {
+					id: "cataclysm:crystallized_coral_fragments"
+				}
+				id: "192953333410B06F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "54F51963E6016FD1"
+			rewards: [
+				{
+					id: "549C43FC5E5663F5"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "08FD7F7BAC69F4BD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:cryomancer"
+				icon: {
+					components: {
+						"irons_spellbooks:spell_container": {
+							data: [ ]
+							maxSpells: 1
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+					id: "irons_spellbooks:cryomancer_chestplate"
+				}
+				id: "707910425515386E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "7A0689B29E8EA21B"
+			rewards: [
+				{
+					id: "3011ECC046A78426"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5D2788773448ECF3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:cultist"
+				icon: {
+					id: "irons_spellbooks:blood_vial"
+				}
+				id: "1866827A19E2DB2A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			id: "451E8A091C1509D7"
+			rewards: [
+				{
+					id: "1D41A979E5DFFCAB"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0BF7498813255B80"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:deepling"
+				icon: {
+					id: "cataclysm:coral_spear"
+				}
+				id: "610CC2FAB43B3308"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			id: "78B076E73D34F67D"
+			rewards: [
+				{
+					id: "0E9AB2EF49DD1C8F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "408955D96BD8333E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:deepling_angler"
+				icon: {
+					id: "cataclysm:lionfish"
+				}
+				id: "1EA0F9E8E071CAF0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "294B6198DB461844"
+			rewards: [
+				{
+					id: "60651F6F6EE29C0B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2CA6A0C6068226CB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:deepling_brute"
+				icon: {
+					id: "cataclysm:coral_bardiche"
+				}
+				id: "02B7D35937F9290A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			id: "5704840469FCE00A"
+			rewards: [
+				{
+					id: "7FAD06091EA1B682"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "058E331D8B238139"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:deepling_priest"
+				icon: {
+					id: "cataclysm:athame"
+				}
+				id: "2888829B84567C0D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "282EE8128CDE80C1"
+			rewards: [
+				{
+					id: "3BB21CA31D9D5FA6"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "15DBB752AC195CD6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:deepling_warlock"
+				icon: {
+					id: "cataclysm:abyssal_sacrifice"
+				}
+				id: "289E6892A84EB157"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			id: "33530753C11582D8"
+			rewards: [
+				{
+					id: "77BE43FED682BD8D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "73C9C7B8F390E9C4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:draugr"
+				icon: {
+					id: "cataclysm:black_steel_nugget"
+				}
+				id: "21C809E230BBC629"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			id: "13D06A26BCBD3956"
+			rewards: [
+				{
+					id: "4EF52025C6CEAA19"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "65E4217CF82849BA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:drowned_host"
+				icon: {
+					id: "minecraft:seagrass"
+				}
+				id: "187D315637F8095F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			id: "0A822078C1A6D420"
+			rewards: [
+				{
+					id: "68F41E00C638E62F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0474207F9DD9217D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:elite_draugr"
+				icon: {
+					id: "cataclysm:black_steel_axe"
+				}
+				id: "27D026B41D0AAB6F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			id: "68AAC5BF1E3155A3"
+			rewards: [
+				{
+					id: "47B3FA06CDED30D0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "14ECA02EE7EA6EEC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:endermaptera"
+				icon: {
+					id: "cataclysm:void_jaw"
+				}
+				id: "50D6BF2329975525"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			id: "145FC93988946FBF"
+			rewards: [
+				{
+					id: "5DE05D2562590FB0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0A6518904FCC8A3D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:flame_drifter"
+				icon: {
+					id: "legendary_monsters:eye_of_annihilation"
+				}
+				id: "1B0256F1A44BB04A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			id: "2B2A767D5CC7BC02"
+			rewards: [
+				{
+					id: "7D9200F838D3603F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "59263A8FBB88F960"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:flameborn_guard"
+				icon: {
+					id: "legendary_monsters:enderitium_gem"
+				}
+				id: "7A15EDB08A8D65EA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			id: "6392822C5BA8C318"
+			rewards: [
+				{
+					id: "2AE4C995640E0DB1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "293CAC48082BC427"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:flameborn_warrior"
+				icon: {
+					id: "legendary_monsters:enderitium_ingot"
+				}
+				id: "2A4D0C893B417F86"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "3F3E1F04AD358782"
+			rewards: [
+				{
+					id: "1B6B211DD073DE14"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "47C17A50B7F866EF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "quark:forgotten"
+				icon: {
+					id: "quark:forgotten_hat"
+				}
+				id: "60A1AC2BC5237C90"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "407020DBBD27787A"
+			rewards: [
+				{
+					id: "13A39E2BBB3B058D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "40BCB6AC37D70922"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:fractured"
+				icon: {
+					id: "minecraft:soul_sand"
+				}
+				id: "11EA5B9F600BB676"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "4E6AE582551E6A66"
+			rewards: [
+				{
+					id: "71A6C3E7DF72D749"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4C0A0B3A703B430E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:fractured_apostle"
+				icon: {
+					id: "minecraft:paper"
+				}
+				id: "6DC63A2DDF943738"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "1FB5D441E703332C"
+			rewards: [
+				{
+					id: "61E4372B4E971AA9"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "228DD159F57A4C4B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:frostbitten_golem"
+				icon: {
+					id: "legendary_monsters:frozen_rune"
+				}
+				id: "0E2957CD2B0B924B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "0BA01FE0E0AB1F5C"
+			rewards: [
+				{
+					id: "7B4298F2B0325F02"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "41AC07C5BEDA06F5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:haunted_guard"
+				icon: {
+					id: "legendary_monsters:golden_halbert"
+				}
+				id: "1B96440A7448E484"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			id: "3F3E1FD944D3D3C3"
+			rewards: [
+				{
+					id: "6BA4CB359C88C3E5"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7E4F97CC9600C5D0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:haunted_knight"
+				icon: {
+					id: "legendary_monsters:knights_sword"
+				}
+				id: "53941405E547BA84"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "3CDA918F03FE3267"
+			rewards: [
+				{
+					id: "611C637AB4E28CCB"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5EE17D26FDDC01DB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:hippocamtus"
+				icon: {
+					id: "cataclysm:azure_sea_shield"
+				}
+				id: "003554617B0C1A62"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			id: "23D2A4192E52B888"
+			rewards: [
+				{
+					id: "6716D26DFDD9F33F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "108F131A4EEB9741"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:hovering_hurricane"
+				icon: {
+					id: "legendary_monsters:wand_of_clouds"
+				}
+				id: "751A69435BE43CBA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			id: "45EE75860F44468E"
+			rewards: [
+				{
+					id: "38A7BD493DD1F770"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "55DBB46AD3967CA1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:ice_spider"
+				icon: {
+					id: "irons_spellbooks:icy_fang"
+				}
+				id: "1755C762F0E5CDEF"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			id: "62C3599BC46E12B5"
+			rewards: [
+				{
+					id: "56C32B2633914BEF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "096D505ACC71C6E9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:ignited_berserker"
+				icon: {
+					id: "cataclysm:dying_ember"
+				}
+				id: "5D9642F46D025D3F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "6A019D3E7C7F452A"
+			rewards: [
+				{
+					id: "5F7313DC715EDCB2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "40F663D9E460E5E7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:koboleton"
+				icon: {
+					id: "cataclysm:koboleton_bone"
+				}
+				id: "116CE8BDBE0B2911"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			id: "7058FE657FDE84A8"
+			rewards: [
+				{
+					id: "11661133B49B4A50"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5F0E2C5374D074D8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:lava_eater"
+				icon: {
+					id: "legendary_monsters:fiery_jaw"
+				}
+				id: "614B3A75DECB236F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			id: "52EFA40CF0FEF5FC"
+			rewards: [
+				{
+					id: "380B9EC0F16310BF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "60CDD9A096C5B862"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:lionfish"
+				icon: {
+					id: "minecraft:tropical_fish"
+				}
+				id: "625AC03DBB5EED82"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			id: "63D19DF2B145B3CE"
+			rewards: [
+				{
+					id: "640AD054D2860111"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "65612B1340073F4D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:magehunter_vindicator"
+				icon: {
+					id: "irons_spellbooks:magehunter"
+				}
+				id: "717DE758917CB142"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "490A0366ECEC6714"
+			rewards: [
+				{
+					id: "6FB1ADDACE6EFFB2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "59754B8C2C71C107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:mossy_golem"
+				icon: {
+					id: "legendary_monsters:totem_of_moss"
+				}
+				id: "4B44DFE87B9F7442"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			id: "03F695F46C2B4915"
+			rewards: [
+				{
+					id: "218CA6C203FD78BE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5A53B1D1BA413045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:mutant_creeper"
+				icon: {
+					id: "mutantmonsters:creeper_shard"
+				}
+				id: "0400B6E75A75C989"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "1D58B05EA3C2370B"
+			rewards: [
+				{
+					id: "4EC8A84B37899A36"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5EFEB5A05D4EA153"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:mutant_enderman"
+				icon: {
+					id: "mutantmonsters:endersoul_hand"
+				}
+				id: "465D49483F66D23D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "459B59A3D7B96832"
+			rewards: [
+				{
+					id: "2984D802B53DD5BB"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "355BB4F8EBD0F6C6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:mutant_skeleton"
+				icon: {
+					id: "mutantmonsters:mutant_skeleton_rib_cage"
+				}
+				id: "33499E664E85AA6B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "75E62722898E3FCA"
+			rewards: [
+				{
+					id: "09A0370A015497A1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "65CFDCB0158DB40E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				icon: {
+					id: "mutantmonsters:hulk_hammer"
+				}
+				id: "269926DF21FDCF5D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			id: "43F13D48A36553BA"
+			rewards: [
+				{
+					id: "3DFC762BB3D45AD8"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "11CF918BBA367A75"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:necromancer"
+				icon: {
+					components: {
+						"irons_spellbooks:affinity_data": {
+							bonuses: {
+								"irons_spellbooks:raise_dead": 2
+							}
+						}
+						"irons_spellbooks:spell_container": {
+							data: [
+								{
+									id: "irons_spellbooks:blood_slash"
+									index: 0
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:blood_step"
+									index: 1
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:ray_of_siphoning"
+									index: 2
+									level: 5
+									locked: 1b
+								}
+								{
+									id: "irons_spellbooks:blaze_storm"
+									index: 3
+									level: 5
+									locked: 1b
+								}
+							]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+					id: "irons_spellbooks:necronomicon_spell_book"
+				}
+				id: "047D59BE96070316"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "162FC00260DDE4E9"
+			rewards: [
+				{
+					id: "4153BC0E0C06B64C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "14726FB029E7FA35"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:overgrown_colossus"
+				icon: {
+					id: "legendary_monsters:nature_crystal"
+				}
+				id: "6FA9CA54EA4F4A7A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			id: "18BF44E46993094C"
+			rewards: [
+				{
+					id: "3F696A2A514F347B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "76A9B1F069E368D0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:priest"
+				icon: {
+					id: "irons_spellbooks:divine_pearl"
+				}
+				id: "21F24C726E4B122A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "4AC49C33FF1555CF"
+			rewards: [
+				{
+					id: "214C9D251EB5299C"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0BB89F1E4C57209E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:pyromancer"
+				icon: {
+					id: "irons_spellbooks:fire_rune"
+				}
+				id: "51693A163178E7E1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			id: "2E96204E2FAAE8EC"
+			rewards: [
+				{
+					id: "5127E79F9B6A0039"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "19288D3A4C0706DC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:royal_draugr"
+				icon: {
+					id: "cataclysm:black_steel_sword"
+				}
+				id: "13F33A6BE134845A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "1F7F9855C6A28622"
+			rewards: [
+				{
+					id: "3A19CD068D111F49"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "38F8FD4072606564"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:shulker_mimic"
+				icon: {
+					id: "legendary_monsters:large_shulker_shell"
+				}
+				id: "1E71038A6BE0A5C1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			id: "6BE693AB4341A148"
+			rewards: [
+				{
+					id: "453A0D6785F35F1A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "473CA62397EE44BB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:skeletosaurus"
+				icon: {
+					id: "legendary_monsters:dinosaur_bone"
+				}
+				id: "29BC307F8EF9A1E2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "04109CF9BE78046E"
+			rewards: [
+				{
+					id: "3DB36AACB263F5EF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4AF75D4C2773C12D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:symbiocto"
+				icon: {
+					id: "minecraft:ink_sac"
+				}
+				id: "3B1405FBADB7C61B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "1329990481D297AC"
+			rewards: [
+				{
+					id: "02EC72C6EAC2FA92"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "417F8D273E71C7FC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "cataclysm:urchinkin"
+				icon: {
+					id: "minecraft:sea_pickle"
+				}
+				id: "2D6AD5E24D1A67A8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "0AA49713CA24387C"
+			rewards: [
+				{
+					id: "0AE748703037138F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2C443C68431939AE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:warped_fungussus"
+				icon: {
+					id: "legendary_monsters:warped_mushroom_cap_part"
+				}
+				id: "069E9FC8C064CBE0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			id: "09A49A4F0978E4F0"
+			rewards: [
+				{
+					id: "71577279DDD2F4AD"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "34D5869C24E89031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "legendary_monsters:withered_abomination"
+				icon: {
+					id: "legendary_monsters:withered_scythe"
+				}
+				id: "7310ED2C967D3E2A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			id: "3040CE8580C47FE6"
+			rewards: [
+				{
+					id: "2701F668C099A193"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "20F647494D0522F2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "quark:wraith"
+				icon: {
+					id: "quark:soul_bead"
+				}
+				id: "1E6E3B6EA965CA60"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4E408A479DFBC608"
+				"4989C5E90959C32C"
+				"7036D9BB8A283B7B"
+				"4E6F54E397F1D221"
+				"50E19A8CF8450050"
+				"334F8AF3C00AA17B"
+				"3E41466AEE803CF0"
+				"3BB7AE366D3B5219"
+				"2F888597FC423257"
+				"105F53827B461276"
+				"33CD81F3B26A6419"
+				"4C2895343FA48FD8"
+				"2A5A1EE7DA1D622C"
+				"7A5F79867C64CD6F"
+				"4D6032BCFF137387"
+				"47BFF018062692DF"
+				"00A3FF55694E642E"
+				"460F19AC7C7CEF99"
+				"6BB1F8758F810A07"
+				"5946481C4D4DF429"
+				"54F51963E6016FD1"
+				"7A0689B29E8EA21B"
+				"451E8A091C1509D7"
+				"78B076E73D34F67D"
+				"294B6198DB461844"
+				"5704840469FCE00A"
+				"282EE8128CDE80C1"
+				"33530753C11582D8"
+				"4C6D99662F6E1648"
+				"13D06A26BCBD3956"
+				"53B0930676852586"
+				"0A822078C1A6D420"
+				"4229ED0A74B7CFFD"
+				"5C4062150BF387E2"
+				"68AAC5BF1E3155A3"
+				"492959D0F9CF089C"
+				"4F548EDAFED2B7A4"
+				"145FC93988946FBF"
+				"2B2A767D5CC7BC02"
+				"6392822C5BA8C318"
+				"3F3E1F04AD358782"
+				"407020DBBD27787A"
+				"4E6AE582551E6A66"
+				"1FB5D441E703332C"
+				"33EC7D5E7450C655"
+				"73E37DDE552159C8"
+				"0BA01FE0E0AB1F5C"
+				"3F3E1FD944D3D3C3"
+				"3CDA918F03FE3267"
+				"7BE97C0F6BE92CD9"
+				"23D2A4192E52B888"
+				"4AE3EC06F3299013"
+				"45EE75860F44468E"
+				"62C3599BC46E12B5"
+				"20CDF0E23E002C81"
+				"7CA3B869C6FCA38A"
+				"4BBDCDE592BC2685"
+				"6A019D3E7C7F452A"
+				"7058FE657FDE84A8"
+				"52EFA40CF0FEF5FC"
+				"63D19DF2B145B3CE"
+				"67571F6DD1ABB9D0"
+				"490A0366ECEC6714"
+				"1D58B05EA3C2370B"
+				"03F695F46C2B4915"
+				"459B59A3D7B96832"
+				"75E62722898E3FCA"
+				"43F13D48A36553BA"
+				"162FC00260DDE4E9"
+				"10B0DFAA54A7003D"
+				"4CF6ED36EB260AE2"
+				"33C447EEF74B2C28"
+				"714283896E91CE4B"
+				"515D1686E4D7DC61"
+				"18BF44E46993094C"
+				"4AC49C33FF1555CF"
+				"6390A02F0016D3C0"
+				"2E96204E2FAAE8EC"
+				"4AC47873719E12DF"
+				"1F7F9855C6A28622"
+				"5EC4FEC474F35207"
+				"009E52973BC09326"
+				"40CA833C07355594"
+				"6BE693AB4341A148"
+				"7A88FB03C724ECE5"
+				"7A0C08F7BD7C4153"
+				"04109CF9BE78046E"
+				"5FCFCE695F91E9A6"
+				"1329990481D297AC"
+				"7256A57EE9AD9837"
+				"32E1C29975D16642"
+				"752FF8086948428A"
+				"65A294655464D962"
+				"0AA49713CA24387C"
+				"01BA9DC41EE18FA9"
+				"544E7839965AB022"
+				"09A49A4F0978E4F0"
+				"3040CE8580C47FE6"
+				"1DC319174805A872"
+				"09E42B149E29BA61"
+				"09B95E2A69F1C52D"
+				"5AD1B53F0406C5F3"
+				"7C0D023472204193"
+				"7D3BAD95817BB485"
+			]
+			id: "41B395ECEF52B78C"
+			rewards: [
+				{
+					count: 128
+					id: "4C7A558A96F6CD22"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3D7723A7C81F0378"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "octagon"
+			size: 3.0d
+			tasks: [{
+				id: "4391FC3C6B1B2051"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,5 @@
+{
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "legendary_monsters:ancient_stronghold",
+  "structures": ["legendary_monsters:ancient_stronghold"]
+}

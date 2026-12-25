@@ -2,39 +2,192 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "bounties"
-	group: ""
+	group: "76B7E281791A1C8C"
 	icon: {
-		Count: 1
 		id: "minecraft:diamond_sword"
-		tag: {
-			Damage: 0
-		}
 	}
-	id: "0453DC381C2337DA"
+	id: "11D89C2491FDB4AF"
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			id: "09CD6FE0FC354227"
+			id: "09A1B6BDB57C661A"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "63A73B284BCABD49"
-					type: "xp"
-					xp: 10
+					id: "67AD2A8EA917EA80"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "4A2BA9DBFF33F85E"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "0955872DD540A843"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					id: "minecraft:zombie_head"
+				}
+				id: "4D70F89C717A93CC"
+				type: "kill"
+				value: 100L
+			}]
+			x: -7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["09A1B6BDB57C661A"]
+			id: "39258A57E05F4024"
+			rewards: [
+				{
+					count: 2
+					id: "0780AECC07D87AA0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "02AFC3FE49E3BFAF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					id: "minecraft:zombie_head"
+				}
+				id: "014379709856DDF5"
+				type: "kill"
+				value: 500L
+			}]
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["39258A57E05F4024"]
+			id: "7E96CC4801A52636"
+			rewards: [
+				{
+					count: 4
+					id: "317E28579B79336B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5CCD5494B07FD572"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					id: "minecraft:zombie_head"
+				}
+				id: "38A1CA75E98E3155"
+				type: "kill"
+				value: 1000L
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E96CC4801A52636"]
+			id: "4FBAE289A9FB5D0A"
+			rewards: [
+				{
+					count: 8
+					id: "58C8777F2DEC0E2D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "11FD8F3C4601177A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					id: "minecraft:zombie_head"
+				}
+				id: "6BECF392ADAAE1B4"
+				type: "kill"
+				value: 2500L
+			}]
+			x: -7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4FBAE289A9FB5D0A"]
+			id: "3ED00378F0A4D884"
+			rewards: [
+				{
+					count: 16
+					id: "41BC48526C2B5DE6"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "36009C0223B584C2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: {
+					id: "minecraft:zombie_head"
+				}
+				id: "00AC06885A53A596"
+				type: "kill"
+				value: 5000L
+			}]
+			x: -7.0d
+			y: -3.0d
+		}
+		{
+			id: "19B031C95EFC5FD0"
+			rewards: [
+				{
+					id: "7EA42FF61BED4B83"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "12A981912215CC4D"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 			]
 			tasks: [{
 				entity: "minecraft:skeleton"
-				icon: "minecraft:skeleton_skull"
-				id: "6760084CA653E67E"
-				title: "Kill 100 Skeletons"
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "02E935A740792D9C"
 				type: "kill"
 				value: 100L
 			}]
@@ -42,189 +195,30 @@
 			y: 3.0d
 		}
 		{
-			id: "2376C0A75866B1B1"
+			dependencies: ["19B031C95EFC5FD0"]
+			id: "047F1CF3871C4A86"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "0D67D4AC1D9BCA83"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "33A15A29674E5F58"
-					table_id: 2331916246003022704L
-					type: "loot"
-				}
-			]
-			tasks: [{
-				entity: "minecraft:zombie"
-				icon: "minecraft:zombie_head"
-				id: "78D00F407301F09F"
-				title: "Kill 100 Zombies"
-				type: "kill"
-				value: 100L
-			}]
-			x: -7.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["2376C0A75866B1B1"]
-			icon: "minecraft:zombie_head"
-			id: "7FBA72F5C653E74B"
-			rewards: [
-				{
-					auto: "invisible"
-					id: "6C1AD68A4818907A"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "739A5B551B4BF48E"
-					table_id: 2331916246003022704L
-					type: "loot"
-				}
-			]
-			tasks: [{
-				entity: "minecraft:zombie"
-				icon: "minecraft:zombie_head"
-				id: "3B32955C1C88795D"
-				title: "Kill 500 Zombies"
-				type: "kill"
-				value: 500L
-			}]
-			x: -7.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["7FBA72F5C653E74B"]
-			id: "67145AAC43A91150"
-			rewards: [
-				{
-					auto: "invisible"
-					id: "1FBEBE446C85E6F8"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "59D80C839739E374"
-					table_id: 2331916246003022704L
-					type: "loot"
-				}
-			]
-			tasks: [{
-				entity: "minecraft:zombie"
-				icon: "minecraft:zombie_head"
-				id: "681A045E96A8A99C"
-				title: "Kill 1000 Zombies"
-				type: "kill"
-				value: 1000L
-			}]
-			x: -7.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["0C72B608AB9242AD"]
-			id: "1AF595505905649E"
-			rewards: [
-				{
-					auto: "invisible"
-					id: "5E2D76ACE9DC8CD0"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "2813AD7B0B0C1ED6"
+					count: 2
+					id: "4FCC813FDBDA459A"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:skeleton"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "1B4A0237B25A485E"
-					table_id: 3121014603660562895L
-					type: "loot"
-				}
-			]
-			tasks: [{
-				entity: "minecraft:zombie"
-				icon: "minecraft:skeleton_skull"
-				id: "72043D71EE25BC85"
-				title: "Kill 2500 Skeletons"
-				type: "kill"
-				value: 2500L
-			}]
-			x: -5.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["67145AAC43A91150"]
-			id: "51B13EE9B8CE0329"
-			rewards: [
-				{
-					auto: "invisible"
-					id: "1BADA27E12B40393"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "0C5D804F5CC89A1B"
-					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:zombie"
-						}
-					}
-					type: "item"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "38AC62204DF6C282"
-					table_id: 3121014603660562895L
-					type: "loot"
-				}
-			]
-			tasks: [{
-				entity: "minecraft:zombie"
-				icon: "minecraft:zombie_head"
-				id: "58513938CDFC56E7"
-				title: "Kill 2500 Zombies"
-				type: "kill"
-				value: 2500L
-			}]
-			x: -7.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["09CD6FE0FC354227"]
-			id: "45E9D9A98E02BA4D"
-			rewards: [
-				{
-					auto: "invisible"
-					id: "49966A6D6F146157"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "03263297DCDD8052"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "3CDACE17BC6F9C35"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:skeleton"
-				icon: "minecraft:skeleton_skull"
-				id: "1B16E9138D568260"
-				title: "Kill 500 Skeletons"
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "671D33E77FD1B496"
 				type: "kill"
 				value: 500L
 			}]
@@ -232,27 +226,30 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["45E9D9A98E02BA4D"]
-			id: "0C72B608AB9242AD"
+			dependencies: ["047F1CF3871C4A86"]
+			id: "2E42BDBCEA4BB3DC"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "0F1B817A00672A57"
-					type: "xp"
-					xp: 10
+					count: 4
+					id: "74D676391933B0F0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "45684350B25FB536"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "662559EC2C3E60CD"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:skeleton"
-				icon: "minecraft:skeleton_skull"
-				id: "2A24399FC3DA8EB2"
-				title: "Kill 1000 Skeletons"
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "6E6E3FF21E1F0CC5"
 				type: "kill"
 				value: 1000L
 			}]
@@ -260,203 +257,63 @@
 			y: 0.0d
 		}
 		{
-			id: "665E44FFA45456D7"
+			dependencies: ["2E42BDBCEA4BB3DC"]
+			id: "6A7F325B6A85459F"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "39682C3DADFE1E99"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "0730949034FE37E4"
-					table_id: 2331916246003022704L
-					type: "loot"
-				}
-			]
-			tasks: [{
-				entity: "minecraft:creeper"
-				icon: "minecraft:creeper_head"
-				id: "6B989AB8493CB499"
-				title: "Kill 100 Creepers"
-				type: "kill"
-				value: 100L
-			}]
-			x: -3.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["665E44FFA45456D7"]
-			id: "44859269762ED3A4"
-			rewards: [
-				{
-					auto: "invisible"
-					id: "7E22FCED98170057"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "0E90EDE1267C7B90"
-					table_id: 2331916246003022704L
-					type: "loot"
-				}
-			]
-			tasks: [{
-				entity: "minecraft:creeper"
-				icon: "minecraft:creeper_head"
-				id: "14F209C749E9BEB4"
-				title: "Kill 500 Creepers"
-				type: "kill"
-				value: 500L
-			}]
-			x: -3.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["44859269762ED3A4"]
-			id: "4B4EF0386D53CC08"
-			rewards: [
-				{
-					auto: "invisible"
-					id: "7AF06F8CABA01D3C"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "2CDAC005F0804B8C"
-					table_id: 2331916246003022704L
-					type: "loot"
-				}
-			]
-			tasks: [{
-				entity: "minecraft:creeper"
-				icon: "minecraft:creeper_head"
-				id: "753F624573B21423"
-				title: "Kill 1000 Creepers"
-				type: "kill"
-				value: 1000L
-			}]
-			x: -3.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["4B4EF0386D53CC08"]
-			id: "31915960A8CA280E"
-			rewards: [
-				{
-					auto: "invisible"
-					id: "65BE9713360D62C4"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "79B22AE796AAC230"
+					count: 8
+					id: "5A364C9C151521A5"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:creeper"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "7FCC467451BD7D92"
-					table_id: 3121014603660562895L
-					type: "loot"
+					id: "072A7D289474E0D2"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			tasks: [{
-				entity: "minecraft:creeper"
-				icon: "minecraft:creeper_head"
-				id: "3939A35DBA6A8F41"
-				title: "Kill 2500 Creepers"
+				entity: "minecraft:skeleton"
+				icon: {
+					id: "minecraft:skeleton_skull"
+				}
+				id: "3037A8E415D7ED34"
 				type: "kill"
 				value: 2500L
 			}]
-			x: -3.0d
+			x: -5.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["51B13EE9B8CE0329"]
-			id: "629C27E7F68AB76F"
+			dependencies: ["6A7F325B6A85459F"]
+			id: "06E2797C2029556B"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "1C32A355575B7223"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "1EF25D775C9CC4D9"
+					count: 16
+					id: "4414270DAC5A6EC2"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:zombie"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "1F08CC96D2E25D02"
-					table_id: 190274823471505902L
-					type: "loot"
+					id: "5E0E75389773787A"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
-				entity: "minecraft:zombie"
-				icon: "minecraft:zombie_head"
-				id: "4460545D118B91AC"
-				title: "Kill 5000 Zombies"
-				type: "kill"
-				value: 5000L
-			}]
-			x: -7.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["1AF595505905649E"]
-			id: "5FC5C14EDC60DFA9"
-			rewards: [
-				{
-					auto: "invisible"
-					id: "485D87B0863A1970"
-					type: "xp"
-					xp: 40
+				entity: "minecraft:skeleton"
+				icon: {
+					id: "minecraft:skeleton_skull"
 				}
-				{
-					id: "7C6D7C0107084C09"
-					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:skeleton"
-						}
-					}
-					type: "item"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "009393DE0CB99F2C"
-					table_id: 190274823471505902L
-					type: "loot"
-				}
-			]
-			shape: "pentagon"
-			size: 1.5d
-			tasks: [{
-				entity: "minecraft:zombie"
-				icon: "minecraft:skeleton_skull"
-				id: "0BDB8A992778B878"
-				title: "Kill 5000 Skeletons"
+				id: "10AD815C623E6ECB"
 				type: "kill"
 				value: 5000L
 			}]
@@ -464,40 +321,154 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["31915960A8CA280E"]
-			id: "00DFBE008DC6FD87"
+			id: "2EB8A2CAC4B73EA9"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "6C8FC46CB60D1FEB"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "3E9E093E3A02AD17"
+					id: "74426D2F2F505AE9"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:creeper"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "30D6407D11556B02"
-					table_id: 190274823471505902L
-					type: "loot"
+					id: "7E0E968694A2A42E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:creeper"
+				icon: {
+					id: "minecraft:creeper_head"
+				}
+				id: "30007EA0BAA8117E"
+				type: "kill"
+				value: 100L
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2EB8A2CAC4B73EA9"]
+			id: "711E999B5ABB3CAC"
+			rewards: [
+				{
+					count: 2
+					id: "46C0D29B4355D0C5"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "46822A3D940FC6DE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				entity: "minecraft:creeper"
+				icon: {
+					id: "minecraft:creeper_head"
+				}
+				id: "668B4C5B94B0B6C2"
+				type: "kill"
+				value: 500L
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["711E999B5ABB3CAC"]
+			id: "05BCEE04B7EC72BE"
+			rewards: [
+				{
+					count: 4
+					id: "2A944B66749A2FB1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0EF235F7F63AECF0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				entity: "minecraft:creeper"
+				icon: {
+					id: "minecraft:creeper_head"
+				}
+				id: "618BF686BCF1011B"
+				type: "kill"
+				value: 1000L
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["05BCEE04B7EC72BE"]
+			id: "48B5A09A27B33DC6"
+			rewards: [
+				{
+					count: 8
+					id: "3C338FB39E68D32A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5E87AD870BFCB982"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "minecraft:creeper"
+				icon: {
+					id: "minecraft:creeper_head"
+				}
+				id: "01D25D1AE0A09F80"
+				type: "kill"
+				value: 2500L
+			}]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["48B5A09A27B33DC6"]
+			id: "12F50E7941FD08F1"
+			rewards: [
+				{
+					count: 16
+					id: "57D5E9B9AD79B292"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5FD3EA50584E557E"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
 				entity: "minecraft:creeper"
-				icon: "minecraft:creeper_head"
-				id: "79540B2808D525B3"
-				title: "Kill 5000 Creepers"
+				icon: {
+					id: "minecraft:creeper_head"
+				}
+				id: "2CEF41934549F6ED"
 				type: "kill"
 				value: 5000L
 			}]
@@ -505,26 +476,28 @@
 			y: -3.0d
 		}
 		{
-			id: "6830FA81622C9208"
+			id: "2CB5D444EC3BBD52"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "5E5D2198CB3C5FFC"
-					type: "xp"
-					xp: 10
+					id: "7E79B06C1D9F2500"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "133AFC760470A769"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "3F0116F4E02E0F45"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 			]
 			tasks: [{
 				entity: "minecraft:spider"
-				icon: "minecraft:spider_eye"
-				id: "17221DC180F8A76E"
-				title: "Kill 100 Spiders"
+				icon: {
+					id: "minecraft:spider_eye"
+				}
+				id: "32A3101979491011"
 				type: "kill"
 				value: 100L
 			}]
@@ -532,27 +505,30 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["6830FA81622C9208"]
-			id: "456439F42A48EDE1"
+			dependencies: ["2CB5D444EC3BBD52"]
+			id: "31AEFD85A0267F89"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "7E1284941CB2F963"
-					type: "xp"
-					xp: 10
+					count: 2
+					id: "47349C312C37D24E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "16AC1369EB6BF7A0"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "4C5FF8F094B42EE9"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:spider"
-				icon: "minecraft:spider_eye"
-				id: "5D7D715A2FCC5B5E"
-				title: "Kill 500 Spiders"
+				icon: {
+					id: "minecraft:spider_eye"
+				}
+				id: "1F7B9389E9DBFAC9"
 				type: "kill"
 				value: 500L
 			}]
@@ -560,27 +536,30 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["456439F42A48EDE1"]
-			id: "458A2E8C5C0941AB"
+			dependencies: ["31AEFD85A0267F89"]
+			id: "78D2ED890A431CD5"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "71E6F6D89F429BE0"
-					type: "xp"
-					xp: 10
+					count: 4
+					id: "22475A35CAA994BC"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "3A7A14E2CC2C2F08"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "3B5498CD901D2693"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:spider"
-				icon: "minecraft:spider_eye"
-				id: "55DE86EEEFE4C67A"
-				title: "Kill 1000 Spiders"
+				icon: {
+					id: "minecraft:spider_eye"
+				}
+				id: "7FBB379BEB42F64D"
 				type: "kill"
 				value: 1000L
 			}]
@@ -588,38 +567,30 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["458A2E8C5C0941AB"]
-			id: "13CAEED3F8AA2906"
+			dependencies: ["78D2ED890A431CD5"]
+			id: "082AE40AA8778E66"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "4081EC4F08FB0C82"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "25E87C4EF2BF596F"
+					count: 8
+					id: "686FCCA1730D473E"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:spider"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "11903D2C1353FAF3"
-					table_id: 3121014603660562895L
-					type: "loot"
+					id: "6B73334610C4A169"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			tasks: [{
 				entity: "minecraft:spider"
-				icon: "minecraft:spider_eye"
-				id: "060B1FC06E57D422"
-				title: "Kill 2500 Spiders"
+				icon: {
+					id: "minecraft:spider_eye"
+				}
+				id: "31F6D87021D8914E"
 				type: "kill"
 				value: 2500L
 			}]
@@ -627,40 +598,32 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["13CAEED3F8AA2906"]
-			id: "555D87903E98A34D"
+			dependencies: ["082AE40AA8778E66"]
+			id: "4719D8F19BAE6722"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "243307D96E3D2E6C"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "117985EEF74C6562"
+					count: 16
+					id: "23C5769F0F9BE747"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:spider"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "1178EBAC282FCA84"
-					table_id: 190274823471505902L
-					type: "loot"
+					id: "780052A3C5595E1D"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
 				entity: "minecraft:spider"
-				icon: "minecraft:spider_eye"
-				id: "6A0973C6F53BCAB5"
-				title: "Kill 5000 Spiders"
+				icon: {
+					id: "minecraft:spider_eye"
+				}
+				id: "51B8F579091C374E"
 				type: "kill"
 				value: 5000L
 			}]
@@ -668,26 +631,28 @@
 			y: -3.0d
 		}
 		{
-			id: "3E8ECCB7DE575852"
+			id: "4363525236EF9545"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "48483B7C3230282A"
-					type: "xp"
-					xp: 10
+					id: "5400F1487C66DFC2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "50517EF2167D4A96"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "26D013A9FE9A8E67"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 			]
 			tasks: [{
 				entity: "minecraft:witch"
-				icon: "endrem:witch_pupil"
-				id: "207D8F0C47FCD0DB"
-				title: "Kill 100 Witches"
+				icon: {
+					id: "minecraft:glass_bottle"
+				}
+				id: "2F051BA4D08808DF"
 				type: "kill"
 				value: 100L
 			}]
@@ -695,27 +660,30 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["3E8ECCB7DE575852"]
-			id: "5CD03B1D6C0D1AE5"
+			dependencies: ["4363525236EF9545"]
+			id: "7B137245C788E633"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "2A0E8AB6D14E8FBF"
-					type: "xp"
-					xp: 10
+					count: 2
+					id: "277A2F07B6161170"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "2817AFDA8A680703"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "015B94721BCB9F37"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:witch"
-				icon: "endrem:witch_pupil"
-				id: "20249203BD965062"
-				title: "Kill 500 Witches"
+				icon: {
+					id: "minecraft:glass_bottle"
+				}
+				id: "58F44D6E5BB243BC"
 				type: "kill"
 				value: 500L
 			}]
@@ -723,27 +691,30 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["5CD03B1D6C0D1AE5"]
-			id: "0C6830970D4DAD86"
+			dependencies: ["7B137245C788E633"]
+			id: "6AF4BA459EC12023"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "15F1CCB0F2188B3F"
-					type: "xp"
-					xp: 10
+					count: 4
+					id: "4E9C1E76D9D4A985"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "22DC077553B3890A"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "206F7975E9DDB106"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:witch"
-				icon: "endrem:witch_pupil"
-				id: "30FF5C048F2F56DB"
-				title: "Kill 1000 Witches"
+				icon: {
+					id: "minecraft:glass_bottle"
+				}
+				id: "4B1C5636DD1D3E1D"
 				type: "kill"
 				value: 1000L
 			}]
@@ -751,38 +722,30 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["0C6830970D4DAD86"]
-			id: "6AB7AB52F3BA5E72"
+			dependencies: ["6AF4BA459EC12023"]
+			id: "6ED18C7B08003960"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "159E6918D87D09BC"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "665C1468B3F7F519"
+					count: 8
+					id: "7171A7895C7D0952"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:witch"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "34B40B30AB4F5736"
-					table_id: 3121014603660562895L
-					type: "loot"
+					id: "1CEEF0A62ED22464"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			tasks: [{
 				entity: "minecraft:witch"
-				icon: "endrem:witch_pupil"
-				id: "5E04FA0740E1E902"
-				title: "Kill 2500 Witches"
+				icon: {
+					id: "minecraft:glass_bottle"
+				}
+				id: "731B6DEBA074C1F7"
 				type: "kill"
 				value: 2500L
 			}]
@@ -790,40 +753,32 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["6AB7AB52F3BA5E72"]
-			id: "10EA2A2E4B9027F1"
+			dependencies: ["6ED18C7B08003960"]
+			id: "4296095C41A31234"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "7AD1082DBAFA5449"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "045A1AC510F6B0AF"
+					count: 16
+					id: "3CF136817AE3E2A1"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:witch"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "1A34537308DD9E30"
-					table_id: 190274823471505902L
-					type: "loot"
+					id: "7F96E543B3EA5F68"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
 				entity: "minecraft:witch"
-				icon: "endrem:witch_pupil"
-				id: "58FDFBCDFEF9FA80"
-				title: "Kill 5000 Witches"
+				icon: {
+					id: "minecraft:glass_bottle"
+				}
+				id: "6FF0A370A352B79E"
 				type: "kill"
 				value: 5000L
 			}]
@@ -831,26 +786,28 @@
 			y: -3.0d
 		}
 		{
-			id: "2A2542F4A4A35660"
+			id: "289ABF44EAC041A7"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "4BA6EB6B1F6DC23F"
-					type: "xp"
-					xp: 10
+					id: "54CC1867F411A2ED"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "14AE47DAD0C139DD"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "28FA5A75C6DFB805"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 			]
 			tasks: [{
 				entity: "minecraft:blaze"
-				icon: "minecraft:blaze_rod"
-				id: "7AC6DC6E6652982A"
-				title: "Kill 100 Blazes"
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "64FCC7D928E090B5"
 				type: "kill"
 				value: 100L
 			}]
@@ -858,27 +815,30 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["2A2542F4A4A35660"]
-			id: "3E4CBEA5D47B6D77"
+			dependencies: ["289ABF44EAC041A7"]
+			id: "5D0CF4771FC456D9"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "62D55AF8FEB563B2"
-					type: "xp"
-					xp: 10
+					count: 2
+					id: "198A26C1F2873B5D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "623060A07962A7AA"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "46C20A93EA747AA4"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:blaze"
-				icon: "minecraft:blaze_rod"
-				id: "55CFA255EC056CC4"
-				title: "Kill 500 Blazes"
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "6A0D232A49AC1F2B"
 				type: "kill"
 				value: 500L
 			}]
@@ -886,27 +846,30 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["3E4CBEA5D47B6D77"]
-			id: "759EB3CA41D39713"
+			dependencies: ["5D0CF4771FC456D9"]
+			id: "2E7515D4183640D4"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "1FA4EAE6580A0124"
-					type: "xp"
-					xp: 10
+					count: 4
+					id: "51960265EDAA5C7D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "725B82FE3A7D8F62"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "26FB5AEC00D51188"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:blaze"
-				icon: "minecraft:blaze_rod"
-				id: "6DE97BED6787BF61"
-				title: "Kill 1000 Blazes"
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "6B4E0CCB492CF58F"
 				type: "kill"
 				value: 1000L
 			}]
@@ -914,38 +877,30 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["759EB3CA41D39713"]
-			id: "36D5D86E84398DDA"
+			dependencies: ["2E7515D4183640D4"]
+			id: "0E45230EDE63E6FA"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "4E67F7E18BCFB097"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "4E7344A0927B0E7F"
+					count: 8
+					id: "398F04DF0BCA59B8"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "gateways:basic/blaze"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "39A6B0623E276E1D"
-					table_id: 3121014603660562895L
-					type: "loot"
+					id: "379B385C9B266E0D"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			tasks: [{
 				entity: "minecraft:blaze"
-				icon: "minecraft:blaze_rod"
-				id: "2CEAB64219DB52BB"
-				title: "Kill 2500 Blazes"
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "48E5166D6EF30100"
 				type: "kill"
 				value: 2500L
 			}]
@@ -953,40 +908,32 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["36D5D86E84398DDA"]
-			id: "6ACA1DBBAC4CF0EC"
+			dependencies: ["0E45230EDE63E6FA"]
+			id: "1BC2DDB496E92E53"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "25BA9838943E7F0C"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "632030718DDCFC01"
+					count: 16
+					id: "0CA605C89FDFB43B"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "gateways:basic/blaze"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "4081730BA5D5B36F"
-					table_id: 190274823471505902L
-					type: "loot"
+					id: "5ECE6BE5F77015BB"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
 				entity: "minecraft:blaze"
-				icon: "minecraft:blaze_rod"
-				id: "3F95468F77CC2E67"
-				title: "Kill 5000 Blazes"
+				icon: {
+					id: "minecraft:blaze_rod"
+				}
+				id: "45A93027AD930C8A"
 				type: "kill"
 				value: 5000L
 			}]
@@ -994,26 +941,28 @@
 			y: -3.0d
 		}
 		{
-			id: "136DA52459A22DAF"
+			id: "0FC6ED7F47984721"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "670EF888FE41E9AC"
-					type: "xp"
-					xp: 10
+					id: "4273E09C1A282401"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "07D8573076CBCE64"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "35DFEBAC8D02A085"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 			]
 			tasks: [{
 				entity: "minecraft:wither_skeleton"
-				icon: "bhc:wither_bone"
-				id: "285ED7C2FA1F58E6"
-				title: "Kill 100 Wither Skeletons"
+				icon: {
+					id: "bhc:wither_bone"
+				}
+				id: "75FB0B9569902577"
 				type: "kill"
 				value: 100L
 			}]
@@ -1021,27 +970,30 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["136DA52459A22DAF"]
-			id: "19F7A5F52A342B73"
+			dependencies: ["0FC6ED7F47984721"]
+			id: "27ACD627C56BC0C9"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "54A30A03D23795C6"
-					type: "xp"
-					xp: 10
+					count: 2
+					id: "4BF26CDFEE630C72"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "6B63D70FDF19E70C"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "03DCB01282FB4043"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:wither_skeleton"
-				icon: "bhc:wither_bone"
-				id: "6BDA2ED24A400331"
-				title: "Kill 500 Wither Skeletons"
+				icon: {
+					id: "bhc:wither_bone"
+				}
+				id: "5823A34655F9432F"
 				type: "kill"
 				value: 500L
 			}]
@@ -1049,27 +1001,30 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["19F7A5F52A342B73"]
-			id: "5A5B7015B7820DC9"
+			dependencies: ["27ACD627C56BC0C9"]
+			id: "772950C08005E9C4"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "79996772C4671577"
-					type: "xp"
-					xp: 10
+					count: 4
+					id: "662E95880708FC83"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "70D1B6EBD35ED009"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "2C7332B84B9910BB"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:wither_skeleton"
-				icon: "bhc:wither_bone"
-				id: "1F142D483B9209BF"
-				title: "Kill 1000 Wither Skeletons"
+				icon: {
+					id: "bhc:wither_bone"
+				}
+				id: "2C7805666F0803D2"
 				type: "kill"
 				value: 1000L
 			}]
@@ -1077,38 +1032,30 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["5A5B7015B7820DC9"]
-			id: "300E1EC251B23C5C"
+			dependencies: ["772950C08005E9C4"]
+			id: "5A8D844DD346CA0D"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "7CE5643B69A3524D"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "305D4E85C87AD335"
+					count: 8
+					id: "5510DE251520A6D4"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:wither_skeleton"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "128E69805747A636"
-					table_id: 3121014603660562895L
-					type: "loot"
+					id: "077712B44D002AF1"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			tasks: [{
 				entity: "minecraft:wither_skeleton"
-				icon: "bhc:wither_bone"
-				id: "1E0D9EC9DCC4AB2A"
-				title: "Kill 2500 Wither Skeletons"
+				icon: {
+					id: "bhc:wither_bone"
+				}
+				id: "204934BC57807F9D"
 				type: "kill"
 				value: 2500L
 			}]
@@ -1116,40 +1063,32 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["300E1EC251B23C5C"]
-			id: "63514CE4B81888BE"
+			dependencies: ["5A8D844DD346CA0D"]
+			id: "7DFB9A507020049B"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "40B80A32BF7BAB82"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "023FAC6DF7F5069C"
+					count: 16
+					id: "14EDD7E39A8A6F65"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "meatsalad:wither_skeleton"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "5523E0C6960E6C5D"
-					table_id: 190274823471505902L
-					type: "loot"
+					id: "04472661F82CD357"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
 				entity: "minecraft:wither_skeleton"
-				icon: "bhc:wither_bone"
-				id: "27B1A0C6ECEF4117"
-				title: "Kill 5000 Wither Skeletons"
+				icon: {
+					id: "bhc:wither_bone"
+				}
+				id: "54FC1B4F6C544267"
 				type: "kill"
 				value: 5000L
 			}]
@@ -1157,26 +1096,28 @@
 			y: -3.0d
 		}
 		{
-			id: "5F3E7AA087542200"
+			id: "69A8FF09FE66F2DA"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "30244BC5206D77FE"
-					type: "xp"
-					xp: 10
+					id: "7FB5AFBD7C5D5DE3"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "2E48892485E68BBC"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "7E378A773979C891"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 			]
 			tasks: [{
 				entity: "minecraft:enderman"
-				icon: "minecraft:ender_pearl"
-				id: "2C5783AE0A59E7F6"
-				title: "Kill 100 Enderman"
+				icon: {
+					id: "minecraft:ender_pearl"
+				}
+				id: "7F32E0EE8078E8FF"
 				type: "kill"
 				value: 100L
 			}]
@@ -1184,27 +1125,30 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["5F3E7AA087542200"]
-			id: "53E5DE964C2A1009"
+			dependencies: ["69A8FF09FE66F2DA"]
+			id: "34DC54EC69040B3E"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "3D9F323026E72C17"
-					type: "xp"
-					xp: 10
+					count: 2
+					id: "363EC2D700288B04"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "4A3B6978C20CC3D1"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "4328FE2D83EABD20"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:enderman"
-				icon: "minecraft:ender_pearl"
-				id: "5DBC973231CEDB3C"
-				title: "Kill 500 Enderman"
+				icon: {
+					id: "minecraft:ender_pearl"
+				}
+				id: "53A32385D2F22CA2"
 				type: "kill"
 				value: 500L
 			}]
@@ -1212,27 +1156,30 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["53E5DE964C2A1009"]
-			id: "5A2908106A273F10"
+			dependencies: ["34DC54EC69040B3E"]
+			id: "030FCA04492D625B"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "23D4FD8A69528CA7"
-					type: "xp"
-					xp: 10
+					count: 4
+					id: "3F5607DE6A20950B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "330A63C606401493"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "06D546817B04F87A"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				entity: "minecraft:enderman"
-				icon: "minecraft:ender_pearl"
-				id: "390F5BE647CE18FE"
-				title: "Kill 1000 Enderman"
+				icon: {
+					id: "minecraft:ender_pearl"
+				}
+				id: "767231F50460E906"
 				type: "kill"
 				value: 1000L
 			}]
@@ -1240,38 +1187,30 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["5A2908106A273F10"]
-			id: "1EA293D8D4691D8B"
+			dependencies: ["030FCA04492D625B"]
+			id: "42A334EC82A630D2"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "7BC8E543FC3FCFCC"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "2378F6272D930155"
+					count: 8
+					id: "58169FB40AAA9973"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "gateways:basic/enderman"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "2655BBE7F0C9AA04"
-					table_id: 3121014603660562895L
-					type: "loot"
+					id: "25FCA7370E9C8C08"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			tasks: [{
 				entity: "minecraft:enderman"
-				icon: "minecraft:ender_pearl"
-				id: "2E95913C0BC96ED9"
-				title: "Kill 2500 Enderman"
+				icon: {
+					id: "minecraft:ender_pearl"
+				}
+				id: "110FDED29B622DA2"
 				type: "kill"
 				value: 2500L
 			}]
@@ -1279,40 +1218,32 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["1EA293D8D4691D8B"]
-			id: "001FCFBDDB3CE933"
+			dependencies: ["42A334EC82A630D2"]
+			id: "5713EED3270AC23E"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "2AD5B6B59C92CD86"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "7338D44E518DB529"
+					count: 16
+					id: "05750565BF720816"
 					item: {
-						Count: 1
-						id: "gateways:gate_pearl"
-						tag: {
-							gateway: "gateways:basic/enderman"
-						}
+						count: 1
+						id: "meatsalad:merit_coin"
 					}
 					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "2AF5C33CAC67389F"
-					table_id: 190274823471505902L
-					type: "loot"
+					id: "46FDC274648C6421"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
 				entity: "minecraft:enderman"
-				icon: "minecraft:ender_pearl"
-				id: "5F9B15EBBA9CA98C"
-				title: "Kill 5000 Enderman"
+				icon: {
+					id: "minecraft:ender_pearl"
+				}
+				id: "67FF06DDE86156D8"
 				type: "kill"
 				value: 5000L
 			}]
@@ -1320,32 +1251,28 @@
 			y: -3.0d
 		}
 		{
-			id: "52D76E20A4703B80"
+			id: "5F01F09093DA3E80"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "232C4D212A1AD6D1"
-					type: "xp"
-					xp: 10
+					id: "310C781F1C2B6785"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "10D3CA03062DB855"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "76568A5080534B7C"
+					type: "xp_levels"
+					xp_levels: 1
 				}
 			]
 			tasks: [{
 				icon: {
-					Count: 1
 					id: "minecraft:wooden_sword"
-					tag: {
-						Damage: 0
-					}
 				}
-				id: "56BBEEC43DC3D3B8"
+				id: "4CF673359283394E"
 				stat: "minecraft:mob_kills"
-				title: "Kill 1000 Mobs"
 				type: "stat"
 				value: 1000
 			}]
@@ -1353,33 +1280,30 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["52D76E20A4703B80"]
-			id: "70824A5F4A2F6176"
+			dependencies: ["5F01F09093DA3E80"]
+			id: "3BAC02B7BACEC854"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "2254DE23D2E7540C"
-					type: "xp"
-					xp: 10
+					count: 2
+					id: "163D4DF86300B22D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "5114AFC5E6BCEA71"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "10DA8EEF6D02E05D"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				icon: {
-					Count: 1
 					id: "minecraft:stone_sword"
-					tag: {
-						Damage: 0
-					}
 				}
-				id: "36B520CDE958905E"
+				id: "0ADC2B01CEC87B6A"
 				stat: "minecraft:mob_kills"
-				title: "Kill 2500 Mobs"
 				type: "stat"
 				value: 2500
 			}]
@@ -1387,33 +1311,30 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["70824A5F4A2F6176"]
-			id: "16192E3E9EA75E31"
+			dependencies: ["3BAC02B7BACEC854"]
+			id: "41AA97E455CE2E1A"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "41A5DC532F62B873"
-					type: "xp"
-					xp: 10
+					count: 4
+					id: "66664B3759720BD8"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "6C6446FF7012DAC9"
-					table_id: 2331916246003022704L
-					type: "loot"
+					id: "784A44340A7F292C"
+					type: "xp_levels"
+					xp_levels: 2
 				}
 			]
 			tasks: [{
 				icon: {
-					Count: 1
 					id: "minecraft:golden_sword"
-					tag: {
-						Damage: 0
-					}
 				}
-				id: "1362DFA3DB1E30A0"
+				id: "57D3CA62B102332A"
 				stat: "minecraft:mob_kills"
-				title: "Kill 5000 Mobs"
 				type: "stat"
 				value: 5000
 			}]
@@ -1421,33 +1342,30 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["16192E3E9EA75E31"]
-			id: "799543DA7C3E8F95"
+			dependencies: ["41AA97E455CE2E1A"]
+			id: "2AD63D9A00682C88"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "78037B1386668BA2"
-					type: "xp"
-					xp: 30
+					count: 8
+					id: "632FB42B61CC86F0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "00A532DA7FE088A6"
-					table_id: 3121014603660562895L
-					type: "loot"
+					id: "22FC18FF22CAF541"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			tasks: [{
 				icon: {
-					Count: 1
 					id: "minecraft:iron_sword"
-					tag: {
-						Damage: 0
-					}
 				}
-				id: "4DD37A1E13815056"
+				id: "0B14ACE3D0783FAB"
 				stat: "minecraft:mob_kills"
-				title: "Kill 10000 Mobs"
 				type: "stat"
 				value: 10000
 			}]
@@ -1455,35 +1373,32 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["799543DA7C3E8F95"]
-			id: "42A033AB58774D9E"
+			dependencies: ["2AD63D9A00682C88"]
+			id: "2E40F94EA9AD1DF1"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "3C6A5D8C3ABC57EF"
-					type: "xp"
-					xp: 40
+					count: 16
+					id: "657021995813C4EF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "302F490253B1B7E1"
-					table_id: 190274823471505902L
-					type: "loot"
+					id: "569352EE63FC095F"
+					type: "xp_levels"
+					xp_levels: 3
 				}
 			]
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
 				icon: {
-					Count: 1
 					id: "minecraft:diamond_sword"
-					tag: {
-						Damage: 0
-					}
 				}
-				id: "5A22EE5F783C5E7E"
+				id: "11C319D9AA7C496E"
 				stat: "minecraft:mob_kills"
-				title: "Kill 25000 Mobs"
 				type: "stat"
 				value: 25000
 			}]
@@ -1491,35 +1406,32 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["42A033AB58774D9E"]
-			id: "35245DCE5B5E062C"
+			dependencies: ["2E40F94EA9AD1DF1"]
+			id: "6FA95FB8AC1D0062"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "1F0B9EC455AEDEB3"
-					type: "xp"
-					xp: 50
+					count: 32
+					id: "4852276089136D77"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "6065F373426F9321"
-					table_id: 3670248595616648664L
-					type: "loot"
+					id: "55C19319610EF5B5"
+					type: "xp_levels"
+					xp_levels: 4
 				}
 			]
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
 				icon: {
-					Count: 1
 					id: "minecraft:netherite_sword"
-					tag: {
-						Damage: 0
-					}
 				}
-				id: "59A22511D38FD54D"
+				id: "739801A990C7996D"
 				stat: "minecraft:mob_kills"
-				title: "Kill 50000 Mobs"
 				type: "stat"
 				value: 50000
 			}]
@@ -1527,35 +1439,32 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["35245DCE5B5E062C"]
-			id: "5146AB018F99E693"
+			dependencies: ["6FA95FB8AC1D0062"]
+			id: "05F7E81CEE80EE3C"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "01A6336A28106794"
-					type: "xp"
-					xp: 50
+					count: 64
+					id: "339EC733883BABD8"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "55A38C94CD041AD5"
-					table_id: 3670248595616648664L
-					type: "loot"
+					id: "6627AEEB4B270C3D"
+					type: "xp_levels"
+					xp_levels: 5
 				}
 			]
 			shape: "hexagon"
 			size: 1.75d
 			tasks: [{
 				icon: {
-					Count: 1
 					id: "allthemodium:allthemodium_sword"
-					tag: {
-						Damage: 0
-					}
 				}
-				id: "4715C0155406CF26"
+				id: "4EACA59C8FA5D9C0"
 				stat: "minecraft:mob_kills"
-				title: "Kill 100000 Mobs"
 				type: "stat"
 				value: 100000
 			}]
@@ -1563,35 +1472,32 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["5146AB018F99E693"]
-			id: "1A40F55428FDE4BA"
+			dependencies: ["05F7E81CEE80EE3C"]
+			id: "0DED6EF3DCEE4DE1"
 			rewards: [
 				{
-					auto: "invisible"
-					id: "5495C8AF390CAC5E"
-					type: "xp"
-					xp: 100
+					count: 128
+					id: "671C494B13CBA01F"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
 				}
 				{
-					exclude_from_claim_all: true
-					id: "12175C8D942ECB64"
-					table_id: 6405340112757509514L
-					type: "choice"
+					id: "49C2B40F59311B83"
+					type: "xp_levels"
+					xp_levels: 10
 				}
 			]
 			shape: "octagon"
 			size: 2.0d
 			tasks: [{
 				icon: {
-					Count: 1
-					id: "awakened_bosses:herobrine_sword"
-					tag: {
-						Damage: 0
-					}
+					id: "allthemodium:unobtainium_sword"
 				}
-				id: "0BBEF80049AFFEDD"
+				id: "3DEF5156BC1E03A1"
 				stat: "minecraft:mob_kills"
-				title: "Kill 250000 Mobs"
 				type: "stat"
 				value: 250000
 			}]
@@ -1599,5 +1505,4 @@
 			y: -5.0d
 		}
 	]
-	title: "Bounties"
 }

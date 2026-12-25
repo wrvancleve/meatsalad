@@ -1,136 +1,144 @@
 {
-  "type": "silentgear:standard",
-  "simple": true,
-  "harvest_tier": "minecraft:diamond",
-  "availability": {
-    "tier": 3,
-    "categories": [
-      "gem"
-    ],
-    "visible": true,
-    "gear_blacklist": [],
-    "can_salvage": true
-  },
-  "crafting_items": {
-    "main": {
-      "tag": "forge:gems/diamond"
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["gem", "advanced"],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:gems/diamond"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/diamond"
+      }
     }
   },
-  "name": {
-    "translate": "material.silentgear.diamond"
-  },
-  "stats": {
-    "main": {
-      "durability": 1561.0,
-      "armor_durability": 33.0,
-      "enchantment_value": 10.0,
-      "rarity": 70.0,
-      "charging_value": 0.8,
-      "attack_speed/hoe": 1.0,
-      "harvest_speed": 8.0,
-      "melee_damage": 3.0,
-      "magic_damage": 1.0,
-      "attack_speed": 0.0,
-      "ranged_damage": 2.0,
-      "ranged_speed": -0.2,
-      "projectile_speed": 0.9,
-      "projectile_accuracy": 1.1,
-      "armor": 20.0,
-      "armor/helmet": 3.0,
-      "armor/chestplate": 8.0,
-      "armor/leggings": 6.0,
-      "armor/boots": 3.0,
-      "armor_toughness": 8.0,
-      "magic_armor": 4.0
+  "display": {
+    "color": "#FF33EBCB",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.diamond"
     },
-    "tip": {
-      "durability": {
-        "add": 256.0
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 20.0,
+      "armor/boots": 3.0,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 6.0,
+      "armor_durability": 33.0,
+      "armor_toughness": 8.0,
+      "attack_damage": 3.0,
+      "attack_speed": 0.0,
+      "attack_speed/hoe": 1.0,
+      "charging_value": 0.8,
+      "draw_speed": -0.2,
+      "durability": 1561.0,
+      "enchantment_value": 10.0,
+      "harvest_speed": 8.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
       },
-      "armor_durability": {
-        "add": 9.0
+      "magic_armor": 4.0,
+      "magic_damage": 1.0,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 0.9,
+      "ranged_damage": 2.0,
+      "rarity": 70.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:brittle"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:or",
+              "values": [
+                {
+                  "type": "silentgear:material_count",
+                  "count": 3
+                },
+                {
+                  "type": "silentgear:material_ratio",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ],
+          "level": 1,
+          "trait": "silentgear:lustrous"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 5,
+          "trait": "silentgear:brittle"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 4,
+          "trait": "silentgear:lustrous"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 256.0
       },
       "harvest_speed": {
-        "add": 1.0
+        "operation": "ADD",
+        "value": 1.0
       },
-      "melee_damage": {
-        "add": 1.0
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_diamond_tools",
+        "level_hint": "3",
+        "name": "diamond"
+      },
+      "magic_damage": {
+        "operation": "ADD",
+        "value": 1.0
       },
       "rarity": {
-        "add": 20.0
-      }
+        "operation": "ADD",
+        "value": 20.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:brittle"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:lustrous"
+        }
+      ]
     }
-  },
-  "traits": {
-    "main": [
-      {
-        "name": "silentgear:brittle",
-        "level": 2
-      },
-      {
-        "name": "silentgear:lustrous",
-        "level": 1,
-        "conditions": [
-          {
-            "type": "silentgear:or",
-            "values": [
-              {
-                "type": "silentgear:material_count",
-                "count": 3
-              },
-              {
-                "type": "silentgear:material_ratio",
-                "ratio": 0.5
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "tip": [
-      {
-        "name": "silentgear:brittle",
-        "level": 2
-      },
-      {
-        "name": "silentgear:lustrous",
-        "level": 2
-      }
-    ]
-  },
-  "model": {
-    "main/all": [
-      {
-        "texture": "silentgear:main_generic_hc",
-        "color": "#33EBCB"
-      },
-      {
-        "texture": "silentgear:_highlight"
-      }
-    ],
-    "main/fragment": [
-      {
-        "texture": "silentgear:metal",
-        "color": "#33EBCB"
-      }
-    ],
-    "tip/all": [
-      {
-        "texture": "silentgear:tip_sharp",
-        "color": "#33EBCB"
-      }
-    ],
-    "tip/part": [
-      {
-        "texture": "silentgear:tip_base"
-      },
-      {
-        "texture": "silentgear:tip",
-        "color": "#33EBCB"
-      },
-      {
-        "texture": "silentgear:tip_shine"
-      }
-    ]
   }
 }

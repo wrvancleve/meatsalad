@@ -1,48 +1,90 @@
 {
-    "ordinal": 4,
-    "color": "#ED7014",
-    "material": "apotheosis:mythic_material",
-	"weight": 40,
-	"quality": 20,
-	"rules": [{
-			"type": "stat",
-			"chance": 1.0
-		},
-		{
-			"type": "stat",
-			"chance": 1.0
-		},
-		{
-			"type": "stat",
-			"chance": 1.0
-		},
-		{
-			"type": "stat",
-			"chance": 0.5
-		},
-		{
-			"type": "ability",
-			"chance": 1.0
-		},
-		{
-			"type": "ability",
-			"chance": 0.33
-		},
-		{
-			"type": "socket",
-			"chance": 1.0
-		},
-		{
-			"type": "socket",
-			"chance": 0.85
-		},
-		{
-			"type": "socket",
-			"chance": 0.65
-		},
-		{
-			"type": "durability",
-			"chance": 0.35
-		}
-	]
+  "type": "apotheosis:rarity",
+  "color": "#ED7014",
+  "invader_sound": "apotheosis:invader_mythic",
+  "material": "apotheosis:godforged_pearl",
+  "render_data": {
+    "beam_height": 3.5,
+    "beam_radius": 0.035,
+    "beam_texture": "apotheosis:textures/rarity/beam.png",
+    "glow_radius": 0.065,
+    "glow_texture": "apotheosis:textures/rarity/glow.png",
+    "particle": {
+      "enabled": true
+    },
+    "shadow": {
+      "alpha": 255,
+      "frame_time": 1.5,
+      "frames": 7,
+      "size": 0.4,
+      "texture": "apotheosis:textures/rarity/shadow_t4.png"
+    }
+  },
+  "rules": [
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:chanced",
+      "chance": 0.5,
+      "rule": {
+        "type": "apotheosis:affix",
+        "affix_type": "stat"
+      }
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "basic_effect"
+    },
+    {
+      "type": "apotheosis:chanced",
+      "chance": 0.5,
+      "rule": {
+        "type": "apotheosis:affix",
+        "affix_type": "basic_effect"
+      }
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "ability"
+    },
+    {
+      "type": "apotheosis:socket",
+      "min": 1,
+      "max": 3
+    },
+    {
+      "type": "apotheosis:durability",
+      "min": 0.45,
+      "max": 0.75
+    }
+  ],
+  "sort_index": 700,
+  "weights": {
+    "haven": {
+      "weight": 0
+    },
+    "frontier": {
+      "weight": 0
+    },
+    "ascent": {
+      "weight": 0
+    },
+    "summit": {
+      "weight": 0
+    },
+    "pinnacle": {
+      "quality": 16.0,
+      "weight": 400
+    }
+  }
 }

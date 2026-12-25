@@ -1,6 +1,6 @@
 {
   "type": "lithostitched:add_structure_set_entries",
-  "structure_set": "minecraft:ocean_monuments",
+  "structure_sets": "minecraft:ocean_monuments",
   "entries": [
     {
       "structure": "betteroceanmonuments:ocean_monument",

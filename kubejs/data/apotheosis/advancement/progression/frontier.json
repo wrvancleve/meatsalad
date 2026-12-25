@@ -1,0 +1,25 @@
+{
+  "parent": "apotheosis:progression/haven",
+  "criteria": {
+    "custom_trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "apotheosis:textures/advancements/bg/apoth.png",
+    "description": {
+      "translate": "advancements.apotheosis.progression.frontier.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:iron_sword"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.apotheosis.progression.frontier.title"
+    }
+  },
+  "requirements": [["custom_trigger"]],
+  "sends_telemetry_event": true
+}

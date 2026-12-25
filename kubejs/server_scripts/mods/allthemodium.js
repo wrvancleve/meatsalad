@@ -1,149 +1,230 @@
-ServerEvents.tags('block', event => {
-  event.add('forge:ores', 'allthemodium:allthemodium_ore')
-  event.add('forge:ores', 'allthemodium:allthemodium_slate_ore')
-  event.add('forge:ores', 'allthemodium:unobtainium_ore')
-  event.add('forge:ores', 'allthemodium:other_vibranium_ore')
-  event.removeAllTagsFrom('allthemodium:vibranium_ore')
+ServerEvents.tags("block", (event) => {
+  event.add("c:ores", "allthemodium:allthemodium_ore")
+  event.add("c:ores", "allthemodium:allthemodium_slate_ore")
+  event.add("c:ores", "allthemodium:unobtainium_ore")
+  event.add("c:ores", "allthemodium:other_vibranium_ore")
+
+  removeTags(event, [
+    "allthemodium:vibranium_ore",
+    "allthemodium:allthemodium_sword",
+    "allthemodium:allthemodium_pickaxe",
+    "allthemodium:allthemodium_axe",
+    "allthemodium:allthemodium_shovel",
+    "allthemodium:allthemodium_hoe",
+    "allthemodium:allthemodium_helmet",
+    "allthemodium:allthemodium_chestplate",
+    "allthemodium:allthemodium_leggings",
+    "allthemodium:allthemodium_boots",
+    "allthemodium:allthemodium_apple",
+    "allthemodium:allthemodium_carrot",
+    "allthemodium:allthemodium_gear",
+    "allthemodium:allthemodium_plate",
+    "allthemodium:allthemodium_rod",
+    "allthemodium:allthemodium_mace",
+    "allthemodium:allthemodium_brush",
+
+    "allthemodium:vibranium_sword",
+    "allthemodium:vibranium_pickaxe",
+    "allthemodium:vibranium_axe",
+    "allthemodium:vibranium_shovel",
+    "allthemodium:vibranium_hoe",
+    "allthemodium:vibranium_helmet",
+    "allthemodium:vibranium_chestplate",
+    "allthemodium:vibranium_leggings",
+    "allthemodium:vibranium_boots",
+    "allthemodium:vibranium_gear",
+    "allthemodium:vibranium_plate",
+    "allthemodium:vibranium_rod",
+    "allthemodium:vibranium_mace",
+    "allthemodium:vibranium_brush",
+
+    "allthemodium:unobtainium_sword",
+    "allthemodium:unobtainium_pickaxe",
+    "allthemodium:unobtainium_axe",
+    "allthemodium:unobtainium_shovel",
+    "allthemodium:unobtainium_hoe",
+    "allthemodium:unobtainium_helmet",
+    "allthemodium:unobtainium_chestplate",
+    "allthemodium:unobtainium_leggings",
+    "allthemodium:unobtainium_boots",
+    "allthemodium:unobtainium_gear",
+    "allthemodium:unobtainium_plate",
+    "allthemodium:unobtainium_rod",
+    "allthemodium:unobtainium_mace",
+    "allthemodium:unobtainium_brush",
+
+    "allthemodium:unobtainium_allthemodium_alloy_dust",
+    "allthemodium:unobtainium_allthemodium_alloy_ingot",
+    "allthemodium:unobtainium_allthemodium_alloy_block",
+    "allthemodium:unobtainium_vibranium_alloy_dust",
+    "allthemodium:unobtainium_vibranium_alloy_ingot",
+    "allthemodium:unobtainium_vibranium_alloy_block",
+    "allthemodium:vibranium_allthemodium_alloy_dust",
+    "allthemodium:vibranium_allthemodium_alloy_ingot",
+    "allthemodium:vibranium_allthemodium_alloy_block",
+    "allthemodium:alloy_sword",
+    "allthemodium:alloy_axe",
+    "allthemodium:alloy_shovel",
+    "allthemodium:alloy_pick",
+    "allthemodium:alloy_paxel",
+    "allthemodium:alloy_trident",
+  ])
 })
 
-ServerEvents.tags('item', event => {
-  event.add('forge:ores', 'allthemodium:allthemodium_ore')
-  event.add('forge:ores', 'allthemodium:allthemodium_slate_ore')
-  event.add('forge:ores', 'allthemodium:unobtainium_ore')
-  event.add('forge:ores', 'allthemodium:other_vibranium_ore')
-  event.removeAllTagsFrom('allthemodium:vibranium_ore')
+ServerEvents.tags("item", (event) => {
+  event.add("c:ores", "allthemodium:allthemodium_ore")
+  event.add("c:ores", "allthemodium:allthemodium_slate_ore")
+  event.add("c:ores", "allthemodium:unobtainium_ore")
+  event.add("c:ores", "allthemodium:other_vibranium_ore")
+
+  removeTags(event, [
+    "allthemodium:vibranium_ore",
+    "allthemodium:allthemodium_sword",
+    "allthemodium:allthemodium_pickaxe",
+    "allthemodium:allthemodium_axe",
+    "allthemodium:allthemodium_shovel",
+    "allthemodium:allthemodium_hoe",
+    "allthemodium:allthemodium_helmet",
+    "allthemodium:allthemodium_chestplate",
+    "allthemodium:allthemodium_leggings",
+    "allthemodium:allthemodium_boots",
+    "allthemodium:allthemodium_apple",
+    "allthemodium:allthemodium_carrot",
+    "allthemodium:allthemodium_gear",
+    "allthemodium:allthemodium_plate",
+    "allthemodium:allthemodium_rod",
+    "allthemodium:allthemodium_mace",
+    "allthemodium:allthemodium_brush",
+
+    "allthemodium:vibranium_sword",
+    "allthemodium:vibranium_pickaxe",
+    "allthemodium:vibranium_axe",
+    "allthemodium:vibranium_shovel",
+    "allthemodium:vibranium_hoe",
+    "allthemodium:vibranium_helmet",
+    "allthemodium:vibranium_chestplate",
+    "allthemodium:vibranium_leggings",
+    "allthemodium:vibranium_boots",
+    "allthemodium:vibranium_gear",
+    "allthemodium:vibranium_plate",
+    "allthemodium:vibranium_rod",
+    "allthemodium:vibranium_mace",
+    "allthemodium:vibranium_brush",
+
+    "allthemodium:unobtainium_sword",
+    "allthemodium:unobtainium_pickaxe",
+    "allthemodium:unobtainium_axe",
+    "allthemodium:unobtainium_shovel",
+    "allthemodium:unobtainium_hoe",
+    "allthemodium:unobtainium_helmet",
+    "allthemodium:unobtainium_chestplate",
+    "allthemodium:unobtainium_leggings",
+    "allthemodium:unobtainium_boots",
+    "allthemodium:unobtainium_gear",
+    "allthemodium:unobtainium_plate",
+    "allthemodium:unobtainium_rod",
+    "allthemodium:unobtainium_mace",
+    "allthemodium:unobtainium_brush",
+
+    "allthemodium:unobtainium_allthemodium_alloy_dust",
+    "allthemodium:unobtainium_allthemodium_alloy_ingot",
+    "allthemodium:unobtainium_allthemodium_alloy_block",
+    "allthemodium:unobtainium_vibranium_alloy_dust",
+    "allthemodium:unobtainium_vibranium_alloy_ingot",
+    "allthemodium:unobtainium_vibranium_alloy_block",
+    "allthemodium:vibranium_allthemodium_alloy_dust",
+    "allthemodium:vibranium_allthemodium_alloy_ingot",
+    "allthemodium:vibranium_allthemodium_alloy_block",
+    "allthemodium:alloy_sword",
+    "allthemodium:alloy_axe",
+    "allthemodium:alloy_shovel",
+    "allthemodium:alloy_pick",
+    "allthemodium:alloy_paxel",
+    "allthemodium:alloy_trident",
+  ])
 })
 
-ServerEvents.recipes(event => {
-  function removeItems(ids) {
-    ids.forEach(id => {
-      event.remove([{ input: id }, { output: id }])
-    })
-  }
+ServerEvents.recipes((event) => {
+  removeUsages(event, [
+    "allthemodium:allthemodium_sword",
+    "allthemodium:allthemodium_pickaxe",
+    "allthemodium:allthemodium_axe",
+    "allthemodium:allthemodium_shovel",
+    "allthemodium:allthemodium_hoe",
+    "allthemodium:allthemodium_helmet",
+    "allthemodium:allthemodium_chestplate",
+    "allthemodium:allthemodium_leggings",
+    "allthemodium:allthemodium_boots",
+    "allthemodium:allthemodium_apple",
+    "allthemodium:allthemodium_carrot",
+    "allthemodium:allthemodium_gear",
+    "allthemodium:allthemodium_plate",
+    "allthemodium:allthemodium_rod",
+    "allthemodium:allthemodium_mace",
+    "allthemodium:allthemodium_brush",
 
-  removeItems([
-    'allthemodium:allthemodium_sword',
-    'allthemodium:allthemodium_pickaxe',
-    'allthemodium:allthemodium_axe',
-    'allthemodium:allthemodium_shovel',
-    'allthemodium:allthemodium_hoe',
-    'allthemodium:allthemodium_helmet',
-    'allthemodium:allthemodium_chestplate',
-    'allthemodium:allthemodium_leggings',
-    'allthemodium:allthemodium_boots',
-    'allthemodium:allthemodium_rod',
-    'allthemodium:allthemodium_apple',
-    'allthemodium:allthemodium_carrot',
+    "allthemodium:vibranium_sword",
+    "allthemodium:vibranium_pickaxe",
+    "allthemodium:vibranium_axe",
+    "allthemodium:vibranium_shovel",
+    "allthemodium:vibranium_hoe",
+    "allthemodium:vibranium_helmet",
+    "allthemodium:vibranium_chestplate",
+    "allthemodium:vibranium_leggings",
+    "allthemodium:vibranium_boots",
+    "allthemodium:vibranium_gear",
+    "allthemodium:vibranium_plate",
+    "allthemodium:vibranium_rod",
+    "allthemodium:vibranium_mace",
+    "allthemodium:vibranium_brush",
 
-    'allthemodium:vibranium_sword',
-    'allthemodium:vibranium_pickaxe',
-    'allthemodium:vibranium_axe',
-    'allthemodium:vibranium_shovel',
-    'allthemodium:vibranium_hoe',
-    'allthemodium:vibranium_helmet',
-    'allthemodium:vibranium_chestplate',
-    'allthemodium:vibranium_leggings',
-    'allthemodium:vibranium_boots',
-    'allthemodium:vibranium_rod',
+    "allthemodium:unobtainium_sword",
+    "allthemodium:unobtainium_pickaxe",
+    "allthemodium:unobtainium_axe",
+    "allthemodium:unobtainium_shovel",
+    "allthemodium:unobtainium_hoe",
+    "allthemodium:unobtainium_helmet",
+    "allthemodium:unobtainium_chestplate",
+    "allthemodium:unobtainium_leggings",
+    "allthemodium:unobtainium_boots",
+    "allthemodium:unobtainium_gear",
+    "allthemodium:unobtainium_plate",
+    "allthemodium:unobtainium_rod",
+    "allthemodium:unobtainium_mace",
+    "allthemodium:unobtainium_brush",
 
-    'allthemodium:unobtainium_sword',
-    'allthemodium:unobtainium_pickaxe',
-    'allthemodium:unobtainium_axe',
-    'allthemodium:unobtainium_shovel',
-    'allthemodium:unobtainium_hoe',
-    'allthemodium:unobtainium_helmet',
-    'allthemodium:unobtainium_chestplate',
-    'allthemodium:unobtainium_leggings',
-    'allthemodium:unobtainium_boots',
-    'allthemodium:unobtainium_rod',
-
-    'allthemodium:unobtainium_allthemodium_alloy_dust',
-    'allthemodium:unobtainium_vibranium_alloy_dust',
-    'allthemodium:vibranium_allthemodium_alloy_dust',
-
-    'allthemodium:alloy_sword',
-    'allthemodium:alloy_axe',
-    'allthemodium:alloy_shovel',
-    'allthemodium:alloy_pick',
-    'allthemodium:alloy_paxel',
+    "allthemodium:unobtainium_allthemodium_alloy_dust",
+    "allthemodium:unobtainium_allthemodium_alloy_ingot",
+    "allthemodium:unobtainium_allthemodium_alloy_block",
+    "allthemodium:unobtainium_vibranium_alloy_dust",
+    "allthemodium:unobtainium_vibranium_alloy_ingot",
+    "allthemodium:unobtainium_vibranium_alloy_block",
+    "allthemodium:vibranium_allthemodium_alloy_dust",
+    "allthemodium:vibranium_allthemodium_alloy_ingot",
+    "allthemodium:vibranium_allthemodium_alloy_block",
+    "allthemodium:alloy_sword",
+    "allthemodium:alloy_axe",
+    "allthemodium:alloy_shovel",
+    "allthemodium:alloy_pick",
+    "allthemodium:alloy_paxel",
+    "allthemodium:alloy_trident",
   ])
 
   removeRecipes(event, [
-    'allthemodium:allthemodium_gear',
-    'allthemodium:vibranium_gear',
-    'allthemodium:unobtainium_gear',
-    'allthemodium:allthemodium_plate',
-    'allthemodium:vibranium_plate',
-    'allthemodium:unobtainium_plate',
-    'allthemodium:raw_allthemodium_block',
-    'allthemodium:raw_vibranium_block',
-    'allthemodium:raw_unobtainium_block',
-    'allthemodium:smithing/allthemodium_upgrade_smithing_template',
-    'allthemodium:smithing/vibranium_upgrade_smithing_template',
-    'allthemodium:smithing/unobtainium_upgrade_smithing_template',
+    "allthemodium:smithing/allthemodium_upgrade_smithing_template",
+    "allthemodium:smithing/vibranium_upgrade_smithing_template",
+    "allthemodium:smithing/unobtainium_upgrade_smithing_template",
+    "mekanism:/liquification/allthemodium_allthemodium_apple",
+    "mekanism:/liquification/allthemodium_allthemodium_carrot",
   ])
 
-  replaceShaped(event, [
-    ' b ',
-    'beb',
-    ' b '
-  ], {
-    e: 'meatsalad:infused_ender_pearl',
-    b: '#forge:nuggets/allthemodium'
-  }, Item.of('allthemodium:teleport_pad'))
-
-  energize(event,
-    [
-      Ingredient.of('#forge:ingots/vibranium'),
-      Ingredient.of('allthemodium:piglich_heart'),
-      Ingredient.of('#forge:ingots/allthemodium'),
-    ],
-    1000000000,
-    Item.of('allthemodium:vibranium_allthemodium_alloy_ingot')
-  )
-  energize(event,
-    [
-      Ingredient.of('#forge:storage_blocks/vibranium'),
-      Ingredient.of('allthemodium:piglich_heart_block'),
-      Ingredient.of('#forge:storage_blocks/allthemodium'),
-    ],
-    8100000000,
-    Item.of('allthemodium:vibranium_allthemodium_alloy_block')
-  )
-  energize(event,
-    [
-      Ingredient.of('#forge:ingots/unobtainium'),
-      Ingredient.of('allthemodium:piglich_heart'),
-      Ingredient.of('#forge:ingots/allthemodium'),
-    ],
-    1000000000,
-    Item.of('allthemodium:unobtainium_allthemodium_alloy_ingot')
-  )
-  energize(event,
-    [
-      Ingredient.of('#forge:storage_blocks/allthemodium'),
-      Ingredient.of('allthemodium:piglich_heart_block'),
-      Ingredient.of('#forge:storage_blocks/unobtainium'),
-    ],
-    8100000000,
-    Item.of('allthemodium:unobtainium_allthemodium_alloy_block')
-  )
-  energize(event,
-    [
-      Ingredient.of('#forge:ingots/vibranium'),
-      Ingredient.of('allthemodium:piglich_heart'),
-      Ingredient.of('#forge:ingots/unobtainium'),
-    ],
-    1000000000,
-    Item.of('allthemodium:unobtainium_vibranium_alloy_ingot')
-  )
-  energize(event,
-    [
-      Ingredient.of('#forge:storage_blocks/unobtainium'),
-      Ingredient.of('allthemodium:piglich_heart_block'),
-      Ingredient.of('#forge:storage_blocks/vibranium'),
-    ],
-    8100000000,
-    Item.of('allthemodium:unobtainium_vibranium_alloy_block')
+  replaceShaped(
+    event,
+    [" a ", "ata", " a "],
+    {
+      a: "#c:nuggets/allthemodium",
+      t: "mekanism:teleportation_core",
+    },
+    Item.of("allthemodium:teleport_pad")
   )
 })

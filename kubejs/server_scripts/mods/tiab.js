@@ -4,7 +4,7 @@ ServerEvents.recipes(event => {
     'DCD',
     'LBL'
   ], {
-    U: '#forge:ingots/unobtainium',
+    U: '#c:ingots/unobtainium',
     D: 'minecraft:diamond',
     C: 'minecraft:clock',
     L: 'minecraft:lapis_lazuli',

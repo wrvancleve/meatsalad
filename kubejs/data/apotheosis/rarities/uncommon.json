@@ -1,16 +1,54 @@
 {
-    "ordinal": 1,
-    "color": "#33FF33",
-    "material": "apotheosis:uncommon_material",
-	"weight": 320,
-	"quality": 5,
-	"rules": [{
-			"type": "stat",
-			"chance": 1.0
-		},
-		{
-			"type": "stat",
-			"chance": 0.65
-		}
-	]
+  "type": "apotheosis:rarity",
+  "color": "#33FF33",
+  "invader_sound": "apotheosis:invader_uncommon",
+  "material": "apotheosis:timeworn_fabric",
+  "render_data": {
+    "beam_height": 0.0,
+    "beam_radius": 0.035,
+    "beam_texture": "apotheosis:textures/rarity/beam.png",
+    "glow_radius": 0.065,
+    "glow_texture": "apotheosis:textures/rarity/glow.png",
+    "shadow": {
+      "alpha": 175,
+      "frame_time": 1.5,
+      "frames": 20,
+      "size": 0.35,
+      "texture": "apotheosis:textures/rarity/shadow_t1.png"
+    }
+  },
+  "rules": [
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:chanced",
+      "chance": 0.5,
+      "rule": {
+        "type": "apotheosis:affix",
+        "affix_type": "stat"
+      }
+    }
+  ],
+  "sort_index": 400,
+  "weights": {
+    "haven": {
+      "quality": 2.0,
+      "weight": 320
+    },
+    "frontier": {
+      "quality": 2.0,
+      "weight": 320
+    },
+    "ascent": {
+      "weight": 500
+    },
+    "summit": {
+      "weight": 300
+    },
+    "pinnacle": {
+      "weight": 0
+    }
+  }
 }

@@ -1,0 +1,16 @@
+{
+    "type": "apotheosis:purity_upgrade",
+    "left": [
+        {
+            "count": 3,
+            "item": "apotheosis:gem_dust"
+        }
+    ],
+    "purity": "chipped",
+    "right": [
+        {
+            "count": 3,
+            "item": "apotheosis:rare_material"
+        }
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "group": "MeatSalad",
+  "display_name": {
+    "text": "The Obliterator Treasure Bag"
+  },
+  "loot_table": "meatsalad:bags/the_obliterator",
+  "rarity": "rare",
+  "bag_color": "#FFEAF0B1",
+  "bag_overlay_color": "#FF579143",
+  "bag_string_color": "#FF24433B",
+  "drops_from_groups": [],
+  "visible": true
+}

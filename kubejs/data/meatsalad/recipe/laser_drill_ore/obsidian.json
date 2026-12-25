@@ -1,0 +1,57 @@
+{
+  "type": "industrialforegoing:laser_drill_ore",
+  "catalyst": {
+    "item": "industrialforegoing:purple_laser_lens"
+  },
+  "output": {
+    "item": "minecraft:obsidian"
+  },
+  "rarity": [
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": ["nullscape:crystal_peaks"]
+      },
+      "depth_max": 255,
+      "depth_min": 160,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:the_end"]
+      },
+      "weight": 8
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": ["nullscape:crystal_peaks"]
+      },
+      "depth_max": 159,
+      "depth_min": 8,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:the_end"]
+      },
+      "weight": 6
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": [
+          "minecraft:small_end_islands",
+          "minecraft:end_barrens",
+          "minecraft:end_highlands",
+          "minecraft:end_midlands",
+          "nullscape:void_barrens",
+          "nullscape:shadowlands"
+        ]
+      },
+      "depth_max": 255,
+      "depth_min": 8,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:the_end"]
+      },
+      "weight": 3
+    }
+  ]
+}

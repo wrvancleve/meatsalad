@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Ancient Remnant Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/ancient_remnant",
+  "loot_table": "meatsalad:bags/ancient_remnant",
   "rarity": "rare",
-  "bagColor": "#B7B196",
-  "bagOverlayColor": "#9A8C7C",
-  "bagStringColor": "#682E22",
-  "dropsFromGroups": []
+  "bag_color": "#FFB7B196",
+  "bag_overlay_color": "#FF9A8C7C",
+  "bag_string_color": "#FF682E22",
+  "drops_from_groups": [],
+  "visible": true
 }

@@ -1,7 +1,0 @@
-{
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "betterjungletemples:jungle_temples",
-  "structures": [
-    "betterjungletemples:jungle_temple"
-  ]
-}

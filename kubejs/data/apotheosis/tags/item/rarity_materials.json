@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "ancientreforging:ancient_material",
+    "ancientreforging:celestial_material",
+    "ancientreforging:empyrean_material"
+  ]
+}

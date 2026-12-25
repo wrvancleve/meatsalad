@@ -1,13 +1,8 @@
-
 ["Miscellaneous Settings"]
-	#----------------------------------------------------------------------------------------------------+
-	# Enables the dungeon crawl developer tools. Do not use this for normal gameplay.
-	#
-	enable_tools = false
 	#----------------------------------------------------------------------------------------------------+
 	# Enables extended debug logging to help detecting errors. Enabled by default.
 	#
-	extended_debug = false
+	extended_debug = true
 
 ["World Generation"]
 	#----------------------------------------------------------------------------------------------------+
@@ -25,10 +20,6 @@
 	#
 	secret_rooms = true
 	#----------------------------------------------------------------------------------------------------+
-	#
-	#Whether the dungeons should generate at a fixed height or not. Enable this if the dungeons are generating too high.
-	fixed_generation_height = false
-	#----------------------------------------------------------------------------------------------------+
 	# Whether loot tables of certain spawner entities should be overwritten.
 	# For example, wither skeletons from dungeon spawners will never drop skulls if this is enabled.
 	#
@@ -36,16 +27,18 @@
 	#----------------------------------------------------------------------------------------------------+
 	# Whether the hell stage should be built with blocks from the overworld instead from the nether.
 	#
-	no_nether_blocks = false
+	no_nether_blocks = true
 	#----------------------------------------------------------------------------------------------------+
 	# The activation range for the spawners in the dungeons.
 	#
-	#Range: 1 ~ 64
+	# Default: 12
+	# Range: 1 ~ 64
 	spawner_activation_range = 12
 	#----------------------------------------------------------------------------------------------------+
 	# The number of different entities per spawner. Increasing the number increases the diversity of the monster equipment.
 	#
-	#Range: 1 ~ 128
+	# Default: 6
+	# Range: 1 ~ 128
 	spawner_entities = 6
 	#----------------------------------------------------------------------------------------------------+
 	# Whether custom mob spawners with equipment, etc.. should be used.
@@ -55,4 +48,3 @@
 	# Whether mobs from spawners should despawn naturally or not.
 	#
 	natural_despawn = true
-

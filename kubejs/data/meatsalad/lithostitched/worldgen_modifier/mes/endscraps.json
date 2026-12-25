@@ -1,6 +1,6 @@
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "mes:endscraps",
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "mes:endscraps",
   "structures": [
     "mes:endscraps"
   ]

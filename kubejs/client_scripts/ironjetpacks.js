@@ -1,7 +1,7 @@
-JEIEvents.hideItems(event => {
-  event.hide([
-    Item.of('ironjetpacks:cell', '{Id:"ironjetpacks:creative"}'),
-    Item.of('ironjetpacks:thruster', '{Id:"ironjetpacks:creative"}'),
-    Item.of('ironjetpacks:capacitor', '{Id:"ironjetpacks:creative"}'),
+RecipeViewerEvents.removeEntriesCompletely("item", (event) => {
+  hideItems(event, [
+    Item.of('ironjetpacks:cell[ironjetpacks:jetpack_id="ironjetpacks:creative"]'),
+    Item.of('ironjetpacks:thruster[ironjetpacks:jetpack_id="ironjetpacks:creative"]'),
+    Item.of('ironjetpacks:capacitor[ironjetpacks:jetpack_id="ironjetpacks:creative"]'),
   ])
 })

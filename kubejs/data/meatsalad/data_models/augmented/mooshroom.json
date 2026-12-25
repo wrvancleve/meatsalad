@@ -1,0 +1,43 @@
+{
+  "entity": "minecraft:mooshroom",
+  "variants": [],
+  "name": {
+    "translate": "data_models.meatsalad.mooshroom_augmented",
+    "color": "#A81012"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.mooshroom",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:beef",
+      "count": 48
+    },
+    {
+      "id": "minecraft:leather",
+      "count": 36
+    },
+    {
+      "id": "minecraft:red_mushroom",
+      "count": 24
+    },
+    {
+      "id": "minecraft:brown_mushroom",
+      "count": 24
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "min_purity": "normal",
+  "unique": true,
+  "weights": {
+    "frontier": {
+      "quality": 0,
+      "weight": 0
+    },
+    "ascent": {
+      "quality": 0,
+      "weight": 0
+    },
+    "summit": {
+      "quality": 0,
+      "weight": 0
+    },
+    "pinnacle": {
+      "quality": 0,
+      "weight": 0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:helmet",
+      "attribute": "apothic_attributes:cold_damage",
+      "operation": "add_multiplied_base",
+      "values": {
+        "normal": 0.5,
+        "flawless": 0.75,
+        "perfect": 1
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:leggings",
+      "attribute": "apothic_attributes:dodge_chance",
+      "operation": "add_value",
+      "values": {
+        "normal": 0.125,
+        "flawless": 0.175,
+        "perfect": 0.25
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:melee_weapon",
+      "attribute": "apothic_attributes:overheal",
+      "operation": "add_value",
+      "values": {
+        "normal": 0.1,
+        "flawless": 0.2,
+        "perfect": 0.3
+      }
+    }
+  ]
+}

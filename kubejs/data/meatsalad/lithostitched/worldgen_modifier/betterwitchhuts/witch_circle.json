@@ -1,0 +1,5 @@
+{
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "betterwitchhuts:witch_circle",
+  "structures": ["betterwitchhuts:witch_circle"]
+}

@@ -1,0 +1,31 @@
+{
+  "entity": "minecraft:blaze",
+  "name": {
+    "translate": "data_models.meatsalad.blaze_augmented",
+    "color": "#FFD528"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 1
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.blaze",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:blaze_rod",
+      "count": 24
+    }
+  ]
+}

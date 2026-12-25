@@ -1,0 +1,44 @@
+{
+    "type": "apotheosis:radial",
+    "categories": [
+        "apotheosis:breaker"
+    ],
+    "definition": {
+        "affix_type": "ability",
+        "exclusive_set": [
+            "ancientreforging:breaker/effect/radial"
+        ],
+        "weights": {
+            "pinnacle": {
+                "quality": 5.0,
+                "weight": 20
+            }
+        }
+    },
+    "values": {
+        "ancientreforging:ancient": [
+            {
+                "x": 8,
+                "xOff": 0,
+                "y": 8,
+                "yOff": 0
+            }
+        ],
+        "ancientreforging:celestial": [
+            {
+                "x": 8,
+                "xOff": 0,
+                "y": 8,
+                "yOff": 0
+            }
+        ],
+        "ancientreforging:empyrean": [
+            {
+                "x": 9,
+                "xOff": 0,
+                "y": 9,
+                "yOff": 0
+            }
+        ]
+    }
+}

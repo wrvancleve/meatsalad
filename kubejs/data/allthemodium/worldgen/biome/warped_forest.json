@@ -1,5 +1,5 @@
 {
-  "scale": 0.2,
+  "scale": 0.5,
   "effects": {
     "mood_sound": {
       "sound": "minecraft:ambient.warped_forest.mood",
@@ -39,51 +39,38 @@
   },
   "surface_builder": "allthemodium:warped_forest",
   "carvers": {
-    "air": [
-
-    ]
+    "air": []
   },
-  "features": [
-  ],
-  "starts": [
-
-  ],
+  "features": [],
+  "starts": [],
   "spawners": {
     "monster": [
       {
         "type": "minecraft:wither_skeleton",
-        "weight": 2800,
+        "weight": 140,
         "minCount": 1,
         "maxCount": 4
       },
       {
         "type": "minecraft:blaze",
-        "weight": 2000,
+        "weight": 100,
         "minCount": 2,
         "maxCount": 5
       },
       {
         "type": "minecraft:enderman",
-        "weight": 18,
+        "weight": 2,
         "minCount": 6,
         "maxCount": 9
       },
       {
         "type": "mutantmonsters:mutant_enderman",
-        "weight": 2,
-        "minCount": 1,
-        "maxCount": 1
-      },
-      {
-        "type": "irons_spellbooks:cryomancer",
-        "weight": 500,
+        "weight": 1,
         "minCount": 1,
         "maxCount": 1
       }
     ],
-    "creature": [
-
-    ],
+    "creature": [],
     "ambient": [],
     "water_creature": [],
     "water_ambient": [],

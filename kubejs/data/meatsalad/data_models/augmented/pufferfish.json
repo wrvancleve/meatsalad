@@ -1,0 +1,32 @@
+{
+  "entity": "minecraft:pufferfish",
+  "name": {
+    "translate": "data_models.meatsalad.pufferfish_augmented",
+    "color": "#9E6D13"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 32,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.pufferfish",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:pufferfish",
+      "count": 48
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "type": "gateways:normal",
+  "size": "large",
+  "color": "#E0E0E0",
+  "waves": [
+    {
+      "max_wave_time": 1200,
+      "setup_time": 100,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "minecraft:breeze"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:breeze",
+          "rolls": 15
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1200,
+      "setup_time": 150,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "minecraft:breeze"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 2.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.05
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:breeze",
+          "rolls": 20
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1200,
+      "setup_time": 200,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 8,
+          "entity": "minecraft:breeze"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 3.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:breeze",
+          "rolls": 30
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 280,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 10,
+          "entity": "minecraft:breeze"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.25
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 5.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.3
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.3
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:breeze",
+          "rolls": 40
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1800,
+      "setup_time": 340,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 14,
+          "entity": "minecraft:breeze"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.35
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 5.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 1000,
+          "orb_size": 50
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:entity_loot",
+      "entity": "minecraft:breeze",
+      "rolls": 100
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["aba", "cde", "fgh"],
+  "key": {
+    "a": {
+      "item": "atmosphericwatergenerator:water_filter"
+    },
+    "b": {
+      "item": "atmosphericwatergenerator:air_filter"
+    },
+    "c": {
+      "item": "mekanism:upgrade_filter"
+    },
+    "d": {
+      "item": "mekanism:steel_casing"
+    },
+    "e": {
+      "item": "mekanism:basic_control_circuit"
+    },
+    "f": {
+      "item": "mekanism:basic_fluid_tank"
+    },
+    "g": {
+      "item": "mekanism:basic_energy_cube"
+    },
+    "h": {
+      "item": "mekanism:basic_chemical_tank"
+    }
+  },
+  "result": {
+    "id": "atmosphericwatergenerator:atmospheric_water_generator",
+    "count": 1
+  }
+}

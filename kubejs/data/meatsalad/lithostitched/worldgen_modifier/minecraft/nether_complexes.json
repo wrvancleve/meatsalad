@@ -1,6 +1,6 @@
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "minecraft:nether_complexes",
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "minecraft:nether_complexes",
   "structures": [
     "minecraft:fortress"
   ]

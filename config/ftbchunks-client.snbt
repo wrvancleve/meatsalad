@@ -1,0 +1,474 @@
+# Client-specific configuration for FTB Chunks
+# Modpack defaults should be defined in <instance>/config/ftbchunks-client.snbt
+#   (may be overwritten on modpack update)
+# Players may locally override this by copying into <instance>/local/ftbchunks-client.snbt
+#   (will NOT be overwritten on modpack update)
+
+{
+	advanced: {
+		# Enables debug info
+		# Default: false
+		debug_info: false
+		
+		# Advanced option. Change how often the minimap will refresh icons
+		# Default: 500
+		# Range: 0 ~ 10000
+		minimap_icon_update_timer: 500
+		
+		# Advanced option. How often map render update will be queued
+		# Default: 60
+		# Range: 1 ~ 600
+		rerender_queue_ticks: 60
+		
+		# Advanced option. Max tasks that can queue up
+		# Default: 100
+		# Range: 1 ~ 10000
+		task_queue_max: 100
+		
+		# Advanced option. How often queued tasks will run
+		# Default: 4
+		# Range: 1 ~ 300
+		task_queue_ticks: 4
+		memory: {
+			# When the large map is closed, auto-release least recently accessed regions down to this number (0 disables releasing)
+			# Default: 32
+			# Range: 0 ~ 2147483647
+			autorelease_on_map_close: 32
+			
+			# Constrain maximum map zoom-out based on number of explored regions and available memory
+			# Default: true
+			max_zoom_constraint: true
+			
+			# Periodically release region data for non-recently-used regions to save memory (units of seconds, 0 disables releasing
+			# Default: 300
+			# Range: 0 ~ 2147483647
+			region_release_time: 300
+		}
+	}
+	appearance: {
+		# Biome blend
+		# Default: "blend_5x5"
+		# Valid values: "none", "blend_3x3", "blend_5x5", "blend_7x7", "blend_9x9", "blend_11x11", "blend_13x13", "blend_15x15"
+		biome_blend: "blend_5x5"
+		
+		# Chunk grid overlay in large map
+		# Default: false
+		chunk_grid: false
+		
+		# Claim mode for the chunk claiming screen
+		# Default: "freehand"
+		# Valid values: "freehand", "rectangle", "circle"
+		claim_mode: "freehand"
+		
+		# Show claimed chunks on the map
+		# Default: true
+		claimed_chunks_on_map: true
+		
+		# Advanced option. Foliage darkness
+		# Default: 50
+		# Range: 0 ~ 255
+		foliage_darkness: 50
+		
+		# Advanced option. Grass darkness
+		# Default: 50
+		# Range: 0 ~ 255
+		grass_darkness: 50
+		
+		# Different ways to render map
+		# Default: "none"
+		# Valid values: "none", "night", "topography", "blocks", "light_sources"
+		map_mode: "none"
+		
+		# Noise added to map to make it look less plastic
+		# Default: 0.05
+		# Range: 0.0 ~ 0.5
+		noise: 0.05d
+		
+		# Only show entities that are on the surface
+		# Default: true
+		only_surface_entities: true
+		
+		# Show your own claimed chunks on the map
+		# Default: true
+		own_claimed_chunks_on_map: true
+		
+		# Reduces color palette to 256 colors
+		# Default: false
+		reduced_color_palette: false
+		
+		# Color intensity
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		saturation: 1.0d
+		
+		# Shadow intensity
+		# Default: 0.1
+		# Range: 0.0 ~ 0.3
+		shadows: 0.1d
+		
+		# How many blocks should height checks skip in water. 0 means flat water, ignoring terrain
+		# Default: 8
+		# Range: 0 ~ 128
+		water_height_factor: 8
+		
+		# Advanced option. Water visibility
+		# Default: 220
+		# Range: 0 ~ 255
+		water_visibility: 220
+	}
+	minimap: {
+		# Blurs minimap
+		# Default: "auto"
+		# Valid values: "auto", "on", "off"
+		blur_mode: "auto"
+		
+		# Adds NWSE compass inside minimap
+		# Default: true
+		compass: true
+		
+		# Enable minimap
+		# Default: true
+		enabled: true
+		
+		# Show entities on minimap
+		# Default: true
+		entities: true
+		
+		# Show entity heads on minimap
+		# Default: true
+		entity_heads: true
+		entity_icon: {
+			"cataclysm:clawdian": true
+			"irons_spellbooks:citadel_keeper": true
+			"cataclysm:draugr": true
+			"mutantmonsters:mutant_zombie": true
+			"minecraft:iron_golem": true
+			"cataclysm:deepling_priest": true
+			"discerning_the_eldritch:electromancer": true
+			"legendary_monsters:ambusher": true
+			"irons_spellbooks:priest": true
+			"minecraft:panda": true
+			"legendary_monsters:withered_abomination": true
+			"minecraft:zombie": true
+			"cataclysm:royal_draugr": true
+			"legendary_monsters:frostbitten_golem": true
+			"cataclysm:wadjet": true
+			"legendary_monsters:fractured": true
+			"minecraft:wither_skeleton": true
+			"minecraft:zoglin": true
+			"minecraft:bogged": true
+			"minecraft:zombie_horse": true
+			"legendary_monsters:haunted_guard": true
+			"minecraft:vex": true
+			"cataclysm:hippocamtus": true
+			"minecraft:tropical_fish": false
+			"cataclysm:lionfish": true
+			"minecraft:ravager": true
+			"legendary_monsters:lava_eater": true
+			"discerning_the_eldritch:apothic_acolyte": true
+			"minecraft:cave_spider": true
+			"quark:shiba": true
+			"discerning_the_eldritch:apothic_summoner": true
+			"minecraft:shulker": true
+			"minecraft:villager": true
+			"cataclysm:ender_guardian": true
+			"discerning_the_eldritch:sightless_maw": true
+			"cataclysm:ignited_revenant": true
+			"minecraft:piglin_brute": true
+			"alshanex_familiars:archmage_pet": true
+			"cataclysm:symbiocto": true
+			"minecraft:wandering_trader": true
+			"minecraft:phantom": true
+			"discerning_the_eldritch:blood_cultist_captain": true
+			"legendary_monsters:bomber": true
+			"minecraft:piglin": true
+			"minecraft:slime": true
+			"minecraft:pufferfish": false
+			"irons_spellbooks:summoned_zombie": true
+			"legendary_monsters:chorusling": true
+			"minecraft:skeleton_horse": true
+			"minecraft:warden": true
+			"cataclysm:deepling_angler": true
+			"minecraft:llama": true
+			"minecraft:husk": true
+			"cataclysm:kobolediator": true
+			"cataclysm:koboleton": true
+			"irons_spellbooks:summoned_polar_bear": true
+			"cataclysm:deepling": true
+			"cataclysm:netherite_monstrosity": true
+			"minecraft:dolphin": true
+			"quark:wraith": true
+			"minecraft:witch": true
+			"minecraft:rabbit": true
+			"legendary_monsters:endersent": true
+			"mutantmonsters:endersoul_clone": true
+			"minecraft:pillager": true
+			"legendary_monsters:annihilation_pursuer": true
+			"minecraft:fox": true
+			"cataclysm:ender_golem": true
+			"cataclysm:netherite_ministrosity": true
+			"legendary_monsters:ancient_guardian": true
+			"legendary_monsters:warped_fungussus": true
+			"irons_spellbooks:cultist": true
+			"minecraft:evoker": true
+			"mutantmonsters:mutant_enderman": true
+			"minecraft:endermite": true
+			"legendary_monsters:the_obliterator": true
+			"cataclysm:deepling_warlock": true
+			"quark:forgotten": true
+			"cataclysm:urchinkin": true
+			"cataclysm:endermaptera": true
+			"legendary_monsters:flameborn_guard": true
+			"cataclysm:ignis": true
+			"minecraft:frog": true
+			"minecraft:zombified_piglin": true
+			"darkdoppelganger:dark_doppelganger": true
+			"cataclysm:ignited_berserker": true
+			"minecraft:allay": true
+			"minecraft:ocelot": true
+			"minecraft:spider": true
+			"minecraft:cod": false
+			"cataclysm:modern_remnant": true
+			"cataclysm:the_baby_leviathan": true
+			"minecraft:vindicator": true
+			"legendary_monsters:skeloraptor": true
+			"minecraft:donkey": true
+			"minecraft:axolotl": true
+			"irons_spellbooks:archevoker": true
+			"minecraft:skeleton": true
+			"minecraft:cat": true
+			"cataclysm:scylla": true
+			"minecraft:enderman": true
+			"cataclysm:deepling_brute": true
+			"minecraft:mooshroom": true
+			"minecraft:stray": true
+			"cataclysm:coral_golem": true
+			"minecraft:glow_squid": true
+			"legendary_monsters:skeletosaurus": true
+			"legendary_monsters:overgrown_colossus": true
+			"irons_spellbooks:pyromancer": true
+			"legendary_monsters:hovering_hurricane": true
+			"alshanex_familiars:dragon_warrior_pet": true
+			"minecraft:ghast": true
+			"irons_spellbooks:apothecarist": true
+			"minecraft:armadillo": true
+			"minecraft:sheep": true
+			"discerning_the_eldritch:ascended_one": true
+			"legendary_monsters:shulker_mimic": true
+			"minecraft:polar_bear": true
+			"legendary_monsters:flameborn_warrior": true
+			"irons_spellbooks:summoned_skeleton": true
+			"minecraft:pig": true
+			"minecraft:bat": true
+			"cataclysm:amethyst_crab": true
+			"minecraft:blaze": true
+			"cataclysm:drowned_host": true
+			"minecraft:goat": true
+			"legendary_monsters:fractured_apostle": true
+			"irons_spellbooks:summoned_vex": true
+			"minecraft:camel": true
+			"discerning_the_eldritch:blood_cultist_witch": true
+			"darkdoppelganger:dark_doppelganger_minion": true
+			"allthemodium:piglich": true
+			"alshanex_familiars:druid_pet": true
+			"minecraft:guardian": true
+			"irons_spellbooks:necromancer": true
+			"legendary_monsters:stratling": true
+			"alshanex_familiars:hunter_pet": true
+			"minecraft:squid": true
+			"mutantmonsters:mutant_creeper": true
+			"legendary_monsters:resurrected_knight": true
+			"cataclysm:the_prowler": true
+			"legendary_monsters:spiky_bug": true
+			"goblintraders:goblin_trader": true
+			"legendary_monsters:haunted_knight": true
+			"minecraft:wolf": true
+			"minecraft:salmon": false
+			"minecraft:strider": true
+			"minecraft:zombie_villager": true
+			"irons_spellbooks:cryomancer": true
+			"cataclysm:ancient_remnant": true
+			"minecraft:breeze": true
+			"minecraft:cow": true
+			"minecraft:creeper": true
+			"minecraft:drowned": true
+			"legendary_monsters:wandering_eye": true
+			"cataclysm:the_watcher": true
+			"goblintraders:vein_goblin_trader": true
+			"minecraft:turtle": true
+			"legendary_monsters:flame_drifter": true
+			"cataclysm:aptrgangr": true
+			"minecraft:trader_llama": true
+			"cataclysm:elite_draugr": true
+			"minecraft:chicken": true
+			"minecraft:parrot": true
+			"legendary_monsters:beheaded_knight": true
+			"minecraft:magma_cube": true
+			"minecraft:bee": true
+			"legendary_monsters:posessed_paladin": true
+			"legendary_monsters:dune_sentinel": true
+			"minecraft:elder_guardian": true
+			"irons_spellbooks:cursed_armor_stand": true
+			"minecraft:illusioner": true
+			"minecraft:hoglin": true
+			"discerning_the_eldritch:blood_cultist_mage": true
+			"cataclysm:coralssus": true
+			"cataclysm:cindaria": true
+			"legendary_monsters:mossy_golem": true
+			"discerning_the_eldritch:apothic_crusader": true
+			"minecraft:horse": true
+			"minecraft:wither": true
+			"legendary_monsters:cloud_golem": true
+			"mutantmonsters:mutant_skeleton": true
+			"discerning_the_eldritch:blood_matriarch": true
+		}
+		
+		# Minimap font scaling (values not a multiple of 0.5 may look bad)
+		# Default: 0.5
+		# Range: 0.1 ~ 5.0
+		font_scale: 0.5d
+		
+		# Info hidden under minimap
+		# Default: ["ftbchunks:fps", "ftbchunks:game_time", "ftbchunks:real_time", "ftbchunks:debug"]
+		info_hidden: [
+			"ftbchunks:fps"
+			"ftbchunks:game_time"
+			"ftbchunks:real_time"
+			"ftbchunks:debug"
+		]
+		
+		# Info displayed under minimap
+		# Default: ["ftbchunks:player_pos", "ftbchunks:biome", "ftbchunks:zone", "ftbchunks:fps", "ftbchunks:game_time", "ftbchunks:real_time", "ftbchunks:debug"]
+		info_order: [
+			"ftbchunks:player_pos"
+			"ftbchunks:biome"
+			"ftbchunks:zone"
+			"ftbchunks:fps"
+			"ftbchunks:game_time"
+			"ftbchunks:real_time"
+			"ftbchunks:debug"
+		]
+		info_settings: { }
+		
+		# Entities in minimap will be larger
+		# Default: false
+		large_entities: false
+		
+		# Minimap will not rotate
+		# Default: true
+		locked_north: true
+		
+		# Show player heads on minimap
+		# Default: true
+		player_heads: true
+		
+		# Mode for the pointer icon to render on full screen minimap
+		# Default: "both"
+		# Valid values: "face", "pointer", "both"
+		pointer_icon_mode: "both"
+		
+		# Mode for the pointer icon to render on minimap
+		# Default: "both"
+		# Valid values: "face", "pointer", "both"
+		pointer_icon_mode_minimap: "both"
+		
+		# Enables minimap to show up in corner
+		# Default: "top_right"
+		# Valid values: "bottom_left", "left", "top_left", "top_right", "right", "bottom_right"
+		position: "top_right"
+		
+		# Applied a conditional check to the offset. When set to anything other that None, the offset will apply only to the selected minimap position.
+		# When set to none and the maps offset is greater than 0, the offset will apply to all directions
+		# Default: "none"
+		# Valid values: "bottom_left", "left", "top_left", "top_right", "right", "bottom_right", "none"
+		position_offset_condition: "none"
+		
+		# Changes the maps X offset from it's origin point. When on the Left, the map will be pushed out from the left, then from the right when on the right.
+		# Default: 0
+		# Range: -∞ ~ +∞
+		position_offset_x: 0
+		
+		# Changes the maps X offset from it's origin point. When on the Left, the map will be pushed out from the left, then from the right when on the right.
+		# Default: 0
+		# Range: -∞ ~ +∞
+		position_offset_y: 0
+		
+		# Size minimap proportional to screen width (and scale)
+		# Default: true
+		proportional: true
+		
+		# Draw reticle lines on minimap
+		# Default: true
+		reticle: true
+		
+		# Scale of minimap
+		# Default: 1.0
+		# Range: 0.25 ~ 4.0
+		scale: 1.0d
+		
+		# Always show player on minimap, even when rotation not locked
+		# Default: true
+		show_player_when_unlocked: true
+		
+		# Draw a square minimap instead of a circular one
+		# Default: false
+		square: false
+		
+		# Show text above minimap
+		# Default: false
+		text_above_minimap: false
+		
+		# Minimap visibility
+		# Default: 255
+		# Range: 0 ~ 255
+		visibility: 255
+		
+		# Show waypoints on minimap
+		# Default: true
+		waypoints: true
+		
+		# Zoom distance of the minimap
+		# Default: 1.0
+		# Range: 1.0 ~ 4.0
+		zoom: 1.0d
+	}
+	waypoints: {
+		# Automatically remove death waypoints if closer than this many blocks away (distance of 0 disables removal)
+		# Default: 0
+		# Range: 0 ~ 2147483647
+		death_waypoint_autoremove_distance: 0
+		
+		# Enables creation of death waypoints
+		# Default: true
+		death_waypoints: true
+		
+		# Show waypoints in world
+		# Default: true
+		in_world_waypoints: true
+		
+		# Minimum distance before waypoint dots start to fade
+		# Default: 1.0
+		# Range: 1.0 ~ 200.0
+		waypoint_dot_fade_distance: 1.0d
+		
+		# Minimum distance before waypoint beacons start to fade
+		# Default: 12.0
+		# Range: 1.0 ~ 200.0
+		waypoint_fade_distance: 12.0d
+		
+		# How close player crosshair needs to be to in-world waypoints to show waypoint labels
+		# Default: 1.0
+		# Range: 1.0 ~ 10.0
+		waypoint_focus_distance: 1.0d
+		
+		# How much do in-world waypoints enlarge when the player crosshair is close
+		# Default: 2.0
+		# Range: 1.0 ~ 10.0
+		waypoint_focus_scale: 2.0d
+		
+		# Maximum distance at which waypoints are drawn
+		# Default: 5000.0
+		# Range: 1.0 ~ 2.147483647E9
+		waypoint_max_distance: 5000.0d
+	}
+}

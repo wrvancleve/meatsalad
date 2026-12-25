@@ -1,0 +1,28 @@
+{
+  "entity": "minecraft:phantom",
+  "name": {
+    "translate": "data_models.meatsalad.phantom_augmented",
+    "color": "#0AB405"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.phantom",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:phantom_membrane",
+      "count": 12
+    }
+  ]
+}

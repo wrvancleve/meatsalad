@@ -1,0 +1,32 @@
+{
+  "entity": "minecraft:horse",
+  "variants": ["minecraft:donkey", "minecraft:mule"],
+  "name": {
+    "translate": "entity.minecraft.horse",
+    "color": "#411D0B"
+  },
+  "display": {
+    "scale": 1
+  },
+  "attunement": {
+    "attunable": true,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.horse",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:leather",
+      "count": 16
+    }
+  ]
+}

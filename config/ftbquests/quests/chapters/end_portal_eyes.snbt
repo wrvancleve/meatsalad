@@ -1,0 +1,484 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "end_portal_eyes"
+	group: "71131259D3864CDF"
+	icon: {
+		id: "endrem:magical_eye"
+	}
+	id: "054122EF36C6BBCA"
+	order_index: 0
+	quest_links: [
+		{
+			id: "7F1FB238AE706D3C"
+			linked_quest: "65A294655464D962"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "10E0AEDBC432C16E"
+			linked_quest: "499B2E57AC0D5499"
+			x: 4.0d
+			y: 1.5d
+		}
+	]
+	quests: [
+		{
+			id: "1AD49EC49B3AA4ED"
+			rewards: [
+				{
+					id: "1BA7FAD29C4387D0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "673A7A66FF3AD51A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:story/enter_the_nether"
+				criterion: ""
+				id: "37C0400CB1B47E76"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1AD49EC49B3AA4ED"]
+			id: "101842F545E59C95"
+			rewards: [
+				{
+					id: "088680679238831E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4E042096BAA0D1BD"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "69047A4D830737D8"
+				item: { count: 1, id: "endrem:nether_eye" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			id: "7AAF8D8E6B31F3EF"
+			rewards: [
+				{
+					id: "3D067CDF97BD09FC"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4766AA4E67FB975B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "7A4DE47FDE15F763"
+				item: { count: 1, id: "endrem:evil_eye" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1AD49EC49B3AA4ED"]
+			id: "5E00BE411BE7D543"
+			rewards: [
+				{
+					id: "382E50C8BBC5CA83"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "583762036D1D5756"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "44C2E6D97D592A03"
+				item: { count: 1, id: "endrem:cursed_eye" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			id: "51D30E40CFCECB6D"
+			rewards: [
+				{
+					id: "15913EACAB176B6E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6B9D20767485C3D1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "57E65FE8C64D0722"
+				item: { count: 1, id: "endrem:old_eye" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			id: "3C80E4A8E3B779A3"
+			rewards: [
+				{
+					id: "211F48FDF7A6A6D6"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5FF9DBF12F100539"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "4ED21D6DF38C901D"
+				item: { count: 1, id: "endrem:exotic_eye" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			id: "57F70ABC2AEB291A"
+			rewards: [
+				{
+					id: "49369ABFC0140ACA"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3994BE2D99BB143D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "32CCE41B9AA3B797"
+				item: { count: 1, id: "endrem:guardian_eye" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			id: "597C0CAC1F8A860F"
+			rewards: [
+				{
+					id: "461A80823B10C03E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7092090CE08A595B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "2F8A29A04CBFD365"
+				item: { count: 1, id: "endrem:wither_eye" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			id: "31AB50D1808D8693"
+			rewards: [
+				{
+					id: "6FB4642AD2904218"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "02E0B8DFCADC83E9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "5FF3BC1E2BDB2B7B"
+				item: { count: 1, id: "endrem:undead_eye" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			id: "6BA6F22562E68847"
+			rewards: [
+				{
+					id: "40E833D91DA25118"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2AF45151321CBE34"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "6B1C37762D5675B1"
+				item: { count: 1, id: "endrem:black_eye" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			id: "1E61B1706DA783BD"
+			rewards: [
+				{
+					id: "030C40295F0B76D0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5B445EE5A0D5C49B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "0986E0C61DD864EA"
+				item: { count: 1, id: "endrem:cold_eye" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			id: "40C276E6A69792C2"
+			rewards: [
+				{
+					id: "5050F8BC71C1A4A9"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "41CD0C33B5B48B00"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "58E395495D356B00"
+				item: { count: 1, id: "endrem:lost_eye" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0E20B766297626C6"]
+			id: "58D139D963ECBDBE"
+			rewards: [
+				{
+					id: "21921C93AEEB7799"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "586CA9AA262C2587"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "31FC56966A0156B5"
+				item: { count: 1, id: "endrem:magical_eye" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["44B07E1229F32005"]
+			id: "0E20B766297626C6"
+			rewards: [
+				{
+					id: "31CF5B4E9DFF0FD1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2C2D85D0B4EF671D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				advancement: "meatsalad:enter_the_other"
+				criterion: ""
+				id: "0B71BA828722F22C"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"65A294655464D962"
+				"499B2E57AC0D5499"
+			]
+			dependency_requirement: "one_completed"
+			id: "44B07E1229F32005"
+			rewards: [
+				{
+					id: "25E3E609149DF9CE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "24DF37B2C9973C08"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				id: "5FB4FFE65C2FE94B"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/allthemodium)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"6BA6F22562E68847"
+				"1E61B1706DA783BD"
+				"5E00BE411BE7D543"
+				"7AAF8D8E6B31F3EF"
+				"3C80E4A8E3B779A3"
+				"57F70ABC2AEB291A"
+				"40C276E6A69792C2"
+				"58D139D963ECBDBE"
+				"101842F545E59C95"
+				"51D30E40CFCECB6D"
+				"31AB50D1808D8693"
+				"597C0CAC1F8A860F"
+			]
+			id: "0A698A8C4A46E805"
+			rewards: [
+				{
+					count: 64
+					id: "76722AF20892509E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "427278C9BC733C9C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				disable_toast: true
+				id: "6AD4C0B445783F49"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(endrem:eyes_of_ender)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "03BF799FEA0D5AAF"
+			rewards: [
+				{
+					id: "55B952557D1E7205"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "43CEA618A199E9F8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "0360EB1585CEA3EF"
+				item: { count: 1, id: "explorerscompass:explorerscompass" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: 2.25d
+		}
+	]
+}

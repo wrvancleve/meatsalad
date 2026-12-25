@@ -1,0 +1,108 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:raw_materials/iron"
+      }
+    }
+  ],
+  "type": "industrialforegoing:laser_drill_ore",
+  "catalyst": {
+    "item": "industrialforegoing:brown_laser_lens"
+  },
+  "output": {
+    "tag": "c:raw_materials/iron"
+  },
+  "rarity": [
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 255,
+      "depth_min": 80,
+      "dimension_filter": {
+        "blacklist": [
+          "minecraft:the_nether",
+          "allthemodium:mining",
+          "allthemodium:the_other",
+          "minecraft:the_end"
+        ],
+        "whitelist": ["minecraft:overworld"]
+      },
+      "weight": 15
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 176,
+      "depth_min": 113,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:mining"]
+      },
+      "weight": 12
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 79,
+      "depth_min": -63,
+      "dimension_filter": {
+        "blacklist": [
+          "minecraft:the_nether",
+          "allthemodium:mining",
+          "allthemodium:the_other",
+          "minecraft:the_end"
+        ],
+        "whitelist": ["minecraft:overworld"]
+      },
+      "weight": 10
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 247,
+      "depth_min": 177,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:mining"]
+      },
+      "weight": 10
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 112,
+      "depth_min": 1,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:mining"]
+      },
+      "weight": 9
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 255,
+      "depth_min": -24,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:the_other"]
+      },
+      "weight": 8
+    }
+  ]
+}

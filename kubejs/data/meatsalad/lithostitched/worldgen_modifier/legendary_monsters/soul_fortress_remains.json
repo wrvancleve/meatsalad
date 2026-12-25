@@ -1,0 +1,5 @@
+{
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "legendary_monsters:soul_fortress_remains",
+  "structures": ["legendary_monsters:soul_fortress_remains"]
+}

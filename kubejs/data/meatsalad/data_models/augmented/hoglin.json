@@ -1,0 +1,37 @@
+{
+  "entity": "minecraft:hoglin",
+  "name": {
+    "translate": "data_models.meatsalad.hoglin_augmented",
+    "color": "#E8A074"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.hoglin",
+  "fabricator_drops": [
+    {
+      "optional": true,
+      "id": "irons_spellbooks:hogskin",
+      "count": 12
+    },
+    {
+      "id": "minecraft:porkchop",
+      "count": 48
+    },
+    {
+      "id": "minecraft:leather",
+      "count": 24
+    }
+  ]
+}

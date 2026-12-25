@@ -1,0 +1,13 @@
+{
+  "group": "MeatSalad",
+  "display_name": {
+    "text": "Posessed Paladin Treasure Bag"
+  },
+  "loot_table": "meatsalad:bags/posessed_paladin",
+  "rarity": "rare",
+  "bag_color": "#FF636C6F",
+  "bag_overlay_color": "#FF828C90",
+  "bag_string_color": "#FF3FE3ED",
+  "drops_from_groups": [],
+  "visible": true
+}

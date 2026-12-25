@@ -1,0 +1,31 @@
+{
+  "entity": "minecraft:slime",
+  "name": {
+    "translate": "entity.minecraft.slime",
+    "color": "#7BCA62"
+  },
+  "display": {
+    "scale": 2.0
+  },
+  "attunement": {
+    "attunable": true,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.slime",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:slime_ball",
+      "count": 32
+    }
+  ]
+}

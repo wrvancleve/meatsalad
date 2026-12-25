@@ -1,0 +1,5 @@
+{
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "legendary_monsters:warped_fungussus_nest",
+  "structures": ["legendary_monsters:warped_fungussus_nest"]
+}

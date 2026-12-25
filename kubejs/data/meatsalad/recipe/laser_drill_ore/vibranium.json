@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:raw_materials/vibranium"
+      }
+    }
+  ],
+  "type": "industrialforegoing:laser_drill_ore",
+  "catalyst": {
+    "item": "industrialforegoing:green_laser_lens"
+  },
+  "output": {
+    "tag": "c:raw_materials/vibranium"
+  },
+  "rarity": [
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 40,
+      "depth_min": -63,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:the_other"]
+      },
+      "weight": 1
+    }
+  ]
+}

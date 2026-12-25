@@ -1,0 +1,13 @@
+{
+  "group": "MeatSalad",
+  "display_name": {
+    "text": "Celestial Treasure Bag"
+  },
+  "loot_table": "meatsalad:bags/celestial",
+  "rarity": "rare",
+  "bag_color": "#FFA6D9FF",
+  "bag_overlay_color": "#FF167F8D",
+  "bag_string_color": "#FFFFE6A6",
+  "drops_from_groups": [],
+  "visible": true
+}

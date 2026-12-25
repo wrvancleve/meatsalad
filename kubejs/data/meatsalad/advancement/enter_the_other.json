@@ -1,0 +1,25 @@
+{
+  "parent": "meatsalad:root",
+  "criteria": {
+    "entered_other": {
+      "conditions": {
+        "to": "allthemodium:the_other"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.meatsalad.enter_the_other.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "allthemodium:ancient_stone"
+    },
+    "title": {
+      "translate": "advancements.meatsalad.enter_the_other.title"
+    }
+  },
+  "requirements": [["entered_other"]],
+  "sends_telemetry_event": true
+}

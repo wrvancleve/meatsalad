@@ -4,7 +4,7 @@ ServerEvents.recipes(event => {
     ' FI',
     'I  '
   ], {
-    I: '#forge:ingots/iron',
+    I: '#c:ingots/iron',
     F: 'minecraft:flint'
   }, Item.of('pipez:wrench'))
 })

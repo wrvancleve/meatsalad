@@ -1,0 +1,36 @@
+{
+  "entity": "minecraft:ghast",
+  "name": {
+    "translate": "data_models.meatsalad.ghast_augmented",
+    "color": "#F0F0F0"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "y_offset": 4,
+    "scale": 0.25
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.ghast",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:ghast_tear",
+      "count": 24
+    },
+    {
+      "id": "minecraft:gunpowder",
+      "count": 48
+    }
+  ]
+}

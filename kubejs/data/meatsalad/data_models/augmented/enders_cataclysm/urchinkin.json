@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:urchinkin",
+  "name": {
+    "translate": "data_models.meatsalad.urchinkin_augmented",
+    "color": "#2A1051"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "trivia.meatsalad.urchinkin",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:lacrima",
+      "count": 6
+    }
+  ]
+}

@@ -1,0 +1,707 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "genesis_crystal"
+	group: "71131259D3864CDF"
+	icon: {
+		id: "meatsalad:genesis_crystal"
+	}
+	id: "489BB85B0FEB514C"
+	order_index: 1
+	quest_links: [{
+		id: "14AD2EA1285DE7AB"
+		linked_quest: "694959841624B137"
+		shape: "rsquare"
+		x: -6.5d
+		y: -1.0d
+	}]
+	quests: [
+		{
+			dependencies: [
+				"3A22270DBAE040C6"
+				"069C06D524331A39"
+				"4CF32358DB48CAE9"
+				"3FCEEA11718C4D4D"
+				"6E7831329143B8B0"
+				"15428E20DA149191"
+			]
+			id: "065E3C53BE58D514"
+			rewards: [
+				{
+					id: "48C8F136F7E4211E"
+					item: {
+						count: 1
+						id: "meatsalad:genesis_crystal"
+					}
+					type: "item"
+				}
+				{
+					count: 256
+					id: "7333D2362000157E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0C295CAD8B5CA1F2"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "746C8F7D8BD29C4F"
+				item: { count: 1, id: "meatsalad:genesis_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "1966BCD81E10580C"
+			rewards: [
+				{
+					id: "33C5788CF7D0BE98"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2B4E9391F15C310F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "2D8D2BE518F05F9F"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["694959841624B137"]
+			id: "7C9C9ECDD9E8BF17"
+			rewards: [
+				{
+					id: "27B66F1E121EC568"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "421069A2546247A6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "34C74F4252230888"
+				item: { count: 1, id: "meatsalad:ender_star" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"64C2582B5628A4F5"
+				"753E09B7C69F0CA8"
+			]
+			id: "15428E20DA149191"
+			rewards: [
+				{
+					id: "47AC437B0E0284CB"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "316E521CA013A35B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "67DD80B9B214BD5D"
+				item: { count: 1, id: "extendedcrafting:ultimate_singularity" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4F6AD8B731E3B92C"]
+			id: "4CF32358DB48CAE9"
+			rewards: [
+				{
+					id: "506332E382DFC62B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7E909CBE08799C13"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "166CC5FB75065DC1"
+				item: { count: 1, id: "meatsalad:exodium" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6F6E13E6EAC3D4B0"]
+			id: "28073649AC7975DF"
+			rewards: [
+				{
+					id: "0060340EBC8C13BD"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63CB7E0320F3FE25"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "3B31A8AE08D33FEC"
+				item: { count: 1, id: "meatsalad:luminite" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["61872326B2EF04E6"]
+			id: "0FAC129325E13089"
+			rewards: [
+				{
+					id: "6A19F90C2E8FE5BF"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "48FD9EF2C3C5822A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "4BB2B882E8AA1059"
+				item: { count: 1, id: "meatsalad:sanguinite" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "3FCEEA11718C4D4D"
+			rewards: [
+				{
+					id: "60353B1946955DAE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "35DDE49F36FB8669"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1E2161088F6A14E6"
+				item: { count: 1, id: "meatsalad:lost_illusion" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6F6E13E6EAC3D4B0"]
+			id: "6E7831329143B8B0"
+			rewards: [
+				{
+					id: "34D1CFD92B1D8B01"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4EB1F29E1B4C7FF8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "060CFD6C06B33442"
+				item: { count: 1, id: "meatsalad:manifest_illusion" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			id: "1FAE6A2997DF8372"
+			rewards: [
+				{
+					id: "6FF4987F086D3B98"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7C39389CB6B25F08"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "39844E1E92F59020"
+				item: { count: 1, id: "meatsalad:nebula_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			id: "3EA637B420F50E8A"
+			rewards: [
+				{
+					id: "7CD08BDC6B5F2483"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "32B8130656B9DCC4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "457E91F8EE37C7FD"
+				item: { count: 1, id: "meatsalad:dark_matter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			id: "3A22270DBAE040C6"
+			rewards: [
+				{
+					id: "6B27E94FE539DBF3"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1584BB7B2A1A8B3C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "050897C72DC069C7"
+				item: { count: 1, id: "meatsalad:heart_of_the_forgotten" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			id: "069C06D524331A39"
+			rewards: [
+				{
+					id: "22D8707B27066CD7"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "31C070F84FD3802B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "0CEDF3AB50637F48"
+				item: { count: 1, id: "meatsalad:empowered_remnant" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3EA637B420F50E8A"
+				"1FAE6A2997DF8372"
+				"7C9C9ECDD9E8BF17"
+				"1966BCD81E10580C"
+				"497D59EC226B504E"
+			]
+			id: "61872326B2EF04E6"
+			rewards: [
+				{
+					id: "0012430B8659ED70"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3ED4656A0DE9AE86"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "797FE3B74A482829"
+				item: { components: { "gateways:gateway": "meatsalad:ancient" }, count: 1, id: "gateways:gate_pearl" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0FAC129325E13089"]
+			id: "6F6E13E6EAC3D4B0"
+			rewards: [
+				{
+					id: "2622BB9BB87000FE"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "411DE02859EF9F88"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "6A785BB128616823"
+				item: { components: { "gateways:gateway": "meatsalad:celestial" }, count: 1, id: "gateways:gate_pearl" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["28073649AC7975DF"]
+			id: "4F6AD8B731E3B92C"
+			rewards: [
+				{
+					id: "0F44DB7232960B51"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "54AAAF32179CC81E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "2882405874D3C736"
+				item: { components: { "gateways:gateway": "meatsalad:empyrean" }, count: 1, id: "gateways:gate_pearl" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			id: "753E09B7C69F0CA8"
+			rewards: [
+				{
+					id: "4360F7896EF4436B"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3E79A53C30C4D388"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "0CBEA9086EB55A77"
+				item: { count: 1, id: "extendedcrafting:compressor" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "64C2582B5628A4F5"
+			rewards: [
+				{
+					id: "087E07B98393D1E8"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "722C37FCB493F1C5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "46D413381705B532"
+				item: { count: 1, id: "extendedcrafting:ultimate_table" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "497D59EC226B504E"
+			rewards: [
+				{
+					id: "2ABE266FBA8DF4E0"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3E6CA86A1BC1BBE8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "2A8B058387F3DC39"
+				item: { count: 1, id: "meatsalad:mystery_goo" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			id: "6FBBA6765E8FB6CB"
+			rewards: [
+				{
+					id: "0C8C4CC5A54B4BB4"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3A4F6AAAB8AB7F4D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1BD9E5D4F923E723"
+				item: { count: 1, id: "hostilenetworks:blank_data_model" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -0.5d
+		}
+		{
+			id: "74BACF9087E11031"
+			rewards: [
+				{
+					id: "103242C3B18F5DE1"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0E90F9622EBEE487"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "476485B9EBBB1E64"
+				item: { count: 1, id: "hostilenetworks:deep_learner" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			id: "7C1D875D422D7657"
+			rewards: [
+				{
+					id: "47C685680A998E78"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0AA65F489557E3D4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "47E98795E8008E3B"
+				item: { count: 1, id: "hostilenetworks:sim_chamber" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			id: "0F00296ABC73E727"
+			rewards: [
+				{
+					id: "0455F1ED80DD4C27"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4218BB8DFF23DE6D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1AE78CC5FFFD1347"
+				item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			id: "35ED9E7DB8B742D0"
+			rewards: [
+				{
+					id: "310BEEA5365C8A7A"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6A32D9C3C47EA9F4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "50521FFAEBBA7811"
+				item: { count: 1, id: "industrialforegoing:ore_laser_base" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			id: "493ABB1495A24999"
+			rewards: [
+				{
+					id: "3A9DCC4E552459E4"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2F06DE804E9DC0C2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "30DB46EDACE69195"
+				item: { count: 1, id: "industrialforegoing:laser_drill" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+	]
+}

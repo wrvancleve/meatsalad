@@ -1,0 +1,37 @@
+{
+  "entity": "minecraft:magma_cube",
+  "variants": [],
+  "name": {
+    "translate": "data_models.meatsalad.magma_cube_augmented",
+    "color": "#CC2200"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 2
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.magma_cube",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:magma_cream",
+      "count": 48
+    },
+    {
+      "id": "reliquary:molten_core",
+      "optional": true,
+      "count": 3
+    }
+  ]
+}

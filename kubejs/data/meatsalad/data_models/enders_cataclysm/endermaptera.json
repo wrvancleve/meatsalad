@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:endermaptera",
+  "name": {
+    "translate": "entity.cataclysm.endermaptera",
+    "color": "#3C284F"
+  },
+  "attunement": {
+    "attunable": true,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "trivia.meatsalad.endermaptera",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:void_jaw",
+      "count": 8
+    }
+  ]
+}

@@ -1,12 +1,37 @@
 {
-    "ordinal": 0,
-    "color": "#808080",
-    "material": "apotheosis:common_material",
-	"weight": 400,
-	"quality": 0,
-	"rules": [{
-			"type": "stat",
-			"chance": 1.0
-		}
-	]
+  "type": "apotheosis:rarity",
+  "color": "#808080",
+  "invader_sound": "minecraft:intentionally_empty",
+  "material": "apotheosis:mysterious_scrap_metal",
+  "render_data": {
+    "beam_height": 0.0,
+    "beam_radius": 0.035,
+    "beam_texture": "apotheosis:textures/rarity/beam.png",
+    "glow_radius": 0.065,
+    "glow_texture": "apotheosis:textures/rarity/glow.png"
+  },
+  "rules": [
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    }
+  ],
+  "sort_index": 300,
+  "weights": {
+    "haven": {
+      "weight": 600
+    },
+    "frontier": {
+      "weight": 600
+    },
+    "ascent": {
+      "weight": 0
+    },
+    "summit": {
+      "weight": 0
+    },
+    "pinnacle": {
+      "weight": 0
+    }
+  }
 }

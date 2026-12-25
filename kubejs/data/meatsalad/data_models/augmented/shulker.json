@@ -1,0 +1,32 @@
+{
+  "entity": "minecraft:shulker",
+  "name": {
+    "translate": "data_models.meatsalad.shulker_augmented",
+    "color": "#976797"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.shulker",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:shulker_shell",
+      "count": 12
+    },
+    {
+      "id": "meatsalad:nebula_dust",
+      "count": 4
+    }
+  ]
+}

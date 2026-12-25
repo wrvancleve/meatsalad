@@ -1,0 +1,31 @@
+{
+  "entity": "minecraft:endermite",
+  "name": {
+    "translate": "data_models.meatsalad.endermite_augmented",
+    "color": "#423150"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 1
+  },
+  "sim_cost": 48,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "trivia.meatsalad.endermite",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:end_stone",
+      "count": 2
+    }
+  ]
+}

@@ -1,747 +1,383 @@
 {
-    "size": "large",
-    "color": "#012A39",
-    "waves": [
+  "type": "gateways:normal",
+  "size": "large",
+  "color": "#012A39",
+  "waves": [
+    {
+      "max_wave_time": 1200,
+      "setup_time": 100,
+      "entities": [
         {
-            "entities": [
-                {
-                    "entity": "minecraft:vindicator",
-                    "count": 5
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 600,
-            "setup_time": 100
-        },
-        {
-            "entities": [
-                {
-                    "entity": "minecraft:evoker",
-                    "count": 3
-                },
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "count": 3
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 600,
-            "setup_time": 100
-        },
-        {
-            "entities": [
-                {
-                    "entity": "minecraft:vindicator",
-                    "count": 5
-                },
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "count": 3
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 600,
-            "setup_time": 100
-        },
-        {
-            "entities": [
-                {
-                    "entity": "minecraft:vindicator",
-                    "count": 5
-                },
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "count": 3
-                },
-                {
-                    "entity": "minecraft:evoker",
-                    "count": 3
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 900,
-            "setup_time": 150
-        },
-        {
-            "entities": [
-                {
-                    "entity": "minecraft:vindicator",
-                    "count": 8
-                },
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "count": 5
-                },
-                {
-                    "entity": "minecraft:evoker",
-                    "count": 3
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.20
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 900,
-            "setup_time": 150
-        },
-        {
-            "entities": [
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "count": 6
-                },
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "desc": "name.gateways.withered_ranger",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.withered_ranger\",\"color\":\"red\"}"
-                    },
-                    "modifiers": [
-                        {
-                            "type": "gateways:gear_set",
-                            "gear_set": "gateways:chain_with_bow"
-                        },
-                        {
-                            "attribute": "attributeslib:arrow_damage",
-                            "operation": "multiply_base",
-                            "value": 0.2
-                        }
-                    ],
-                    "count": 1,
-                    "finalize_spawn": false
-                },
-                {
-                    "entity": "allthemodium:piglich",
-                    "count": 1
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.20
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 900,
-            "setup_time": 150
-        },
-        {
-            "entities": [
-                {
-                    "entity": "minecraft:vindicator",
-                    "count": 8
-                },
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "count": 5
-                },
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "desc": "name.gateways.withered_ranger",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.withered_ranger\",\"color\":\"red\"}"
-                    },
-                    "modifiers": [
-                        {
-                            "type": "gateways:gear_set",
-                            "gear_set": "gateways:chain_with_bow"
-                        },
-                        {
-                            "attribute": "attributeslib:arrow_damage",
-                            "operation": "multiply_base",
-                            "value": 0.2
-                        }
-                    ],
-                    "count": 3,
-                    "finalize_spawn": false
-                },
-                {
-                    "entity": "minecraft:evoker",
-                    "count": 3
-                },
-                {
-                    "entity": "allthemodium:piglich",
-                    "count": 1
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.20
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 1200,
-            "setup_time": 200
-        },
-        {
-            "entities": [
-                {
-                    "entity": "minecraft:vindicator",
-                    "desc": "name.gateways.corrupted_vindicator",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.corrupted_vindicator\",\"color\":\"red\"}"
-                    },
-                    "modifiers": [
-                        {
-                            "type": "gateways:gear_set",
-                            "gear_set": "gateways:gold_with_axe"
-                        },
-                        {
-                            "attribute": "generic.max_health",
-                            "operation": "ADDITION",
-                            "value": 30
-                        },
-                        {
-                            "attribute": "attributeslib:armor_shred",
-                            "operation": "ADDITION",
-                            "value": 0.5
-                        },
-                        {
-                            "attribute": "attributeslib:prot_shred",
-                            "operation": "ADDITION",
-                            "value": 0.25
-                        },
-                        {
-                            "attribute": "generic.attack_knockback",
-                            "operation": "ADDITION",
-                            "value": 2.5
-                        },
-                        {
-                            "attribute": "generic.knockback_resistance",
-                            "operation": "ADDITION",
-                            "value": 0.25
-                        },
-                        {
-                            "attribute": "attributeslib:life_steal",
-                            "operation": "ADDITION",
-                            "value": 0.10
-                        }
-                    ],
-                    "count": 2,
-                    "finalize_spawn": false
-                },
-                {
-                    "entity": "minecraft:vindicator",
-                    "count": 8
-                },
-                {
-                    "entity": "minecraft:evoker",
-                    "count": 3
-                },
-                {
-                    "entity": "allthemodium:piglich",
-                    "count": 1,
-                    "modifiers": [
-                        {
-                            "attribute": "minecraft:generic.movement_speed",
-                            "operation": "MULTIPLY_BASE",
-                            "value": 0.05
-                        }
-                    ]
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.20
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 1500,
-            "setup_time": 200
-        },
-        {
-            "entities": [
-                {
-                    "entity": "minecraft:vindicator",
-                    "desc": "name.gateways.corrupted_vindicator",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.corrupted_vindicator\",\"color\":\"red\"}",
-                        "IsImmuneToZombification": true
-                    },
-                    "modifiers": [
-                        {
-                            "type": "gateways:gear_set",
-                            "gear_set": "gateways:gold_with_axe"
-                        },
-                        {
-                            "attribute": "generic.max_health",
-                            "operation": "ADDITION",
-                            "value": 30
-                        },
-                        {
-                            "attribute": "attributeslib:armor_shred",
-                            "operation": "ADDITION",
-                            "value": 0.5
-                        },
-                        {
-                            "attribute": "attributeslib:prot_shred",
-                            "operation": "ADDITION",
-                            "value": 0.25
-                        },
-                        {
-                            "attribute": "generic.attack_knockback",
-                            "operation": "ADDITION",
-                            "value": 2.5
-                        },
-                        {
-                            "attribute": "generic.knockback_resistance",
-                            "operation": "ADDITION",
-                            "value": 0.25
-                        },
-                        {
-                            "attribute": "attributeslib:life_steal",
-                            "operation": "ADDITION",
-                            "value": 0.10
-                        }
-                    ],
-                    "count": 3,
-                    "finalize_spawn": false
-                },
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "desc": "name.gateways.withered_ranger",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.withered_ranger\",\"color\":\"red\"}"
-                    },
-                    "modifiers": [
-                        {
-                            "type": "gateways:gear_set",
-                            "gear_set": "gateways:chain_with_bow"
-                        },
-                        {
-                            "attribute": "attributeslib:arrow_damage",
-                            "operation": "multiply_base",
-                            "value": 0.2
-                        }
-                    ],
-                    "count": 5,
-                    "finalize_spawn": false
-                },
-                {
-                    "entity": "minecraft:evoker",
-                    "count": 2
-                },
-                {
-                    "entity": "minecraft:illusioner",
-                    "count": 1
-                },
-                {
-                    "entity": "allthemodium:piglich",
-                    "count": 2,
-                    "modifiers": [
-                        {
-                            "attribute": "minecraft:generic.movement_speed",
-                            "operation": "MULTIPLY_BASE",
-                            "value": 0.05
-                        }
-                    ]
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.40
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 1800,
-            "setup_time": 200
-        },
-        {
-            "entities": [
-                {
-                    "entity": "minecraft:vindicator",
-                    "desc": "name.gateways.corrupted_vindicator",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.corrupted_vindicator\",\"color\":\"red\"}",
-                        "IsImmuneToZombification": true
-                    },
-                    "modifiers": [
-                        {
-                            "type": "gateways:gear_set",
-                            "gear_set": "gateways:gold_with_axe"
-                        },
-                        {
-                            "attribute": "generic.max_health",
-                            "operation": "ADDITION",
-                            "value": 30
-                        },
-                        {
-                            "attribute": "attributeslib:armor_shred",
-                            "operation": "ADDITION",
-                            "value": 0.5
-                        },
-                        {
-                            "attribute": "attributeslib:prot_shred",
-                            "operation": "ADDITION",
-                            "value": 0.25
-                        },
-                        {
-                            "attribute": "generic.attack_knockback",
-                            "operation": "ADDITION",
-                            "value": 2.5
-                        },
-                        {
-                            "attribute": "generic.knockback_resistance",
-                            "operation": "ADDITION",
-                            "value": 0.25
-                        },
-                        {
-                            "attribute": "attributeslib:life_steal",
-                            "operation": "ADDITION",
-                            "value": 0.10
-                        }
-                    ],
-                    "count": 5,
-                    "finalize_spawn": false
-                },
-                {
-                    "entity": "minecraft:wither_skeleton",
-                    "desc": "name.gateways.withered_ranger",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.withered_ranger\",\"color\":\"red\"}"
-                    },
-                    "modifiers": [
-                        {
-                            "type": "gateways:gear_set",
-                            "gear_set": "gateways:chain_with_bow"
-                        },
-                        {
-                            "attribute": "attributeslib:arrow_damage",
-                            "operation": "multiply_base",
-                            "value": 0.2
-                        }
-                    ],
-                    "count": 5,
-                    "finalize_spawn": false
-                },
-                {
-                    "entity": "minecraft:evoker",
-                    "count": 2
-                },
-                {
-                    "entity": "minecraft:illusioner",
-                    "count": 3
-                },
-                {
-                    "entity": "allthemodium:piglich",
-                    "count": 3,
-                    "modifiers": [
-                        {
-                            "attribute": "minecraft:generic.movement_speed",
-                            "operation": "MULTIPLY_BASE",
-                            "value": 0.05
-                        }
-                    ]
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "attributeslib:arrow_damage",
-                    "operation": "ADDITION",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.40
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 2400,
-            "setup_time": 200
+          "type": "gateways:standard",
+          "count": 8,
+          "entity": "minecraft:stray"
         }
-    ],
-    "rewards": [
+      ],
+      "rewards": [
         {
-            "type": "gateways:command",
-            "command": "give @a[team=Meat] treasurebags:treasure_bag{silentlib.LootContainer:{BagType:\"meatsalad:otherside\",LootTable:\"meatsalad:bags/otherside\"}}",
-            "desc": "rewards.meatsalad.loot_table.otherside"
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:stray",
+          "rolls": 15
         }
-    ],
-    "failures": [
+      ]
+    },
+    {
+      "max_wave_time": 1400,
+      "setup_time": 180,
+      "entities": [
         {
-            "type": "gateways:explosion",
-            "strength": 4,
-            "fire": true,
-            "block_damage": true
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "minecraft:stray"
         },
         {
-            "type": "gateways:summon",
-            "entity": {
-                "entity": "minecraft:evoker",
-                "count": 2
+          "type": "gateways:standard",
+          "count": 5,
+          "entity": "minecraft:vindicator"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 2.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.05
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.04
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:stray",
+          "rolls": 20
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:vindicator",
+          "rolls": 20
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1600,
+      "setup_time": 240,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "minecraft:vindicator"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "minecraft:wither_skeleton"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.3
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 4.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.3
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.1
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.08
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:vindicator",
+          "rolls": 30
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:wither_skeleton",
+          "rolls": 30
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1800,
+      "setup_time": 300,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "minecraft:stray"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "minecraft:evoker"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "desc": "wave_entity.gatewaysgalore.wither_king",
+          "entity": "minecraft:wither_skeleton",
+          "finalize_spawn": false,
+          "nbt": {
+            "CustomName": "{\"translate\":\"wave_entity.gatewaysgalore.wither_king\"}",
+            "PersistenceRequired": true
+          },
+          "modifiers": [
+            {
+              "type": "gateways:gear_set",
+              "gear_set": "gateways:iron_with_diamond"
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.max_health",
+              "operation": "add_value",
+              "value": 260.0
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.armor",
+              "operation": "add_value",
+              "value": 14.0
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.attack_damage",
+              "operation": "add_multiplied_total",
+              "value": 1.2
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.knockback_resistance",
+              "operation": "add_value",
+              "value": 0.8
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.scale",
+              "operation": "add_multiplied_total",
+              "value": 0.1
             }
+          ]
         }
-    ]
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.45
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 6.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.45
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.45
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.12
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:stray",
+          "rolls": 40
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:evoker",
+          "rolls": 40
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "minecraft:wither_skeleton",
+          "rolls": 40
+        }
+      ]
+    },
+    {
+      "max_wave_time": 2400,
+      "setup_time": 360,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "desc": "wave_entity.gatewaysgalore.raid_warlord",
+          "entity": "minecraft:vindicator",
+          "finalize_spawn": false,
+          "nbt": {
+            "CustomName": "{\"translate\":\"wave_entity.gatewaysgalore.raid_warlord\"}",
+            "PersistenceRequired": true
+          },
+          "modifiers": [
+            {
+              "type": "gateways:gear_set",
+              "gear_set": "gateways:iron_with_diamond"
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.max_health",
+              "operation": "add_value",
+              "value": 200.0
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.armor",
+              "operation": "add_value",
+              "value": 12.0
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.attack_damage",
+              "operation": "add_multiplied_total",
+              "value": 1.0
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.knockback_resistance",
+              "operation": "add_value",
+              "value": 0.8
+            },
+            {
+              "type": "gateways:attribute",
+              "attribute": "minecraft:generic.scale",
+              "operation": "add_multiplied_total",
+              "value": 0.15
+            }
+          ]
+        },
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "minecraft:illusioner"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "minecraft:evoker"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "minecraft:vindicator"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 8.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.16
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 1250,
+          "orb_size": 50
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:command",
+      "command": "give @a[team=Meat] treasurebags:treasure_bag[treasurebags:bag_type=\"meatsalad:otherside\",silentlib:loot_container={loot_table:\"meatsalad:bags/otherside\"},rarity=\"rare\"]",
+      "desc": "rewards.meatsalad.loot_table.otherside"
+    }
+  ],
+  "failures": []
 }

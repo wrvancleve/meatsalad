@@ -1,49 +1,51 @@
 {
-    "entity": "minecraft:witch",
-    "variants": [],
-    "name": "entity.minecraft.witch",
-    "name_color": "#361758",
-    "gui_scale": 0.8,
-    "gui_x_offset": 0,
-    "gui_y_offset": 0,
-    "gui_z_offset": 0,
-    "sim_cost": 256,
-    "input": {
-        "item": "hostilenetworks:prediction_matrix"
+  "entity": "minecraft:witch",
+  "name": {
+    "translate": "entity.minecraft.witch",
+    "color": "#361758"
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "attunement": {
+    "attunable": true,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.witch",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:redstone",
+      "count": 16
     },
-    "base_drop": {
-        "item": "hostilenetworks:overworld_prediction"
+    {
+      "id": "minecraft:glowstone_dust",
+      "count": 16
     },
-    "trivia": "hostilenetworks.trivia.witch",
-    "fabricator_drops": [
-        {
-            "item": "minecraft:redstone",
-            "count": 16
-        },
-        {
-            "item": "minecraft:glowstone_dust",
-            "count": 16
-        },
-        {
-            "item": "minecraft:sugar",
-            "count": 32
-        },
-        {
-            "item": "minecraft:stick",
-            "count": 32
-        },
-        {
-            "item": "minecraft:spider_eye",
-            "count": 16
-        },
-        {
-            "item": "minecraft:glass_bottle",
-            "count": 16
-        },
-        {
-            "optional": true,
-            "item": "endrem:witch_pupil",
-            "count": 2
-        }
-    ]
+    {
+      "id": "minecraft:sugar",
+      "count": 32
+    },
+    {
+      "id": "minecraft:stick",
+      "count": 32
+    },
+    {
+      "id": "minecraft:spider_eye",
+      "count": 16
+    },
+    {
+      "id": "minecraft:glass_bottle",
+      "count": 16
+    }
+  ]
 }

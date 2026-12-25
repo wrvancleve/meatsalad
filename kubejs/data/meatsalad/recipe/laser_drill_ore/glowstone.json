@@ -1,0 +1,37 @@
+{
+  "type": "industrialforegoing:laser_drill_ore",
+  "catalyst": {
+    "item": "industrialforegoing:yellow_laser_lens"
+  },
+  "output": {
+    "item": "minecraft:glowstone"
+  },
+  "rarity": [
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 117,
+      "depth_min": 100,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:the_nether"]
+      },
+      "weight": 6
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 99,
+      "depth_min": 10,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:the_nether"]
+      },
+      "weight": 3
+    }
+  ]
+}

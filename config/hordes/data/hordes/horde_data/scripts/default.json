@@ -38,41 +38,5 @@
                 }
             }
         ]
-    },
-    {
-        "function": "hordes:multiple",
-        "value": [
-            {
-                "function": "hordes:set_spawn_duration",
-                "value": 0,
-                "conditions": []
-            },
-            {
-                "function": "hordes:set_spawn_amount",
-                "value": 0,
-                "conditions": []
-            },
-            {
-                "function": "hordes:set_start_message",
-                "value": "",
-                "conditions": []
-            },
-            {
-                "function": "hordes:set_end_message",
-                "value": "",
-                "conditions": []
-            },
-            {
-                "function": "hordes:set_spawn_sound",
-                "value": "",
-                "conditions": []
-            }
-        ],
-        "conditions": [
-            {
-                "name": "gamestages:gamestage",
-                "value": "herobrine"
-            }
-        ]
     }
 ]

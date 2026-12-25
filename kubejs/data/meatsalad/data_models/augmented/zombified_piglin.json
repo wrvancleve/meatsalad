@@ -1,0 +1,40 @@
+{
+  "entity": "minecraft:zombified_piglin",
+  "variants": [
+    "minecraft:piglin",
+    "minecraft:piglin_brute"
+  ],
+  "name": {
+    "translate": "data_models.meatsalad.zombified_piglin_augmented",
+    "color": "#3B992F"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.zombified_piglin",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 96
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "count": 12
+    },
+    {
+      "id": "minecraft:piglin_head",
+      "count": 3
+    }
+  ]
+}

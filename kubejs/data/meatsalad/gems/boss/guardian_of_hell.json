@@ -1,0 +1,124 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "min_purity": "normal",
+  "unique": true,
+  "weights": {
+    "frontier": {
+      "quality": 0,
+      "weight": 0
+    },
+    "ascent": {
+      "quality": 0,
+      "weight": 0
+    },
+    "summit": {
+      "quality": 0,
+      "weight": 0
+    },
+    "pinnacle": {
+      "quality": 0,
+      "weight": 0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:mob_effect",
+      "gem_class": "apotheosis:helmet",
+      "mob_effect": "cataclysm:monstrous",
+      "target": "attack_self",
+      "values": {
+        "normal": {
+          "duration": 100,
+          "amplifier": 0,
+          "cooldown": 500
+        },
+        "flawless": {
+          "duration": 140,
+          "amplifier": 1,
+          "cooldown": 500
+        },
+        "perfect": {
+          "duration": 200,
+          "amplifier": 2,
+          "cooldown": 500
+        }
+      }
+    },
+    {
+      "type": "apotheosis:damage_reduction",
+      "gem_class": "apotheosis:chestplate",
+      "damage_type": "physical",
+      "values": {
+        "normal": 0.1,
+        "flawless": 0.2,
+        "perfect": 0.3
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:leggings",
+      "attribute": "minecraft:generic.max_health",
+      "operation": "add_multiplied_base",
+      "values": {
+        "normal": 0.2,
+        "flawless": 0.4,
+        "perfect": 0.6
+      }
+    },
+    {
+      "type": "apotheosis:multi_attribute",
+      "desc": "bonus.apotheosis:multi_attr.desc.and",
+      "gem_class": "apotheosis:boots",
+      "modifiers": [
+        {
+          "attribute": "minecraft:generic.step_height",
+          "operation": "add_value",
+          "values": {
+            "normal": 1,
+            "flawless": 2,
+            "perfect": 3
+          }
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "values": {
+            "normal": 0.5,
+            "flawless": 0.75,
+            "perfect": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "apotheosis:multi_attribute",
+      "desc": "bonus.apotheosis:multi_attr.desc.and",
+      "gem_class": "apotheosis:melee_weapon",
+      "modifiers": [
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "operation": "add_value",
+          "values": {
+            "normal": 1,
+            "flawless": 2,
+            "perfect": 3
+          }
+        },
+        {
+          "attribute": "apothic_attributes:fire_damage",
+          "operation": "add_multiplied_total",
+          "values": {
+            "normal": 0.25,
+            "flawless": 0.5,
+            "perfect": 0.75
+          }
+        }
+      ]
+    }
+  ]
+}

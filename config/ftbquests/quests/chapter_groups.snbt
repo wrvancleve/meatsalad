@@ -1,7 +1,7 @@
 {
 	chapter_groups: [
-		{ id: "0DF589D313E68A18", title: "Gear" }
-		{ id: "08E187B4D4A9218F", title: "To The End" }
-		{ id: "382D29DACC0FCEC1", title: "End Game" }
+		{ id: "0710BABB2D188F3F" }
+		{ id: "71131259D3864CDF" }
+		{ id: "76B7E281791A1C8C" }
 	]
 }

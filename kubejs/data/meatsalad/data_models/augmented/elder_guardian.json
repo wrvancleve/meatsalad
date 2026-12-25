@@ -1,0 +1,78 @@
+{
+  "entity": "minecraft:elder_guardian",
+  "name": {
+    "translate": "data_models.meatsalad.elder_guardian_augmented",
+    "color": "#CBB1A5"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "y_offset": 0.5,
+    "scale": 0.5
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.elder_guardian",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:cod",
+      "count": 48
+    },
+    {
+      "id": "minecraft:salmon",
+      "count": 48
+    },
+    {
+      "id": "minecraft:pufferfish",
+      "count": 36
+    },
+    {
+      "id": "minecraft:tropical_fish",
+      "count": 36
+    },
+    {
+      "id": "minecraft:prismarine_crystals",
+      "count": 12
+    },
+    {
+      "id": "minecraft:prismarine_shard",
+      "count": 36
+    },
+    {
+      "id": "minecraft:wet_sponge",
+      "count": 48
+    },
+    {
+      "optional": true,
+      "id": "bhc:yellow_heart",
+      "count": 2
+    },
+    {
+      "optional": true,
+      "id": "endrem:guardian_eye",
+      "count": 2
+    }
+  ],
+  "tier_data": {
+    "basic": 128,
+    "advanced": 512,
+    "superior": 3072,
+    "self_aware": 9216
+  },
+  "data_per_kill": {
+    "faulty": 64,
+    "basic": 128,
+    "advanced": 512,
+    "superior": 768
+  }
+}

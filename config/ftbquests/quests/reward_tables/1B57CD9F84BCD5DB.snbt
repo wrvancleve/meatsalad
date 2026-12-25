@@ -1,0 +1,37 @@
+{
+	id: "1B57CD9F84BCD5DB"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "001833443C5D39CF", item: { components: { "apotheosis:gem": "apotheosis:core/ballast", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "4210D740CFCEFBE9", item: { components: { "apotheosis:gem": "irons_apothic:core/bloody_pearl", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "63B97AB8963685FF", item: { components: { "apotheosis:gem": "apotheosis:core/brawlers", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "6618C04EF2ABA50A", item: { components: { "apotheosis:gem": "apotheosis:core/breach", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "0A76BBE0B0ED6BC6", item: { components: { "apotheosis:gem": "irons_apothic:core/celsius_tear", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "4039599A0195A598", item: { components: { "apotheosis:gem": "irons_apothic:core/charged_lodestone", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "352C6DE347A136C0", item: { components: { "apotheosis:gem": "apotheosis:core/combatant", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "2B88444BE961A31A", item: { components: { "apotheosis:gem": "irons_apothic:core/dragonfire_spessartite", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "31A7A662538EEBBA", item: { components: { "apotheosis:gem": "irons_apothic:core/effervescent_brimstone", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "6E954D4F004A345B", item: { components: { "apotheosis:gem": "irons_apothic:core/golems_onyx", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "68A91A9B090FC585", item: { components: { "apotheosis:gem": "apotheosis:core/guardian", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "18765B2395E6238A", item: { components: { "apotheosis:gem": "apotheosis:core/lightning", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "50DFE07A7E69F415", item: { components: { "apotheosis:gem": "irons_apothic:core/luminous_opal", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "5F8035E9F3571E80", item: { components: { "apotheosis:gem": "apotheosis:core/lunar", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "58230A4C13D71CEC", item: { components: { "apotheosis:gem": "irons_apothic:core/mossy_agate", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "251B479776A5575E", item: { components: { "apotheosis:gem": "meatsalad:core/prosperity", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "31D3AE8E8F8CA4BC", item: { components: { "apotheosis:gem": "apotheosis:core/samurai", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "33A39C49A6D92826", item: { components: { "apotheosis:gem": "apotheosis:core/slipstream", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "603B86621AF921DA", item: { components: { "apotheosis:gem": "apotheosis:core/solar", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "070EFB1661049E27", item: { components: { "apotheosis:gem": "apotheosis:core/splendor", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "3D3AFDF8D37046B1", item: { components: { "apotheosis:gem": "apotheosis:core/tyrannical", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "2D284A96B6A35440", item: { components: { "apotheosis:gem": "irons_apothic:core/void_umbalite", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "05C3A054DB144567", item: { components: { "apotheosis:gem": "apotheosis:core/warlord", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "3268EA5C046B860A", item: { components: { "apotheosis:gem": "irons_apothic:core/whispering_tentaculite", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "659A9B851A4FAD84", item: { components: { "apotheosis:gem": "apotheosis:overworld/earth", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "40E92C94B3846E97", item: { components: { "apotheosis:gem": "apotheosis:overworld/royalty", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "6E2C3C18A7FDD478", item: { components: { "apotheosis:gem": "apotheosis:overworld/verdant_ruin", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "1374AB10FADEFF12", item: { components: { "apotheosis:gem": "apotheosis:the_nether/blood_lord", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "361D4702ECFCFEB3", item: { components: { "apotheosis:gem": "apotheosis:the_nether/molten_breach", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+		{ id: "7A8B30EC5019A7BB", item: { components: { "apotheosis:gem": "apotheosis:the_nether/inferno", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" } }
+	]
+}

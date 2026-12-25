@@ -1,6 +1,6 @@
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "mes:enderpin_spikes",
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "mes:enderpin_spikes",
   "structures": [
     "mes:enderpin_spikes"
   ]

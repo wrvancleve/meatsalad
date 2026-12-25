@@ -1,0 +1,39 @@
+{
+  "entity": "minecraft:chicken",
+  "name": {
+    "translate": "data_models.meatsalad.chicken_augmented",
+    "color": "#F0EAD6"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 1
+  },
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.chicken",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:chicken",
+      "count": 48
+    },
+    {
+      "id": "minecraft:feather",
+      "count": 36
+    },
+    {
+      "id": "minecraft:egg",
+      "count": 12
+    }
+  ]
+}

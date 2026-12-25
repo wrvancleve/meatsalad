@@ -1,72 +1,108 @@
 {
-  "type": "silentgear:standard",
-  "simple": true,
-  "availability": {
-    "tier": 2,
-    "categories": [
-      "gem"
-    ],
-    "visible": true,
-    "gear_blacklist": [],
-    "can_salvage": true
-  },
-  "crafting_items": {
-    "main": {
-      "tag": "forge:gems/quartz"
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["gem", "intermediate"],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:gems/quartz"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/quartz"
+      }
     }
   },
-  "name": {
-    "translate": "material.silentgear.quartz"
+  "display": {
+    "color": "#FFD4CABA",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.quartz"
+    },
+    "name_prefix": ""
   },
-  "stats": {
-    "tip": {
+  "properties": {
+    "silentgear:main": {
+      "armor": 14.0,
+      "armor/boots": 2.0,
+      "armor/chestplate": 5.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 4.0,
+      "armor_durability": 13.0,
+      "attack_damage": 2.0,
+      "attack_speed": 0.1,
+      "charging_value": 1.2,
+      "draw_speed": 0.1,
+      "durability": 330.0,
+      "enchantment_value": 10.0,
+      "harvest_speed": 7.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_quartz_tools",
+        "level_hint": "2",
+        "name": "quartz"
+      },
+      "magic_armor": 4.0,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 1.0,
+      "ranged_damage": 0.0,
+      "rarity": 40.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:crushing"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:jagged"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:brittle"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.0
+      },
       "durability": {
-        "add": 64.0
+        "operation": "ADD",
+        "value": 64.0
       },
       "harvest_speed": {
-        "add": 1.0
+        "operation": "ADD",
+        "value": 1.0
       },
-      "melee_damage": {
-        "add": 1.5
-      },
-      "ranged_damage": {
-        "add": 0.5
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_quartz_tools",
+        "level_hint": "2",
+        "name": "quartz"
       },
       "rarity": {
-        "add": 20.0
-      }
+        "operation": "ADD",
+        "value": 20.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:chipping"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:jagged"
+        }
+      ]
     }
-  },
-  "traits": {
-    "tip": [
-      {
-        "name": "silentgear:chipping",
-        "level": 1
-      },
-      {
-        "name": "silentgear:jagged",
-        "level": 3
-      }
-    ]
-  },
-  "model": {
-    "tip/all": [
-      {
-        "texture": "silentgear:tip_sharp",
-        "color": "#D4CABA"
-      }
-    ],
-    "tip/part": [
-      {
-        "texture": "silentgear:tip_base"
-      },
-      {
-        "texture": "silentgear:tip",
-        "color": "#D4CABA"
-      },
-      {
-        "texture": "silentgear:tip_shine"
-      }
-    ]
   }
 }

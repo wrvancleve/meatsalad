@@ -1,0 +1,37 @@
+{
+  "entity": "minecraft:iron_golem",
+  "name": {
+    "translate": "data_models.meatsalad.iron_golem_augmented",
+    "color": "#CFB198"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 0.78
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix",
+    "count": 1
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.iron_golem",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:iron_ingot",
+      "count": 48
+    },
+    {
+      "id": "minecraft:poppy",
+      "count": 36
+    }
+  ]
+}

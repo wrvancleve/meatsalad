@@ -5,7 +5,7 @@
   "color": "867b86",
   "armorPoints": 4,
   "enchantability": 15,
-  "craftingMaterial": "tag:forge:ingots/netherite",
+  "craftingMaterial": "tag:c:ingots/netherite",
   "creative": false,
   "rarity": 0,
   "toughness": 0.0,

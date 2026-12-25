@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:remove_features",
+  "biomes": "#c:is_nether",
+  "features": ["allthemodium:vibranium_ore"],
+  "step": "underground_ores"
+}

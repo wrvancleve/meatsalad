@@ -1,0 +1,443 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bosses"
+	group: "0710BABB2D188F3F"
+	icon: {
+		id: "minecraft:dragon_head"
+	}
+	id: "4C4242E42EA00991"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "45765FA57978D9DC"
+			rewards: [
+				{
+					count: 16
+					id: "37670E0F5DAA1697"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7AD9A710600413B1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "minecraft:wither"
+				icon: {
+					id: "minecraft:nether_star"
+				}
+				id: "62E623EB75B840E5"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			id: "0B3A655A6B305AD2"
+			rewards: [
+				{
+					count: 32
+					id: "6B161EC936654D93"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7456F46B4169CA2F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: {
+					id: "minecraft:dragon_egg"
+				}
+				id: "5190FA99622AD1B9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			id: "0CF68021C6926886"
+			rewards: [
+				{
+					count: 16
+					id: "3AE782B8C5095846"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "51272796DAB49409"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				icon: {
+					id: "cataclysm:monstrous_eye"
+				}
+				id: "67216E8021308806"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			id: "694959841624B137"
+			rewards: [
+				{
+					count: 32
+					id: "01716815F88F498E"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "14846FB28F4C3D7B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				icon: {
+					id: "cataclysm:void_eye"
+				}
+				id: "53BE01F8D0BDA8B4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			id: "03FACDE59AE9B8E7"
+			rewards: [
+				{
+					count: 16
+					id: "61C8169B0E2DD199"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1F13EE94D67888EC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				icon: {
+					id: "cataclysm:mech_eye"
+				}
+				id: "3FD9F5E54BA4ED90"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			id: "186FCF6F00C55D59"
+			rewards: [
+				{
+					count: 32
+					id: "0C84C21CD4B4C3B3"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "323068F2C06ECD0D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				icon: {
+					id: "cataclysm:flame_eye"
+				}
+				id: "2735B2E12A0954D1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			id: "0F8293DA51A89A6B"
+			rewards: [
+				{
+					count: 16
+					id: "5972203A40095AA2"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "664D2C4B023E9B13"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				icon: {
+					id: "cataclysm:desert_eye"
+				}
+				id: "19792547DEC56605"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			id: "43411E3A7EC11726"
+			rewards: [
+				{
+					count: 32
+					id: "08A6246BC179F341"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "71E3E40308477732"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				icon: {
+					id: "cataclysm:abyss_eye"
+				}
+				id: "030749AF16728C0E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			id: "3BFED7930BF70879"
+			rewards: [
+				{
+					count: 16
+					id: "5A05EFE839084233"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5C5CF73BFE71EC11"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				icon: {
+					id: "cataclysm:cursed_eye"
+				}
+				id: "1681181AE8615EC1"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			id: "6858579F594180F5"
+			rewards: [
+				{
+					count: 16
+					id: "4868C440855D81F3"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6CC49D6EEF88B783"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				icon: {
+					id: "cataclysm:storm_eye"
+				}
+				id: "0E56524083AA03E3"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			id: "755F5B91EB179ED3"
+			rewards: [
+				{
+					count: 32
+					id: "1D24AFB9970DB00D"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "395E995912C6248A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "legendary_monsters:cloud_golem"
+				icon: {
+					id: "legendary_monsters:axe_of_lightning"
+				}
+				id: "7C1EE4B07F01A5E9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			id: "5151E051768EFC51"
+			rewards: [
+				{
+					count: 32
+					id: "09845B686AEA93D6"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "19F00DFD8610CA97"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				entity: "legendary_monsters:posessed_paladin"
+				icon: {
+					id: "legendary_monsters:soul_great_sword"
+				}
+				id: "4E32199B278379C2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0F8293DA51A89A6B"
+				"0B3A655A6B305AD2"
+				"45765FA57978D9DC"
+				"03FACDE59AE9B8E7"
+				"43411E3A7EC11726"
+				"5151E051768EFC51"
+				"6858579F594180F5"
+				"3BFED7930BF70879"
+				"755F5B91EB179ED3"
+				"186FCF6F00C55D59"
+				"694959841624B137"
+			]
+			id: "6F2C70B539854D0A"
+			rewards: [
+				{
+					count: 256
+					id: "39DEF9F00F2C7360"
+					item: {
+						count: 1
+						id: "meatsalad:merit_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2AAE329FEAFC3603"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				entity: "legendary_monsters:the_obliterator"
+				icon: {
+					id: "legendary_monsters:atom_splitter"
+				}
+				id: "2D162CF6E0C114D7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

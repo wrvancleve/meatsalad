@@ -1,0 +1,42 @@
+{
+  "entity": "minecraft:wither",
+  "name": {
+    "translate": "data_models.meatsalad.wither_augmented",
+    "color": "#343434"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "y_offset": -0.33,
+    "scale": 0.5
+  },
+  "sim_cost": 2560,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.wither",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:nether_star",
+      "count": 2
+    },
+    {
+      "optional": true,
+      "id": "bhc:yellow_heart",
+      "count": 2
+    },
+    {
+      "optional": true,
+      "id": "endrem:wither_eye",
+      "count": 2
+    }
+  ]
+}

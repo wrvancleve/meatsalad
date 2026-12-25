@@ -1,0 +1,28 @@
+{
+  "entity": "minecraft:zombie_horse",
+  "name": {
+    "translate": "data_models.meatsalad.zombie_horse_augmented",
+    "color": "#406C40"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 160,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.zombie_horse",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 144
+    }
+  ]
+}

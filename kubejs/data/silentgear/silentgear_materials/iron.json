@@ -1,109 +1,107 @@
 {
-  "type": "silentgear:standard",
-  "simple": true,
-  "harvest_tier": "minecraft:iron",
-  "availability": {
-    "tier": 2,
-    "categories": [
-      "metal"
-    ],
-    "visible": true,
-    "gear_blacklist": [],
-    "can_salvage": true
-  },
-  "crafting_items": {
-    "main": {
-      "tag": "forge:ingots/iron"
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "intermediate"],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/iron"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/iron"
+      }
     }
   },
-  "name": {
-    "translate": "material.silentgear.iron"
+  "display": {
+    "color": "#FFFFFFFF",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.iron"
+    },
+    "name_prefix": ""
   },
-  "stats": {
-    "main": {
-      "durability": 250.0,
+  "properties": {
+    "silentgear:main": {
+      "armor": 15.0,
+      "armor/boots": 2.0,
+      "armor/chestplate": 6.0,
+      "armor/helmet": 2.0,
+      "armor/leggings": 5.0,
       "armor_durability": 15.0,
-      "enchantment_value": 14.0,
-      "rarity": 20.0,
-      "charging_value": 0.7,
-      "harvest_speed": 6.0,
-      "melee_damage": 2.0,
-      "magic_damage": 1.0,
+      "attack_damage": 2.0,
       "attack_speed": 0.0,
       "attack_speed/axe": -0.1,
       "attack_speed/hoe": 0.0,
-      "ranged_damage": 1.0,
-      "ranged_speed": 0.1,
-      "projectile_speed": 1.0,
+      "charging_value": 0.7,
+      "draw_speed": 0.1,
+      "durability": 250.0,
+      "enchantment_value": 14.0,
+      "harvest_speed": 6.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+        "level_hint": "2",
+        "name": "iron"
+      },
+      "magic_armor": 4,
+      "magic_damage": 1.0,
       "projectile_accuracy": 1.1,
-      "armor": 15.0,
-      "armor/helmet": 2.0,
-      "armor/chestplate": 6.0,
-      "armor/leggings": 5.0,
-      "armor/boots": 2.0,
-      "magic_armor": 4.0
+      "projectile_speed": 1.0,
+      "ranged_damage": 1.0,
+      "rarity": 20.0,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.66
+            }
+          ],
+          "level": 1,
+          "trait": "silentgear:magnetic"
+        }
+      ]
     },
-    "rod": {}
-  },
-  "traits": {
-    "main": [
-      {
-        "name": "silentgear:malleable",
-        "level": 3
+    "silentgear:rod": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:flexible"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "durability": {
+        "operation": "ADD",
+        "value": 128.0
       },
-      {
-        "name": "silentgear:magnetic",
-        "level": 1,
-        "conditions": [
-          {
-            "type": "silentgear:material_ratio",
-            "ratio": 0.66
-          }
-        ]
-      }
-    ],
-    "rod": [
-      {
-        "name": "silentgear:flexible",
-        "level": 2
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 0.5
       },
-      {
-        "name": "silentgear:magnetic",
-        "level": 3,
-        "conditions": [
-          {
-            "type": "silentgear:material_ratio",
-            "ratio": 0.5
-          }
-        ]
-      }
-    ]
-  },
-  "model": {
-    "main/all": [
-      {
-        "texture": "silentgear:main_generic_hc"
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",
+        "level_hint": "2",
+        "name": "iron"
       },
-      {
-        "texture": "silentgear:_highlight"
-      }
-    ],
-    "main/fragment": [
-      {
-        "texture": "silentgear:metal"
-      }
-    ],
-    "rod/all": [
-      {
-        "texture": "silentgear:rod_generic_lc",
-        "color": "#D8D8D8"
-      }
-    ],
-    "rod/part": [
-      {
-        "texture": "silentgear:rod",
-        "color": "#D8D8D8"
-      }
-    ]
+      "rarity": {
+        "operation": "ADD",
+        "value": 8.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:malleable"
+        }
+      ]
+    }
   }
 }

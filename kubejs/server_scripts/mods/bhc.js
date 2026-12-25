@@ -1,50 +1,83 @@
-ServerEvents.tags('item', event => {
-  event.remove('curios:heartamulet', 'bhc:heart_amulet')
-  event.add('curios:necklace', 'bhc:heart_amulet')
-  
-  event.remove('curios:heartamulet', 'bhc:soul_heart_amulet')
-  event.add('curios:necklace', 'bhc:soul_heart_amulet')
-})
-
-ServerEvents.recipes(event => {
-  removeRecipes(event, [
-    'bhc:smelting/blue_heart_melted',
-    'bhc:smelting/green_heart_melted',
-    'bhc:smelting/red_heart_melted',
-    'bhc:smelting/yellow_heart_melted',
-    'bhc:blade_of_vitality',
-    'bhc:blue_heart',
-    'bhc:blue_heart_canister',
-    'bhc:blue_heart_melted',
-    'bhc:god_apple',
-    'bhc:green_heart',
-    'bhc:green_heart_canister',
-    'bhc:green_heart_melted',
-    'bhc:green_heart_melted_reversed',
-    'bhc:red_heart',
-    'bhc:red_heart_melted_reversed',
-    'bhc:yellow_heart',
-    'bhc:yellow_heart_canister',
-    'bhc:yellow_heart_melted',
-    'bhc:yellow_heart_melted_reversed'
+ServerEvents.tags("item", (event) => {
+  removeTags(event, [
+    "bhc:heart_amulet",
+    "bhc:soul_heart_amulet",
+    "bhc:blade_of_vitality",
+    "bhc:vigor_bow",
+    "bhc:relic_apple",
   ])
 
-  event.shapeless('bhc:blue_heart_canister', [
-    'bhc:blue_heart',
-    '#forge:wither_bones',
-    'bhc:relic_apple',
-    'bhc:canister'
-  ]).id('meatsalad:blue_heart_canister')
-  event.shapeless('bhc:green_heart_canister', [
-    'bhc:green_heart',
-    '#forge:wither_bones',
-    'bhc:relic_apple',
-    'bhc:canister'
-  ]).id('meatsalad:green_heart_canister')
-  event.shapeless('bhc:yellow_heart_canister', [
-    'bhc:yellow_heart',
-    '#forge:wither_bones',
-    'bhc:relic_apple',
-    'bhc:canister'
-  ]).id('meatsalad:yellow_heart_canister')
+  event.add("curios:necklace", "bhc:heart_amulet")
+  event.add("curios:necklace", "bhc:soul_heart_amulet")
+})
+
+ServerEvents.recipes((event) => {
+  removeUsages(event, [
+    "bhc:red_heart_melted",
+    "bhc:yellow_heart_melted",
+    "bhc:green_heart_melted",
+    "bhc:blue_heart_melted",
+    "bhc:red_heartpulse_belt",
+    "bhc:yellow_heartpulse_belt",
+    "bhc:green_heartpulse_belt",
+    "bhc:blue_heartpulse_belt",
+    "bhc:blue_heart_canister",
+    "bhc:blade_of_vitality",
+    "bhc:vigor_bow",
+  ])
+  removeRecipes(event, ["bhc:canister", "bhc:relic_apple", "bhc:relic_apple_rotated"])
+
+  replaceShaped(
+    event,
+    ["iii", "ahb", "iii"],
+    {
+      i: "#c:ingots/iron",
+      a: "#c:wither_bones",
+      h: "bhc:red_heart",
+      b: "minecraft:golden_apple",
+    },
+    Item.of("bhc:red_heart_canister")
+  )
+  replaceShaped(
+    event,
+    ["iii", "ahb", "iii"],
+    {
+      i: "#c:ingots/iron",
+      a: "minecraft:ghast_tear",
+      h: "bhc:yellow_heart",
+      b: "minecraft:glistering_melon_slice",
+    },
+    Item.of("bhc:yellow_heart_canister")
+  )
+  replaceShaped(
+    event,
+    ["iii", "ahb", "iii"],
+    {
+      i: "#c:ingots/iron",
+      a: "minecraft:nether_star",
+      h: "bhc:green_heart",
+      b: "minecraft:enchanted_golden_apple",
+    },
+    Item.of("bhc:green_heart_canister")
+  )
+  replaceShaped(
+    event,
+    ["iii", "ahb", "iii"],
+    {
+      i: "#c:ingots/iron",
+      a: "meatsalad:ender_star",
+      h: "bhc:blue_heart",
+      // b: "meatsalad:enchanted_golden_nether_banana",
+      b: "silentgear:golden_nether_banana",
+    },
+    Item.of("bhc:blue_heart_canister")
+  )
+  event
+    .shaped(Item.of("bhc:soul_heart_canister"), [" p ", "sht", " p "], {
+      p: "minecraft:echo_shard",
+      s: "meatsalad:sanguinite",
+      h: "bhc:blue_heart_canister",
+      t: "minecraft:totem_of_undying",
+    })
+    .id("meatsalad:soul_heart_canister")
 })

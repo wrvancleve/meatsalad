@@ -1,0 +1,31 @@
+{
+  "entity": "minecraft:glow_squid",
+  "name": {
+    "translate": "entity.minecraft.glow_squid",
+    "color": "#32A1A1"
+  },
+  "display": {
+    "y_offset": 1.0
+  },
+  "attunement": {
+    "attunable": true,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 48,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.glow_squid",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:glow_ink_sac",
+      "count": 32
+    }
+  ]
+}

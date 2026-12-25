@@ -1,84 +1,115 @@
-ServerEvents.recipes(event => {
-  replaceShaped(event, [
-    "GWG",
-    "PPP"
-  ], {
-    G: '#forge:nuggets/gold',
-    W: 'waystones:warp_dust',
-    P: '#forge:paper'
-  }, Item.of('waystones:return_scroll'))
+ServerEvents.recipes((event) => {
+  removeUsages(event, ["waystones:warp_dust"])
 
-  replaceShaped(event, [
-    "GWG",
-    "GEG",
-    "PPP"
-  ], {
-    G: '#forge:nuggets/gold',
-    W: 'waystones:warp_dust',
-    E: 'meatsalad:infused_ender_pearl',
-    P: '#forge:paper'
-  }, Item.of('waystones:bound_scroll'))
+  replaceShaped(
+    event,
+    ["PPP", "GTG", "PPP"],
+    {
+      P: "#c:paper",
+      G: "#c:nuggets/gold",
+      T: "mekanism:teleportation_core",
+    },
+    Item.of("waystones:return_scroll")
+  )
+  replaceShaped(
+    event,
+    ["PPP", "FTF", "PPP"],
+    {
+      P: "#c:paper",
+      F: "#c:feathers",
+      T: "mekanism:teleportation_core",
+    },
+    Item.of("waystones:blank_scroll")
+  )
+  replaceShaped(
+    event,
+    ["PPP", "ETE", "PPP"],
+    {
+      P: "#c:paper",
+      E: "minecraft:echo_shard",
+      T: "mekanism:teleportation_core",
+    },
+    Item.of("waystones:warp_scroll")
+  )
 
-  replaceShaped(event, [
-    "WWW",
-    "GEG",
-    "PPP"
-  ], {
-    W: 'waystones:warp_dust',
-    G: '#forge:nuggets/gold',
-    E: 'meatsalad:infused_ender_pearl',
-    P: '#forge:paper'
-  }, Item.of('waystones:warp_scroll'))
+  replaceShaped(
+    event,
+    ["STS"],
+    {
+      S: "minecraft:stone_bricks",
+      T: "mekanism:teleportation_core",
+    },
+    Item.of("waystones:warp_plate")
+  )
+  replaceShaped(
+    event,
+    ["AEA", "ETE", "AEA"],
+    {
+      A: "#c:gems/amethyst",
+      E: "minecraft:echo_shard",
+      T: "mekanism:teleportation_core",
+    },
+    Item.of("waystones:warp_stone")
+  )
 
-  replaceShaped(event, [
-    "SWS",
-    "WEW",
-    "SWS"
-  ], {
-    S: 'minecraft:stone_bricks',
-    W: 'waystones:warp_dust',
-    E: 'meatsalad:infused_ender_pearl'
-  }, Item.of('waystones:warp_plate'))
-
-  replaceShaped(event, [
-    "WEW",
-    "EDE",
-    "WEW"
-  ], {
-    W: 'waystones:warp_dust',
-    E: '#balm:emeralds',
-    D: 'meatsalad:infused_dark_matter'
-  }, Item.of('waystones:warp_stone'))
-
-  event.remove({ id: 'waystones:warp_dust' })
-
-  event.custom({
-    type: 'thermal:smelter',
-    ingredients: [
-      {
-        value: [
-          { tag: 'forge:ender_pearls' },
-          { tag: 'forge:dusts/ender_pearl' },
-        ],
-        count: 1
-      },
-      {
-        value: [
-          { tag: 'forge:gems/amethyst' },
-          { tag: 'forge:dusts/amethyst' },
-        ],
-        count: 1
-      }
-    ],
-    result: [Item.of('waystones:warp_dust')],
-    energy: 8000
-  }).id('meatsalad:smelter/warp_dust')
-  energize(event,
-    [
-      Ingredient.of('#forge:ender_pearls'),
-      Ingredient.of('#forge:gems/amethyst')
-    ],
-    8000,
-    Item.of('waystones:warp_dust')
+  replaceShaped(
+    event,
+    [" S ", "SLS", "SWS"],
+    {
+      S: "minecraft:stone_bricks",
+      W: "waystones:warp_stone",
+      L: "minecraft:lodestone",
+    },
+    Item.of("waystones:waystone")
+  )
+  replaceShaped(
+    event,
+    [" S ", "SLS", "SWS"],
+    {
+      S: "minecraft:mossy_stone_bricks",
+      W: "waystones:warp_stone",
+      L: "minecraft:lodestone",
+    },
+    Item.of("waystones:mossy_waystone")
+  )
+  replaceShaped(
+    event,
+    [" S ", "SLS", "SWS"],
+    {
+      S: "minecraft:chiseled_sandstone",
+      W: "waystones:warp_stone",
+      L: "minecraft:lodestone",
+    },
+    Item.of("waystones:sandy_waystone")
+  )
+  replaceShaped(
+    event,
+    [" S ", "SLS", "SWS"],
+    {
+      S: "minecraft:deepslate",
+      W: "waystones:warp_stone",
+      L: "minecraft:lodestone",
+    },
+    Item.of("waystones:deepslate_waystone")
+  )
+  replaceShaped(
+    event,
+    [" S ", "SLS", "SWS"],
+    {
+      S: "minecraft:blackstone",
+      W: "waystones:warp_stone",
+      L: "minecraft:lodestone",
+    },
+    Item.of("waystones:blackstone_waystone")
+  )
+  replaceShaped(
+    event,
+    [" S ", "SLS", "SWS"],
+    {
+      S: "minecraft:end_stone_bricks",
+      W: "waystones:warp_stone",
+      L: "minecraft:lodestone",
+    },
+    Item.of("waystones:end_stone_waystone")
   )
 })

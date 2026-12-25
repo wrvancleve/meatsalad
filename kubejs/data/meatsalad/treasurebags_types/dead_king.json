@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Dead King Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/dead_king",
+  "loot_table": "meatsalad:bags/dead_king",
   "rarity": "rare",
-  "bagColor": "#393939",
-  "bagOverlayColor": "#E9B115",
-  "bagStringColor": "#826C4C",
-  "dropsFromGroups": []
+  "bag_color": "#FF393939",
+  "bag_overlay_color": "#FFE9B115",
+  "bag_string_color": "#FF826C4C",
+  "drops_from_groups": [],
+  "visible": true
 }

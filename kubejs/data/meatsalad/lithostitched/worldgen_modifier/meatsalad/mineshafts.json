@@ -1,6 +1,6 @@
 {
   "type": "lithostitched:add_structure_set_entries",
-  "structure_set": "minecraft:mineshafts",
+  "structure_sets": "minecraft:mineshafts",
   "entries": [
     {
       "structure": "bettermineshafts:mineshaft_acacia",

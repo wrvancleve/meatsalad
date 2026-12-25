@@ -1,0 +1,9 @@
+{
+  "type": "lithostitched:remove_features",
+  "biomes": "#allthemodium:mining_features/other_features",
+  "features": [
+    "allthemodium:allthemodium_ore",
+    "allthemodium:other_vibranium_ore"
+  ],
+  "step": "underground_ores"
+}

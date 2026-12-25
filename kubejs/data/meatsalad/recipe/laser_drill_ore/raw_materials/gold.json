@@ -1,0 +1,138 @@
+{
+  "type": "industrialforegoing:laser_drill_ore",
+  "catalyst": {
+    "item": "industrialforegoing:yellow_laser_lens"
+  },
+  "output": {
+    "tag": "c:raw_materials/gold"
+  },
+  "rarity": [
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:badlands", "minecraft:eroded_badlands"]
+      },
+      "depth_max": 255,
+      "depth_min": 32,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:overworld"]
+      },
+      "weight": 10
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 255,
+      "depth_min": -54,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:the_other"]
+      },
+      "weight": 8
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 64,
+      "depth_min": 33,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:mining"]
+      },
+      "weight": 6
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 247,
+      "depth_min": 10,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:the_nether"]
+      },
+      "weight": 5
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": -48,
+      "depth_min": -63,
+      "dimension_filter": {
+        "blacklist": [
+          "minecraft:the_nether",
+          "allthemodium:mining",
+          "allthemodium:the_other",
+          "minecraft:the_end"
+        ],
+        "whitelist": ["minecraft:overworld"]
+      },
+      "weight": 4
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 0,
+      "depth_min": -63,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:mining"]
+      },
+      "weight": 4
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 32,
+      "depth_min": -47,
+      "dimension_filter": {
+        "blacklist": [
+          "minecraft:the_nether",
+          "allthemodium:mining",
+          "allthemodium:the_other",
+          "minecraft:the_end"
+        ],
+        "whitelist": ["minecraft:overworld"]
+      },
+      "weight": 3
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 128,
+      "depth_min": 65,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:mining"]
+      },
+      "weight": 3
+    },
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
+      "depth_max": 32,
+      "depth_min": 1,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["allthemodium:mining"]
+      },
+      "weight": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "entity": "minecraft:evoker",
+  "name": {
+    "translate": "data_models.meatsalad.evoker_augmented",
+    "color": "#BCA341"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.evoker",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:totem_of_undying",
+      "count": 2
+    },
+    {
+      "id": "minecraft:emerald",
+      "count": 48
+    }
+  ]
+}

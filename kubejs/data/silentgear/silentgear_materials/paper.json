@@ -1,0 +1,27 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["organic", "sheet", "basic"],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:paper"
+    },
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFFFFFFF",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.paper"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:fletching": {
+      "projectile_accuracy": 0.9,
+      "projectile_speed": 1.1
+    }
+  }
+}

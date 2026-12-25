@@ -1,4 +1,3 @@
-
 ###############################################################################################
 ###                                                                                          ##
 ###                                                                                          ##
@@ -21,9 +20,9 @@
 		#By default (Contextual), the mana bar only appears when you are holding a magic item or are not at max mana.
 		#Allowed Values: Never, Always, Contextual
 		manaBarDisplay = "Contextual"
-		manaBarYOffset = 0
 		#Used to adjust mana bar's position (11 is one full hunger bar up).
 		manaBarXOffset = 0
+		manaBarYOffset = 0
 		manaBarTextVisible = true
 		#Allowed Values: Hunger, XP, Center, TopLeft, TopRight, BottomLeft, BottomRight
 		manaBarAnchor = "Hunger"
@@ -46,6 +45,12 @@
 		recastXOffset = 0
 		recastYOffset = 0
 
+	[UI.SpellWheel]
+		#Whether to Spell Wheel size ignores the Gui scale option
+		ignoreGuiScale = false
+		#If ignoreGuiScale is enabled, apply this multiplier to its size
+		ignoreGuiScaleSizeMultiplier = 1.0
+
 [Animations]
 	#What to render in first person while casting.
 	showFirstPersonArms = true
@@ -59,3 +64,14 @@
 [Music]
 	enableBossMusic = true
 
+[Misc]
+	#Whether shield spells can collide with particles. Can affect performance. Default: true
+	shieldParticleCollisions = true
+	#Whether Trial Omen Effect particles should be reduced while in first person. Default: true
+	reduceTrialOmenParticles = true
+
+[Summons]
+	#Whether owned summons appear glowing to yourself. Default: true
+	ownedSummonsGlow = true
+	#Hex Color Value of owned summons glow outline. Default: 0xAAFFAA
+	summonGlowColor = "0xAAFFAA"

@@ -1,0 +1,35 @@
+{
+  "entity": "minecraft:cow",
+  "name": {
+    "translate": "entity.minecraft.cow",
+    "color": "#352A1F"
+  },
+  "display": {
+    "scale": 0.99
+  },
+  "attunement": {
+    "attunable": true,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.cow",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:beef",
+      "count": 32
+    },
+    {
+      "id": "minecraft:leather",
+      "count": 24
+    }
+  ]
+}

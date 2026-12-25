@@ -1,6 +1,6 @@
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "betteroceanmonuments:ocean_monument",
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "betteroceanmonuments:ocean_monument",
   "structures": [
     "betteroceanmonuments:ocean_monument"
   ]

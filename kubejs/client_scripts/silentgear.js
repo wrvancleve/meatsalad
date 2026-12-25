@@ -1,113 +1,145 @@
-JEIEvents.removeCategories(event => {
-  event.remove('silentgear:compounding/gem')
-  event.remove('silentgear:compounding/metal')
+RecipeViewerEvents.removeCategories((event) => {
+  event.remove("silentgear:alloy_making/fabric")
+  event.remove("silentgear:alloy_making/gem")
+  event.remove("silentgear:alloy_making/metal")
+  event.remove("silentgear:alloy_making/super")
+  event.remove("silentgear:grading")
+  event.remove("silentgear:tool_action")
 })
 
-JEIEvents.hideItems(event => {
-  event.hide([
-    'silentgear:custom_gem',
-    'silentgear:custom_ingot',
-    'silentgear:refabricator',
-    'silentgear:metal_press',
-    'silentgear:recrystallizer',
-    'silentgear:metal_alloyer',
-    'silentgear:coating_smithing_template',
-    'silentgear:red_card_upgrade',
-    'silentgear:gear_smithing_table',
+RecipeViewerEvents.removeEntriesCompletely("item", (event) => {
+  // Misc Items
+  event.remove("silentgear:alloy_ingot")
+  event.remove("silentgear:crude_alloy")
+  event.remove("silentgear:custom_gem")
+  event.remove("silentgear:custom_ingot")
+  event.remove("silentgear:hybrid_gem")
+  event.remove("silentgear:mixed_fabric")
+  event.remove("silentgear:red_card_upgrade")
+  event.remove("silentgear:sheet_metal")
+  event.remove("silentgear:super_alloy")
+  event.remove("silentgear:glowing_dust")
+  event.remove("silentgear:blazing_dust")
+  event.remove("silentgear:glittery_dust")
+  event.remove("silentgear:paint")
 
-    'silentgear:adornment',
-    'silentgear:alloy_ingot',
-    'silentgear:arrow_heads',
-    'silentgear:axe_head',
-    'silentgear:binding',
-    'silentgear:boot_plates',
-    'silentgear:bow_limbs',
-    'silentgear:bowstring',
-    'silentgear:bracelet_band',
-    'silentgear:chestplate_plates',
-    'silentgear:coating',
-    'silentgear:crossbow_limbs',
-    'silentgear:dagger_blade',
-    'silentgear:elytra_wings',
-    'silentgear:excavator_head',
-    'silentgear:fishing_reel_and_hook',
-    'silentgear:fletching',
-    'silentgear:fragment',
-    'silentgear:grip',
-    'silentgear:hammer_head',
-    'silentgear:helmet_plates',
-    'silentgear:hoe_head',
-    'silentgear:hybrid_gem',
-    'silentgear:katana_blade',
-    'silentgear:knife_blade',
-    'silentgear:legging_plates',
-    'silentgear:lining',
-    'silentgear:machete_blade',
-    'silentgear:mattock_head',
-    'silentgear:mixed_fabric',
-    'silentgear:paxel_head',
-    'silentgear:pickaxe_head',
-    'silentgear:prospector_hammer_head',
-    'silentgear:ring_shank',
-    'silentgear:rod',
-    'silentgear:saw_blade',
-    'silentgear:shears_blades',
-    'silentgear:sheet_metal',
-    'silentgear:shield_plate',
-    'silentgear:shovel_head',
-    'silentgear:sickle_blade',
-    'silentgear:slingshot_limbs',
-    'silentgear:spear_tip',
-    'silentgear:sword_blade',
-    'silentgear:tip',
-    'silentgear:trident_prongs',
+  // Blocks
+  event.remove("silentgear:alloy_forge")
+  event.remove("silentgear:refabricator")
+  event.remove("silentgear:metal_press")
+  event.remove("silentgear:recrystallizer")
+  event.remove("silentgear:gear_smithing_table")
+  event.remove("silentgear:stone_anvil")
+  event.remove("silentgear:material_grader")
+  event.remove("silentgear:starlight_charger")
+  event.remove("silentgear:crude_mixer")
+  event.remove("silentgear:super_mixer")
+  event.remove("silentgear:paint_mixer")
 
-    'silentgear:arrow',
-    'silentgear:axe',
-    'silentgear:boots',
-    'silentgear:bow',
-    'silentgear:bracelet',
-    'silentgear:chestplate',
-    'silentgear:cord',
-    'silentgear:crossbow',
-    'silentgear:dagger',
-    'silentgear:excavator',
-    'silentgear:fishing_rod',
-    'silentgear:hammer',
-    'silentgear:helmet',
-    'silentgear:hoe',
-    'silentgear:katana',
-    'silentgear:knife',
-    'silentgear:leggings',
-    'silentgear:machete',
-    'silentgear:mattock',
-    'silentgear:paxel',
-    'silentgear:pickaxe',
-    'silentgear:prospector_hammer',
-    'silentgear:ring',
-    'silentgear:saw',
-    'silentgear:shears',
-    'silentgear:shield',
-    'silentgear:shovel',
-    'silentgear:sickle',
-    'silentgear:slingshot',
-    'silentgear:spear',
-    'silentgear:sword',
-    'silentgear:trident',
+  // Example Parts
+  // event.remove("silentgear:adornment")
+  event.remove("silentgear:arrow_heads")
+  event.remove("silentgear:axe_head")
+  event.remove("silentgear:binding")
+  event.remove("silentgear:boot_plates")
+  event.remove("silentgear:bow_limbs")
+  // event.remove("silentgear:bowstring")
+  event.remove("silentgear:bracelet_band")
+  event.remove("silentgear:chestplate_plates")
+  event.remove("silentgear:coating")
+  event.remove("silentgear:crossbow_limbs")
+  event.remove("silentgear:dagger_blade")
+  event.remove("silentgear:elytra_wings")
+  event.remove("silentgear:excavator_head")
+  event.remove("silentgear:fishing_reel_and_hook")
+  event.remove("silentgear:fletching")
+  // event.remove("silentgear:fragment")
+  event.remove("silentgear:grip")
+  event.remove("silentgear:hammer_head")
+  event.remove("silentgear:helmet_plates")
+  event.remove("silentgear:hoe_head")
+  event.remove("silentgear:katana_blade")
+  event.remove("silentgear:knife_blade")
+  event.remove("silentgear:legging_plates")
+  event.remove("silentgear:lining")
+  event.remove("silentgear:mace_core")
+  event.remove("silentgear:machete_blade")
+  event.remove("silentgear:mattock_head")
+  event.remove("silentgear:necklace_chain")
+  event.remove("silentgear:paxel_head")
+  event.remove("silentgear:pickaxe_head")
+  event.remove("silentgear:prospector_hammer_head")
+  event.remove("silentgear:ring_shank")
+  event.remove("silentgear:rod")
+  event.remove("silentgear:saw_blade")
+  event.remove("silentgear:setting")
+  event.remove("silentgear:shear_blades")
+  event.remove("silentgear:shield_plate")
+  event.remove("silentgear:shovel_head")
+  event.remove("silentgear:sickle_blade")
+  event.remove("silentgear:slingshot_limbs")
+  event.remove("silentgear:spear_tip")
+  event.remove("silentgear:sword_blade")
+  event.remove("silentgear:tip")
+  event.remove("silentgear:trident_prongs")
 
-    'silentgear:bort',
-    'silentgear:bort_ore',
-    'silentgear:deepslate_bort_ore',
-    'silentgear:bort_block',
-    'silentgear:jeweler_tools',
-    'silentgear:bracelet_template',
-    'silentgear:bracelet_blueprint',
-    'silentgear:ring_template',
-    'silentgear:ring_blueprint',
-  ])
+  // Example Gear
+  event.remove("silentgear:arrow")
+  event.remove("silentgear:axe")
+  event.remove("silentgear:boots")
+  event.remove("silentgear:bow")
+  event.remove("silentgear:bracelet")
+  event.remove("silentgear:chestplate")
+  event.remove("silentgear:cord")
+  event.remove("silentgear:crossbow")
+  event.remove("silentgear:dagger")
+  event.remove("silentgear:elytra")
+  event.remove("silentgear:excavator")
+  event.remove("silentgear:fishing_rod")
+  event.remove("silentgear:hammer")
+  event.remove("silentgear:helmet")
+  event.remove("silentgear:hoe")
+  event.remove("silentgear:katana")
+  event.remove("silentgear:knife")
+  event.remove("silentgear:leggings")
+  event.remove("silentgear:mace")
+  event.remove("silentgear:machete")
+  event.remove("silentgear:mattock")
+  event.remove("silentgear:necklace")
+  event.remove("silentgear:paxel")
+  event.remove("silentgear:pickaxe")
+  event.remove("silentgear:prospector_hammer")
+  event.remove("silentgear:ring")
+  event.remove("silentgear:saw")
+  event.remove("silentgear:shears")
+  event.remove("silentgear:shield")
+  event.remove("silentgear:shovel")
+  event.remove("silentgear:sickle")
+  event.remove("silentgear:slingshot")
+  event.remove("silentgear:spear")
+  event.remove("silentgear:sword")
+  event.remove("silentgear:trident")
+
+  // Jewlery
+  event.remove("silentgear:bort")
+  event.remove("silentgear:bort_ore")
+  event.remove("silentgear:deepslate_bort_ore")
+  event.remove("silentgear:bort_block")
+  event.remove("silentgear:jeweler_tools")
+  event.remove("silentgear:bracelet_template")
+  event.remove("silentgear:bracelet_blueprint")
+  event.remove("silentgear:ring_template")
+  event.remove("silentgear:ring_blueprint")
+  event.remove("silentgear:necklace_template")
+  event.remove("silentgear:necklace_blueprint")
+
+  // Coating
+  event.remove("silentgear:coating_smithing_template")
+  event.remove("silentgear:coating_blueprint")
+  event.remove("silentgear:coating_template")
 })
 
-JEIEvents.information(event => {
-  event.addItem('silentgear:template_board', Text.of('Obtained from loot chests'))
-  event.addItem('silentgear:blueprint_paper', Text.of('Obtained from loot chests'))
-})
+// RecipeViewerEvents.information(event => {
+//   event.addItem('silentgear:template_board', Text.of('Obtained from loot chests'))
+//   event.addItem('silentgear:blueprint_paper', Text.of('Obtained from loot chests'))
+// })

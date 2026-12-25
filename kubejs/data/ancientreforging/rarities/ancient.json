@@ -1,0 +1,74 @@
+{
+  "type": "apotheosis:rarity",
+  "color": "#B82035",
+  "material": "ancientreforging:ancient_material",
+  "render_data": {
+    "beam_height": 5.0,
+    "beam_radius": 0.05,
+    "beam_texture": "apotheosis:textures/rarity/beam.png",
+    "glow_radius": 0.1,
+    "glow_texture": "apotheosis:textures/rarity/glow.png",
+    "particle": {
+      "enabled": true
+    },
+    "shadow": {
+      "alpha": 255,
+      "frame_time": 1.5,
+      "frames": 7,
+      "size": 0.6,
+      "texture": "apotheosis:textures/rarity/shadow_t4.png"
+    }
+  },
+  "rules": [
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "basic_effect"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "basic_effect"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "ability"
+    },
+    {
+      "type": "apotheosis:chanced",
+      "chance": 0.5,
+      "rule": {
+        "type": "apotheosis:affix",
+        "affix_type": "ability"
+      }
+    },
+    {
+      "type": "apotheosis:socket",
+      "min": 2,
+      "max": 4
+    },
+    {
+      "type": "apotheosis:durability",
+      "min": 0.5,
+      "max": 0.8
+    }
+  ],
+  "sort_index": 800,
+  "weights": {
+    "weight": 0
+  }
+}

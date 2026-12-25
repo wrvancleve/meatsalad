@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "legendary_monsters:textures/block/enderitium_block.png",
+    "description": {
+      "translate": "advancements.meatsalad.root.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "meatsalad:infinity_fabric"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.meatsalad.root.title"
+    }
+  },
+  "requirements": [["tick"]],
+  "sends_telemetry_event": true
+}

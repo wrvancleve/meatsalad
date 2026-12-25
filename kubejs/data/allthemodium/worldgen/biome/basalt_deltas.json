@@ -1,5 +1,5 @@
 {
-  "scale": 0.2,
+  "scale": 0.5,
   "effects": {
     "mood_sound": {
       "sound": "minecraft:ambient.basalt_deltas.mood",
@@ -33,15 +33,10 @@
   },
   "surface_builder": "minecraft:basalt_deltas",
   "carvers": {
-    "air": [
-
-    ]
+    "air": []
   },
-  "features": [
-
-  ],
-  "starts": [
-  ],
+  "features": [],
+  "starts": [],
   "spawners": {
     "monster": [
       {
@@ -49,12 +44,6 @@
         "weight": 140,
         "minCount": 1,
         "maxCount": 2
-      },
-      {
-        "type": "thermal:basalz",
-        "weight": 100,
-        "minCount": 4,
-        "maxCount": 4
       },
       {
         "type": "minecraft:wither_skeleton",
@@ -89,6 +78,12 @@
       {
         "type": "irons_spellbooks:necromancer",
         "weight": 20,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "legendary_monsters:ambusher",
+        "weight": 1,
         "minCount": 1,
         "maxCount": 1
       }

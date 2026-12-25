@@ -1,6 +1,9 @@
 {
-  "replace": true,
+  "replace": false,
   "values": [
-    "minecraft:strongholds"
+    "minecraft:ancient_cities",
+    "minecraft:trial_chambers",
+    "betterstrongholds:stronghold",
+    "irons_spellbooks:catacombs"
   ]
 }

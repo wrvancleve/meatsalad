@@ -21,15 +21,6 @@
         "state": {
           "Name": "minecraft:deepslate_redstone_ore"
         }
-      },
-      {
-        "target": {
-          "predicate_type": "minecraft:tag_match",
-          "tag": "allthemodium:ancient_stone"
-        },
-        "state": {
-          "Name": "alltheores:other_redstone_ore"
-        }
       }
     ]
   }

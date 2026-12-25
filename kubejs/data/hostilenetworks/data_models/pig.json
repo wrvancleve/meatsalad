@@ -1,0 +1,28 @@
+{
+  "entity": "minecraft:pig",
+  "name": {
+    "translate": "entity.minecraft.pig",
+    "color": "#EEA5A4"
+  },
+  "attunement": {
+    "attunable": true,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.pig",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:porkchop",
+      "count": 32
+    }
+  ]
+}

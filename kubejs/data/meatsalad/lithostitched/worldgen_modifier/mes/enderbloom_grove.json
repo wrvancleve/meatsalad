@@ -1,6 +1,6 @@
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "mes:enderbloom_grove",
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "mes:enderbloom_grove",
   "structures": [
     "mes:enderbloom_grove"
   ]

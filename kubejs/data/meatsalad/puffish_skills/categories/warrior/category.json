@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": false,
+  "title": "Warrior",
+  "icon": {
+    "type": "effect",
+    "data": {
+      "effect": "strength"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/adventure.png"
+}

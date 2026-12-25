@@ -1,0 +1,14 @@
+{
+  "disable_respawn": false,
+  "keep_structures_in_original_dimensions": false,
+  "slow_fall_when_enter_dimensions": true,
+  "random_spread_in_dimension": false,
+  "reset_dimension_if_no_player": false,
+  "enable_teleport_eye": true,
+  "reset_structure_on_reentry": true,
+  "allow_use_eye_in_dimension": false,
+  "enable_return_rift": false,
+  "consume_teleport_eye": false,
+  "reset_structure_requires_boss_kill": false,
+  "pregenerate_dimensions": false
+}

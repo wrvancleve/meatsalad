@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:raw_materials/allthemodium"
+      }
+    }
+  ],
+  "type": "industrialforegoing:laser_drill_ore",
+  "catalyst": {
+    "item": "industrialforegoing:yellow_laser_lens"
+  },
+  "output": {
+    "tag": "c:raw_materials/allthemodium"
+  },
+  "rarity": [
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:deep_dark"]
+      },
+      "depth_max": 10,
+      "depth_min": -63,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:overworld"]
+      },
+      "weight": 1
+    }
+  ]
+}

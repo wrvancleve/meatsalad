@@ -1,0 +1,725 @@
+{
+  "type": "gateways:normal",
+  "size": "large",
+  "color": "#A6D9FF",
+  "waves": [
+    {
+      "max_wave_time": 1500,
+      "setup_time": 100,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "cataclysm:ignited_berserker"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "minecraft:empty"
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 10
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 20
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:armor_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:prot_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.scale",
+          "operation": "add_multiplied_total",
+          "value": 0.1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 3500
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 200,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "legendary_monsters:frostbitten_golem"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "minecraft:empty"
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 3.5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 20
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:armor_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:prot_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 3500
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 200,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "cataclysm:modern_remnant"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "minecraft:empty"
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 2.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 20
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:armor_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:prot_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.scale",
+          "operation": "add_multiplied_total",
+          "value": 0.2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 3500
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 200,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "legendary_monsters:overgrown_colossus"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "minecraft:empty"
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 4.5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 20
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:armor_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:prot_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 3500
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 200,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "legendary_monsters:skeletosaurus"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "minecraft:empty"
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 20
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:armor_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:prot_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 3500
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 200,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "legendary_monsters:ancient_guardian"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "minecraft:empty"
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 20
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 8
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:armor_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:prot_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 3500
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 200,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "cataclysm:hippocamtus"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "minecraft:empty"
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 9
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 20
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:armor_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:prot_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 3500
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 200,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "cataclysm:kobolediator"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "minecraft:empty"
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 1
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 20
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:armor_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:prot_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 3500
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1500,
+      "setup_time": 200,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 6,
+          "entity": "cataclysm:clawdian"
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:loot_table",
+          "loot_table": "minecraft:empty"
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 20
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:armor_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:prot_shred",
+          "operation": "add_value",
+          "value": 0.6
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.4
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 3500
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:command",
+      "command": "give @a[team=Meat] treasurebags:treasure_bag[treasurebags:bag_type=\"meatsalad:celestial\",silentlib:loot_container={loot_table:\"meatsalad:bags/celestial\"},rarity=\"rare\"]",
+      "desc": "rewards.meatsalad.loot_table.celestial"
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "leash_range": 48.0,
+    "requires_nearby_player": true,
+    "spawn_range": 16.0
+  }
+}

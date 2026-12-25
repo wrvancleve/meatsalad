@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Outer End Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/outer_end",
+  "loot_table": "meatsalad:bags/outer_end",
   "rarity": "rare",
-  "bagColor": "#310047",
-  "bagOverlayColor": "#C4A6C6",
-  "bagStringColor": "#A153FE",
-  "dropsFromGroups": []
+  "bag_color": "#FF310047",
+  "bag_overlay_color": "#FFC4A6C6",
+  "bag_string_color": "#FFA153FE",
+  "drops_from_groups": [],
+  "visible": true
 }

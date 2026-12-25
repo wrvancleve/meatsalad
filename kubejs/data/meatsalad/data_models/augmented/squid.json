@@ -1,0 +1,32 @@
+{
+  "entity": "minecraft:squid",
+  "name": {
+    "translate": "data_models.meatsalad.squid_augmented",
+    "color": "#546D80"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "y_offset": 1
+  },
+  "sim_cost": 48,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.squid",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:ink_sac",
+      "count": 48
+    }
+  ]
+}

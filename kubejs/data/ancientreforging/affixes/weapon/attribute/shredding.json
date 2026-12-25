@@ -1,0 +1,31 @@
+{
+    "type": "apotheosis:attribute",
+    "attribute": "apothic_attributes:armor_shred",
+    "categories": [
+        "apotheosis:melee_weapon",
+        "apotheosis:trident",
+        "apotheosis:bow"
+    ],
+    "definition": {
+        "affix_type": "stat",
+        "exclusive_set": [],
+        "weights": {
+            "weight": 25
+        }
+    },
+    "operation": "add_value",
+    "values": {
+        "ancientreforging:ancient": {
+            "min": 0.36,
+            "max": 0.48
+        },
+        "ancientreforging:celestial": {
+            "min": 0.42,
+            "max": 0.57
+        },
+        "ancientreforging:empyrean": {
+            "min": 0.5,
+            "max": 0.7
+        }
+    }
+}

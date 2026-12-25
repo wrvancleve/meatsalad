@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Stronghold Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/stronghold",
+  "loot_table": "meatsalad:bags/stronghold",
   "rarity": "rare",
-  "bagColor": "#777777",
-  "bagOverlayColor": "#D3D3D3",
-  "bagStringColor": "#FFFFFF",
-  "dropsFromGroups": []
+  "bag_color": "#FF777777",
+  "bag_overlay_color": "#FFD3D3D3",
+  "bag_string_color": "#FFFFFFFF",
+  "drops_from_groups": [],
+  "visible": true
 }

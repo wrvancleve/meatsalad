@@ -1,76 +1,106 @@
 {
-  "type": "silentgear:standard",
-  "simple": true,
-  "harvest_tier": "minecraft:diamond",
-  "availability": {
-    "tier": 3,
-    "categories": [
-      "metal"
-    ],
-    "visible": true,
-    "gear_blacklist": [],
-    "can_salvage": true
-  },
-  "crafting_items": {
-    "main": {
-      "tag": "forge:ingots/crimson_iron"
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "advanced"],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/crimson_iron"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/crimson_iron"
+      }
     }
   },
-  "name": {
-    "translate": "material.silentgear.crimson_iron"
+  "display": {
+    "color": "#FFFF6189",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.crimson_iron"
+    },
+    "name_prefix": ""
   },
-  "stats": {
-    "main": {
-      "durability": 420.0,
-      "armor_durability": 27.0,
-      "enchantment_value": 14.0,
-      "rarity": 31.0,
-      "charging_value": 0.7,
-      "repair_value": 0.5,
-      "harvest_speed": 8.0,
-      "melee_damage": 3.0,
-      "magic_damage": 3.0,
-      "attack_speed": -0.1,
-      "ranged_damage": 2.0,
-      "ranged_speed": -0.1,
-      "projectile_speed": 1.0,
-      "projectile_accuracy": 1.1,
+  "properties": {
+    "silentgear:main": {
       "armor": 18.0,
-      "armor/helmet": 3.0,
-      "armor/chestplate": 7.0,
-      "armor/leggings": 5.0,
       "armor/boots": 3.0,
+      "armor/chestplate": 7.0,
+      "armor/helmet": 3.0,
+      "armor/leggings": 5.0,
+      "armor_durability": 27.0,
       "armor_toughness": 2.0,
-      "magic_armor": 4.0
+      "attack_damage": 3.0,
+      "attack_speed": -0.1,
+      "charging_value": 0.7,
+      "draw_speed": -0.1,
+      "durability": 420.0,
+      "enchantment_value": 14.0,
+      "harvest_speed": 8,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_crimson_iron_tools",
+        "level_hint": "3",
+        "name": "crimson_iron"
+      },
+      "magic_armor": 4,
+      "magic_damage": 3.0,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.0,
+      "ranged_damage": 2.0,
+      "rarity": 31.0,
+      "repair_value": 0.5,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 2,
+          "trait": "silentgear:hard"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:flexible"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 224.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_crimson_iron_tools",
+        "level_hint": "3",
+        "name": "crimson_iron"
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 10.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:fiery"
+        }
+      ]
     }
-  },
-  "traits": {
-    "main": [
-      {
-        "name": "silentgear:malleable",
-        "level": 3
-      },
-      {
-        "name": "silentgear:hard",
-        "level": 2
-      }
-    ]
-  },
-  "model": {
-    "main/all": [
-      {
-        "texture": "silentgear:main_generic_hc",
-        "color": "#FF6189"
-      },
-      {
-        "texture": "silentgear:_highlight"
-      }
-    ],
-    "main/fragment": [
-      {
-        "texture": "silentgear:metal",
-        "color": "#FF6189"
-      }
-    ]
   }
 }

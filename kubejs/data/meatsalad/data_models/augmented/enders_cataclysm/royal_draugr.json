@@ -1,0 +1,57 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:royal_draugr",
+  "name": {
+    "translate": "data_models.meatsalad.royal_draugr_augmented",
+    "color": "#9F854D"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 192,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.royal_draugr",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:black_steel_ingot",
+      "count": 6
+    },
+    {
+      "id": "minecraft:bone",
+      "count": 96
+    },
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 96
+    }
+  ],
+  "tier_data": {
+    "basic": 96,
+    "advanced": 384,
+    "superior": 1536,
+    "self_aware": 6144
+  },
+  "data_per_kill": {
+    "faulty": 24,
+    "basic": 48,
+    "advanced": 96,
+    "superior": 192
+  }
+}

@@ -1,33 +1,33 @@
-ServerEvents.recipes(event => {
+ServerEvents.recipes((event) => {
   replaceShaped(
     event,
-    ['ioi', 'oeo', 'ioi'],
+    ["ioi", "oeo", "ioi"],
     {
-      i: '#forge:storage_blocks/iron',
-      o: 'minecraft:obsidian',
-      e: 'meatsalad:infused_ender_pearl'
+      i: "#c:storage_blocks/iron",
+      o: "minecraft:obsidian",
+      e: "minecraft:ender_pearl",
     },
-    Item.of('chunkloaders:basic_chunk_loader', 1)
+    Item.of("chunkloaders:basic_chunk_loader", 1)
   )
   replaceShaped(
     event,
-    ['bgb', 'gcg', 'bgb'],
+    ["bgb", "gcg", "bgb"],
     {
-      b: 'minecraft:blaze_rod',
-      g: '#forge:storage_blocks/gold',
-      c: 'chunkloaders:basic_chunk_loader'
+      b: "minecraft:blaze_rod",
+      g: "#c:storage_blocks/gold",
+      c: "chunkloaders:basic_chunk_loader",
     },
-    Item.of('chunkloaders:advanced_chunk_loader', 1)
+    Item.of("chunkloaders:advanced_chunk_loader", 1)
   )
   replaceShaped(
     event,
-    ['rdr', 'eae', 'rdr'],
+    ["rdr", "eae", "rdr"],
     {
-      r: '#forge:storage_blocks/redstone',
-      d: '#forge:storage_blocks/diamond',
-      e: 'meatsalad:infused_ender_pearl',
-      a: 'chunkloaders:advanced_chunk_loader',
+      r: "#c:storage_blocks/redstone",
+      d: "#c:storage_blocks/diamond",
+      e: "minecraft:ender_pearl",
+      a: "chunkloaders:advanced_chunk_loader",
     },
-    Item.of('chunkloaders:ultimate_chunk_loader', 1)
+    Item.of("chunkloaders:ultimate_chunk_loader", 1)
   )
 })

@@ -30,7 +30,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "meatsalad:eldritch_cloth"
+				"item": "meatsalad:dark_matter"
 			}
 		},
 		"rewards": [
@@ -80,7 +80,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "meatsalad:spell_power_ring_plus_plus"
+				"item": "meatsalad:dark_matter"
 			}
 		},
 		"rewards": [
@@ -130,7 +130,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "meatsalad:adamantite_ingot"
+				"item": "meatsalad:dark_matter"
 			}
 		},
 		"rewards": [
@@ -180,7 +180,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "meatsalad:attack_damage_ring_plus_plus"
+				"item": "meatsalad:dark_matter"
 			}
 		},
 		"rewards": [
@@ -217,7 +217,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "attributeslib:arrow_damage",
+					"attribute": "apothic_attributes:arrow_damage",
 					"value": 0.10,
 					"operation": "multiply_base"
 				}
@@ -230,7 +230,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "meatsalad:mythril_ingot"
+				"item": "meatsalad:dark_matter"
 			}
 		},
 		"rewards": [
@@ -256,7 +256,7 @@
 		"icon": {
 			"type": "effect",
 			"data": {
-				"effect": "meatsalad:bowmaster_surge"
+				"effect": "minecraft:speed"
 			}
 		},
 		"rewards": [
@@ -281,7 +281,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "meatsalad:arrow_damage_ring_plus_plus"
+				"item": "meatsalad:dark_matter"
 			}
 		},
 		"rewards": [
@@ -381,7 +381,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "meatsalad:armor_toughness_ring_plus_plus"
+				"item": "meatsalad:dark_matter"
 			}
 		},
 		"rewards": [
@@ -424,14 +424,14 @@
 		"icon": {
 			"type": "effect",
 			"data": {
-				"effect": "attributeslib:vitality"
+				"effect": "apothic_attributes:vitality"
 			}
 		},
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "attributeslib:healing_received",
+					"attribute": "apothic_attributes:healing_received",
 					"value": 0.025,
 					"operation": "multiply_base"
 				}
@@ -507,7 +507,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "attributeslib:arrow_damage",
+					"attribute": "apothic_attributes:arrow_damage",
 					"value": 0.025,
 					"operation": "multiply_base"
 				}
@@ -564,7 +564,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "attributeslib:life_steal",
+					"attribute": "apothic_attributes:life_steal",
 					"value": 0.025,
 					"operation": "multiply_base"
 				}
@@ -583,7 +583,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "attributeslib:draw_speed",
+					"attribute": "apothic_attributes:draw_speed",
 					"value": 0.025,
 					"operation": "multiply_base"
 				}
@@ -602,7 +602,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "attributeslib:arrow_velocity",
+					"attribute": "apothic_attributes:arrow_velocity",
 					"value": 0.025,
 					"operation": "multiply_base"
 				}
@@ -678,7 +678,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "attributeslib:crit_chance",
+					"attribute": "apothic_attributes:crit_chance",
 					"value": 0.025,
 					"operation": "multiply_base"
 				}
@@ -697,7 +697,7 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "attributeslib:crit_damage",
+					"attribute": "apothic_attributes:crit_damage",
 					"value": 0.025,
 					"operation": "multiply_base"
 				}

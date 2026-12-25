@@ -1,0 +1,63 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:netherite_monstrosity",
+  "name": {
+    "translate": "data_models.meatsalad.netherite_monstrosity_augmented",
+    "color": "#945B00"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "sim_cost": 2560,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "trivia.meatsalad.netherite_monstrosity",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:monstrous_horn",
+      "count": 3
+    },
+    {
+      "id": "cataclysm:lava_power_cell",
+      "count": 48
+    },
+    {
+      "optional": true,
+      "id": "bhc:yellow_heart",
+      "count": 2
+    },
+    {
+      "optional": true,
+      "id": "endrem:evil_eye",
+      "count": 2
+    }
+  ],
+  "tier_data": {
+    "basic": 128,
+    "advanced": 1024,
+    "superior": 4096,
+    "self_aware": 16384
+  },
+  "data_per_kill": {
+    "faulty": 128,
+    "basic": 512,
+    "advanced": 1024,
+    "superior": 2048
+  }
+}

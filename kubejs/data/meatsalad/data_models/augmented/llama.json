@@ -1,0 +1,29 @@
+{
+  "entity": "minecraft:llama",
+  "variants": ["minecraft:trader_llama"],
+  "name": {
+    "translate": "data_models.meatsalad.llama_augmented",
+    "color": "#998967"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.llama",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:leather",
+      "count": 24
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "entity": "minecraft:salmon",
+  "name": {
+    "translate": "data_models.meatsalad.salmon_augmented",
+    "color": "#8D3431"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 32,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.salmon",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:salmon",
+      "count": 48
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 3
+    }
+  ]
+}

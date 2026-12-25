@@ -1,0 +1,31 @@
+{
+    "type": "apotheosis:attribute",
+    "attribute": "apothic_attributes:overheal",
+    "categories": [
+        "apotheosis:melee_weapon"
+    ],
+    "definition": {
+        "affix_type": "stat",
+        "exclusive_set": [
+            "ancientreforging:melee/attribute/vampiric"
+        ],
+        "weights": {
+            "weight": 25
+        }
+    },
+    "operation": "add_value",
+    "values": {
+        "ancientreforging:ancient": {
+            "min": 0.20,
+            "max": 0.31
+        },
+        "ancientreforging:celestial": {
+            "min": 0.26,
+            "max": 0.40
+        },
+        "ancientreforging:empyrean": {
+            "min": 0.4,
+            "max": 0.9
+        }
+    }
+}

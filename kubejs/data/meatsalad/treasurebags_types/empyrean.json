@@ -1,0 +1,13 @@
+{
+  "group": "MeatSalad",
+  "display_name": {
+    "text": "Empyrean Treasure Bag"
+  },
+  "loot_table": "meatsalad:bags/empyrean",
+  "rarity": "rare",
+  "bag_color": "#FFED7014",
+  "bag_overlay_color": "#FF7027A5",
+  "bag_string_color": "#FFFFF0D6",
+  "drops_from_groups": [],
+  "visible": true
+}

@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Ender Dragon Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/ender_dragon",
+  "loot_table": "meatsalad:bags/ender_dragon",
   "rarity": "rare",
-  "bagColor": "#1C1C1C",
-  "bagOverlayColor": "#E079FA",
-  "bagStringColor": "#858585",
-  "dropsFromGroups": []
+  "bag_color": "#FF1C1C1C",
+  "bag_overlay_color": "#FFE079FA",
+  "bag_string_color": "#FF858585",
+  "drops_from_groups": [],
+  "visible": true
 }

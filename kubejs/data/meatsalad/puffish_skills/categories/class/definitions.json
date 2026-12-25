@@ -1,0 +1,70 @@
+{
+  "mage": {
+    "title": "Path of the Mage",
+    "description": "A magic-focused class built around powerful spells, abundant mana, and shorter spell cooldowns.",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "irons_spellbooks:hither_thither_wand"
+      }
+    },
+    "rewards": []
+  },
+  "warrior": {
+    "title": "Path of the Warrior",
+    "description": "A melee-focused damage dealer built around powerful attacks, critical hits, and sustaining themselves through combat.",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "strength"
+      }
+    },
+    "rewards": []
+  },
+  "archer": {
+    "title": "Path of the Archer",
+    "description": "A ranged damage specialist built around precision, powerful shots, critical hits, and enhanced mobility.",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "bow"
+      }
+    },
+    "rewards": []
+  },
+  "guardian": {
+    "title": "Path of the Guardian",
+    "description": "A defensive frontline class built around absorbing damage, enduring prolonged fights, and protecting its own health.",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "minecraft:absorption"
+      }
+    },
+    "rewards": []
+  }
+}

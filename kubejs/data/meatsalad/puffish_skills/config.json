@@ -1,6 +1,4 @@
 {
-	"version": 2,
-	"categories": [
-		"combat"
-	]
+  "version": 2,
+  "categories": ["class", "archer", "guardian", "mage", "warrior"]
 }

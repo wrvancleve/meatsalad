@@ -1,0 +1,300 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shop"
+	group: "76B7E281791A1C8C"
+	icon: {
+		id: "meatsalad:merit_coin"
+	}
+	id: "43034250C19CB7C4"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftblibrary:icons/back"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "62E84B37D53BCA5E"
+			rewards: [{
+				command: "/meatsalad switch_class"
+				icon: {
+					components: {
+						"ftbquests:icon": "ftblibrary:icons/back"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "477BA846B3A7BB07"
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "57C7E419DA9674FE"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				components: {
+					"ftbquests:icon": "ftblibrary:icons/refresh"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6C289E7A14408C0B"
+			rewards: [{
+				command: "/meatsalad reset_class"
+				icon: {
+					components: {
+						"ftbquests:icon": "ftblibrary:icons/refresh"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "404E7BD035D6B4F0"
+				type: "command"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "08F39B266301E66E"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "meatsalad:potential_essence"
+			}
+			id: "39236CA797359293"
+			rewards: [{
+				id: "7A93FB46D3A76264"
+				item: {
+					count: 1
+					id: "meatsalad:potential_essence"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "49D0079030C3D196"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				components: {
+					"apotheosis:gem": "apotheosis:core/ballast"
+					"apotheosis:purity": "flawed"
+				}
+				id: "apotheosis:gem"
+			}
+			id: "703F82B33F02A959"
+			rewards: [{
+				id: "611F3BEA85279E6E"
+				table_id: 1970269447008343515L
+				type: "random"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 15L
+				id: "68457815C67D0F09"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				components: {
+					"apotheosis:gem": "apotheosis:core/ballast"
+					"apotheosis:purity": "flawed"
+				}
+				id: "apotheosis:gem"
+			}
+			id: "7167916E62A39159"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BA2001391AD0851"
+				table_id: 1970269447008343515L
+				type: "choice"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "7C8887A1652D3180"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "apotheosis:boss_summoner"
+			}
+			id: "3DF7794AB3CE9B93"
+			rewards: [{
+				id: "16A64161368A6C62"
+				item: {
+					count: 1
+					id: "apotheosis:boss_summoner"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "0579E5FFA8A5B3F8"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "irons_spellbooks:rare_ink"
+			}
+			id: "1FB9ACD11592060E"
+			rewards: [{
+				id: "5AD211EA179B5547"
+				item: {
+					count: 1
+					id: "irons_spellbooks:rare_ink"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "2D3EBF60EAB25E82"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "apotheosis:luminous_crystal_shard"
+			}
+			id: "32A9DA2631CDC538"
+			rewards: [{
+				count: 4
+				id: "5E16855911E62D77"
+				item: {
+					count: 1
+					id: "apotheosis:luminous_crystal_shard"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "24F5BAA8124330EF"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "irons_spellbooks:blank_rune"
+			}
+			id: "21C15022E02AE274"
+			rewards: [{
+				id: "48ECA999F7C4B16A"
+				item: {
+					count: 1
+					id: "irons_spellbooks:blank_rune"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "1523D72943EF990E"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				id: "apotheosis:sigil_of_socketing"
+			}
+			id: "1ED35EDDAB133744"
+			rewards: [{
+				id: "1A3FB57260F2EB1F"
+				item: {
+					count: 1
+					id: "apotheosis:sigil_of_socketing"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "3611A54880713513"
+				item: { count: 1, id: "meatsalad:merit_coin" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+	]
+}

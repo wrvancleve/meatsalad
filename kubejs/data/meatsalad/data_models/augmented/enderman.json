@@ -1,0 +1,31 @@
+{
+  "entity": "minecraft:enderman",
+  "name": {
+    "translate": "data_models.meatsalad.enderman_augmented",
+    "color": "#161616"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 0.75
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.enderman",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:ender_pearl",
+      "count": 24
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "quark"
+    }
+  ],
+  "entity": "quark:stoneling",
+  "name": {
+    "translate": "data_models.meatsalad.stoneling_augmented",
+    "color": "#838383"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 1
+  },
+  "sim_cost": 384,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.stoneling",
+  "fabricator_drops": [
+    {
+      "id": "quark:diamond_heart",
+      "count": 2
+    },
+    {
+      "id": "minecraft:golden_apple",
+      "count": 6
+    },
+    {
+      "id": "minecraft:coal",
+      "count": 12
+    },
+    {
+      "id": "minecraft:diamond",
+      "count": 3
+    },
+    {
+      "id": "minecraft:emerald",
+      "count": 6
+    },
+    {
+      "id": "minecraft:redstone",
+      "count": 18
+    },
+    {
+      "id": "minecraft:lapis_lazuli",
+      "count": 24
+    },
+    {
+      "id": "minecraft:gold_ingot",
+      "count": 12
+    },
+    {
+      "id": "minecraft:iron_ingot",
+      "count": 12
+    },
+    {
+      "id": "minecraft:ender_pearl",
+      "count": 6
+    },
+    {
+      "id": "minecraft:creeper_head",
+      "count": 2
+    },
+    {
+      "id": "minecraft:zombie_head",
+      "count": 2
+    },
+    {
+      "id": "minecraft:name_tag",
+      "count": 3
+    },
+    {
+      "id": "minecraft:saddle",
+      "count": 2
+    }
+  ],
+  "tier_data": {
+    "faulty": 1,
+    "basic": 10,
+    "advanced": 110,
+    "superior": 8192
+  },
+  "data_gained": {
+    "faulty": 1,
+    "basic": 3,
+    "advanced": 19,
+    "superior": 683
+  }
+}

@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Magic Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/magic",
+  "loot_table": "meatsalad:bags/magic",
   "rarity": "rare",
-  "bagColor": "#0077C0",
-  "bagOverlayColor": "#1D7CF1",
-  "bagStringColor": "#FFFFFF",
-  "dropsFromGroups": []
+  "bag_color": "#FF0077C0",
+  "bag_overlay_color": "#FF1D7CF1",
+  "bag_string_color": "#FFFFFFFF",
+  "drops_from_groups": [],
+  "visible": true
 }

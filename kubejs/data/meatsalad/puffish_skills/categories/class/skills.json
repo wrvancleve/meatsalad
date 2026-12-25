@@ -1,0 +1,26 @@
+{
+  "warrior": {
+    "definition": "warrior",
+    "x": -32,
+    "y": -32,
+    "root": true
+  },
+  "archer": {
+    "definition": "archer",
+    "x": 32,
+    "y": -32,
+    "root": true
+  },
+  "mage": {
+    "definition": "mage",
+    "x": -32,
+    "y": 32,
+    "root": true
+  },
+  "guardian": {
+    "definition": "guardian",
+    "x": 32,
+    "y": 32,
+    "root": true
+  }
+}

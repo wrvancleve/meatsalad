@@ -1,0 +1,13 @@
+{
+  "group": "MeatSalad",
+  "display_name": {
+    "text": "Ancient Treasure Bag"
+  },
+  "loot_table": "meatsalad:bags/ancient",
+  "rarity": "rare",
+  "bag_color": "#FFB82035",
+  "bag_overlay_color": "#FFD6B45A",
+  "bag_string_color": "#FFFFE8B5",
+  "drops_from_groups": [],
+  "visible": true
+}

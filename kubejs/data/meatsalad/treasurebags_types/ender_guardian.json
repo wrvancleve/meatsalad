@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Ender Guardian Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/ender_guardian",
+  "loot_table": "meatsalad:bags/ender_guardian",
   "rarity": "rare",
-  "bagColor": "#ECFBAF",
-  "bagOverlayColor": "#C4A6C6",
-  "bagStringColor": "#A153FE",
-  "dropsFromGroups": []
+  "bag_color": "#FFECFBAF",
+  "bag_overlay_color": "#FFC4A6C6",
+  "bag_string_color": "#FFA153FE",
+  "drops_from_groups": [],
+  "visible": true
 }

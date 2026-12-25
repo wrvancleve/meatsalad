@@ -1,582 +1,355 @@
 {
-    "size": "large",
-    "color": "#0077C0",
-    "waves": [
+  "type": "gateways:normal",
+  "size": "large",
+  "color": "#0077C0",
+  "waves": [
+    {
+      "entities": [
         {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:necromancer",
-                    "count": 3
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 600,
-            "setup_time": 100
-        },
-        {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:cryomancer",
-                    "count": 3
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 600,
-            "setup_time": 100
-        },
-        {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:necromancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:cryomancer",
-                    "count": 3
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 600,
-            "setup_time": 100
-        },
-        {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:necromancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:cryomancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:citadel_keeper",
-                    "count": 2
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 900,
-            "setup_time": 150
-        },
-        {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:archevoker",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:necromancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:cryomancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:citadel_keeper",
-                    "count": 2
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.20
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 900,
-            "setup_time": 150
-        },
-        {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:archevoker",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:necromancer",
-                    "count": 5
-                },
-                {
-                    "entity": "irons_spellbooks:cryomancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:citadel_keeper",
-                    "count": 2
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.20
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 900,
-            "setup_time": 150
-        },
-        {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:necromancer",
-                    "count": 5
-                },
-                {
-                    "entity": "irons_spellbooks:cryomancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:citadel_keeper",
-                    "count": 2
-                },
-                {
-                    "entity": "irons_spellbooks:archevoker",
-                    "count": 2
-                },
-                {
-                    "entity": "irons_spellbooks:archevoker",
-                    "desc": "name.gateways.corrupted_archevoker",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.corrupted_archevoker\",\"color\":\"red\"}"
-                    },
-                    "modifiers": [
-                        {
-                            "attribute": "irons_spellbooks:spell_power",
-                            "operation": "multiply_base",
-                            "value": 0.2
-                        }
-                    ],
-                    "count": 1,
-                    "finalize_spawn": false
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.20
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 1200,
-            "setup_time": 200
-        },
-        {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:necromancer",
-                    "count": 5
-                },
-                {
-                    "entity": "irons_spellbooks:cryomancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:citadel_keeper",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:archevoker",
-                    "count": 1
-                },
-                {
-                    "entity": "irons_spellbooks:archevoker",
-                    "desc": "name.gateways.corrupted_archevoker",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.corrupted_archevoker\",\"color\":\"red\"}"
-                    },
-                    "modifiers": [
-                        {
-                            "attribute": "irons_spellbooks:spell_power",
-                            "operation": "multiply_base",
-                            "value": 0.2
-                        }
-                    ],
-                    "count": 2,
-                    "finalize_spawn": false
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.15
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.20
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 1500,
-            "setup_time": 200
-        },
-        {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:necromancer",
-                    "count": 5
-                },
-                {
-                    "entity": "irons_spellbooks:cryomancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:citadel_keeper",
-                    "count": 4
-                },
-                {
-                    "entity": "irons_spellbooks:archevoker",
-                    "desc": "name.gateways.corrupted_archevoker",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.corrupted_archevoker\",\"color\":\"red\"}"
-                    },
-                    "modifiers": [
-                        {
-                            "attribute": "irons_spellbooks:spell_power",
-                            "operation": "multiply_base",
-                            "value": 0.2
-                        }
-                    ],
-                    "count": 2,
-                    "finalize_spawn": false
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.40
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 1800,
-            "setup_time": 200
-        },
-        {
-            "entities": [
-                {
-                    "entity": "irons_spellbooks:necromancer",
-                    "count": 5
-                },
-                {
-                    "entity": "irons_spellbooks:cryomancer",
-                    "count": 3
-                },
-                {
-                    "entity": "irons_spellbooks:citadel_keeper",
-                    "count": 5
-                },
-                {
-                    "entity": "irons_spellbooks:archevoker",
-                    "desc": "name.gateways.corrupted_archevoker",
-                    "nbt": {
-                        "CustomNameVisible": 1,
-                        "CustomName": "{\"translate\":\"name.gateways.corrupted_archevoker\",\"color\":\"red\"}"
-                    },
-                    "modifiers": [
-                        {
-                            "attribute": "irons_spellbooks:spell_power",
-                            "operation": "multiply_base",
-                            "value": 0.2
-                        }
-                    ],
-                    "count": 3,
-                    "finalize_spawn": false
-                }
-            ],
-            "modifiers": [
-                {
-                    "attribute": "generic.max_health",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "generic.attack_damage",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_power",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.25
-                },
-                {
-                    "attribute": "generic.movement_speed",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.05
-                },
-                {
-                    "attribute": "irons_spellbooks:spell_resist",
-                    "operation": "MULTIPLY_BASE",
-                    "value": 0.40
-                },
-                {
-                    "attribute": "attributeslib:life_steal",
-                    "operation": "ADDITION",
-                    "value": 0.10
-                }
-            ],
-            "rewards": [],
-            "max_wave_time": 2400,
-            "setup_time": 200
+          "entity": "irons_spellbooks:necromancer",
+          "count": 8
         }
-    ],
-    "rewards": [
+      ],
+      "modifiers": [],
+      "rewards": [
         {
-            "type": "gateways:command",
-            "command": "give @a[team=Meat] treasurebags:treasure_bag{silentlib.LootContainer:{BagType:\"meatsalad:magic\",LootTable:\"meatsalad:bags/magic\"}}",
-            "desc": "rewards.meatsalad.loot_table.magic"
+          "type": "gateways:entity_loot",
+          "entity": "irons_spellbooks:necromancer",
+          "rolls": 15
         }
-    ],
-    "failures": [
+      ],
+      "max_wave_time": 1200,
+      "setup_time": 100
+    },
+    {
+      "entities": [
         {
-            "type": "gateways:explosion",
-            "strength": 4,
-            "fire": true,
-            "block_damage": true
+          "entity": "irons_spellbooks:cryomancer",
+          "count": 6
         },
         {
-            "type": "gateways:summon",
-            "entity": {
-                "entity": "irons_spellbooks:necromancer",
-                "count": 2
-            }
+          "entity": "irons_spellbooks:necromancer",
+          "count": 5
         }
-    ]
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 2.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.05
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.05
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_power",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "irons_spellbooks:cryomancer",
+          "rolls": 20
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "irons_spellbooks:necromancer",
+          "rolls": 20
+        }
+      ],
+      "max_wave_time": 1200,
+      "setup_time": 150
+    },
+    {
+      "entities": [
+        {
+          "entity": "irons_spellbooks:citadel_keeper",
+          "count": 6
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 3.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.1
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_power",
+          "operation": "add_multiplied_total",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "irons_spellbooks:citadel_keeper",
+          "rolls": 30
+        }
+      ],
+      "max_wave_time": 1200,
+      "setup_time": 200
+    },
+    {
+      "entities": [
+        {
+          "entity": "irons_spellbooks:necromancer",
+          "count": 3
+        },
+        {
+          "entity": "irons_spellbooks:cryomancer",
+          "count": 3
+        },
+        {
+          "entity": "irons_spellbooks:archevoker",
+          "count": 2
+        },
+        {
+          "entity": "irons_spellbooks:cultist",
+          "count": 3
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.25
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 5.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.3
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.3
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_power",
+          "operation": "add_multiplied_total",
+          "value": 0.3
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.25
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:entity_loot",
+          "entity": "irons_spellbooks:necromancer",
+          "rolls": 40
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "irons_spellbooks:cryomancer",
+          "rolls": 40
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "irons_spellbooks:cultist",
+          "rolls": 40
+        },
+        {
+          "type": "gateways:entity_loot",
+          "entity": "irons_spellbooks:archevoker",
+          "rolls": 40
+        }
+      ],
+      "max_wave_time": 1500,
+      "setup_time": 280
+    },
+    {
+      "entities": [
+        {
+          "entity": "irons_spellbooks:necromancer",
+          "count": 4
+        },
+        {
+          "entity": "irons_spellbooks:cryomancer",
+          "count": 3
+        },
+        {
+          "entity": "irons_spellbooks:cultist",
+          "count": 4
+        },
+        {
+          "entity": "irons_spellbooks:archevoker",
+          "count": 3
+        }
+      ],
+      "modifiers": [
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.max_health",
+          "operation": "add_multiplied_total",
+          "value": 0.35
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.armor",
+          "operation": "add_value",
+          "value": 5.0
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:projectile_damage",
+          "operation": "add_multiplied_total",
+          "value": 0.5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.knockback_resistance",
+          "operation": "add_value",
+          "value": 0.2
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "add_multiplied_total",
+          "value": 0.15
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_power",
+          "operation": "add_multiplied_total",
+          "value": 0.5
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "irons_spellbooks:spell_resist",
+          "operation": "add_multiplied_total",
+          "value": 0.35
+        },
+        {
+          "type": "gateways:attribute",
+          "attribute": "apothic_attributes:life_steal",
+          "operation": "add_value",
+          "value": 0.15
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:experience",
+          "experience": 1000,
+          "orb_size": 50
+        }
+      ],
+      "max_wave_time": 1800,
+      "setup_time": 340
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:command",
+      "command": "give @a[team=Meat] treasurebags:treasure_bag[treasurebags:bag_type=\"meatsalad:magic\",silentlib:loot_container={loot_table:\"meatsalad:bags/magic\"},rarity=\"rare\"]",
+      "desc": "rewards.meatsalad.loot_table.magic"
+    }
+  ],
+  "failures": []
 }

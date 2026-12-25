@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Netherite Monstrosity Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/netherite_monstrosity",
+  "loot_table": "meatsalad:bags/netherite_monstrosity",
   "rarity": "rare",
-  "bagColor": "#4D494D",
-  "bagOverlayColor": "#640D05",
-  "bagStringColor": "#0F090A",
-  "dropsFromGroups": []
+  "bag_color": "#FF4D494D",
+  "bag_overlay_color": "#FF640D05",
+  "bag_string_color": "#FF0F090A",
+  "drops_from_groups": [],
+  "visible": true
 }

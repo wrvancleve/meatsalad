@@ -5,7 +5,7 @@
   "color": "26de88",
   "armorPoints": 6,
   "enchantability": 22,
-  "craftingMaterial": "tag:forge:ingots/vibranium",
+  "craftingMaterial": "tag:c:ingots/vibranium",
   "creative": false,
   "rarity": 0,
   "toughness": 0.0,

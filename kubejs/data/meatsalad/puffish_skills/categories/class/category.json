@@ -1,0 +1,11 @@
+{
+	"unlocked_by_default": true,
+	"title": "Class Selection",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "meatsalad:potential_essence"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/adventure.png"
+}

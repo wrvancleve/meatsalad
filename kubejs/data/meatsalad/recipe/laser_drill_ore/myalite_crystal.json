@@ -1,0 +1,29 @@
+{
+  "type": "industrialforegoing:laser_drill_ore",
+  "catalyst": {
+    "item": "industrialforegoing:purple_laser_lens"
+  },
+  "output": {
+    "item": "quark:myalite_crystal"
+  },
+  "rarity": [
+    {
+      "biome_filter": {
+        "blacklist": [],
+        "whitelist": [
+          "minecraft:small_end_islands",
+          "minecraft:end_barrens",
+          "minecraft:end_highlands",
+          "minecraft:end_midlands"
+        ]
+      },
+      "depth_max": 255,
+      "depth_min": 96,
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": ["minecraft:the_end"]
+      },
+      "weight": 2
+    }
+  ]
+}

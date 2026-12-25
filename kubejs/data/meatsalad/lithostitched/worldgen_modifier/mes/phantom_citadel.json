@@ -1,7 +1,0 @@
-{
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "mes:phantom_citadel",
-  "structures": [
-    "mes:phantom_citadel"
-  ]
-}

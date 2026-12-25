@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "The Leviathan Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/the_leviathan",
+  "loot_table": "meatsalad:bags/the_leviathan",
   "rarity": "rare",
-  "bagColor": "#322141",
-  "bagOverlayColor": "#6500FF",
-  "bagStringColor": "#8A3EFF",
-  "dropsFromGroups": []
+  "bag_color": "#FF322141",
+  "bag_overlay_color": "#FF6500FF",
+  "bag_string_color": "#FF8A3EFF",
+  "drops_from_groups": [],
+  "visible": true
 }

@@ -1,0 +1,40 @@
+{
+  "entity": "minecraft:wither_skeleton",
+  "name": {
+    "translate": "data_models.meatsalad.wither_skeleton_augmented",
+    "color": "#343434"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.wither_skeleton",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:coal",
+      "count": 48
+    },
+    {
+      "id": "minecraft:wither_skeleton_skull",
+      "count": 5
+    },
+    {
+      "optional": true,
+      "id": "bhc:wither_bone",
+      "count": 12
+    }
+  ]
+}

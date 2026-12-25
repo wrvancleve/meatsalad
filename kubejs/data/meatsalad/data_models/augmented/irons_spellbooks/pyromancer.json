@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "entity": "irons_spellbooks:pyromancer",
+  "name": {
+    "translate": "data_models.meatsalad.pyromancer_augmented",
+    "color": "#DC6348"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.pyromancer",
+  "fabricator_drops": [
+    {
+      "id": "irons_spellbooks:arcane_essence",
+      "count": 12
+    },
+    {
+      "id": "irons_spellbooks:fire_rune",
+      "count": 2
+    }
+  ]
+}

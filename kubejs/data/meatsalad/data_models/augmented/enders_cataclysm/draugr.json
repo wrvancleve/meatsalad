@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:draugr",
+  "name": {
+    "translate": "data_models.meatsalad.draugr_augmented",
+    "color": "#4C493E"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.draugr",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:black_steel_ingot",
+      "count": 2
+    },
+    {
+      "id": "minecraft:bone",
+      "count": 24
+    },
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 24
+    }
+  ]
+}

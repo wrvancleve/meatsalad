@@ -1,0 +1,102 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "min_purity": "normal",
+  "unique": true,
+  "weights": {
+    "frontier": {
+      "quality": 0,
+      "weight": 0
+    },
+    "ascent": {
+      "quality": 0,
+      "weight": 0
+    },
+    "summit": {
+      "quality": 0,
+      "weight": 0
+    },
+    "pinnacle": {
+      "quality": 0,
+      "weight": 0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:damage_reduction",
+      "gem_class": "apotheosis:chestplate",
+      "damage_type": "magic",
+      "values": {
+        "normal": 0.1,
+        "flawless": 0.2,
+        "perfect": 0.3
+      }
+    },
+    {
+      "type": "apotheosis:multi_attribute",
+      "desc": "bonus.apotheosis:multi_attr.desc.and",
+      "gem_class": "apotheosis:boots",
+      "modifiers": [
+        {
+          "attribute": "apothic_attributes:dodge_chance",
+          "operation": "add_value",
+          "values": {
+            "normal": 0.05,
+            "flawless": 0.1,
+            "perfect": 0.15
+          }
+        },
+        {
+          "attribute": "neoforge:swim_speed",
+          "operation": "add_value",
+          "values": {
+            "normal": 0.4,
+            "flawless": 0.6,
+            "perfect": 0.8
+          }
+        }
+      ]
+    },
+    {
+      "type": "apotheosis:mob_effect",
+      "gem_class": "apotheosis:melee_weapon",
+      "mob_effect": "cataclysm:abyssal_curse",
+      "target": "attack_target",
+      "values": {
+        "normal": {
+          "duration": 100,
+          "amplifier": 0,
+          "cooldown": 500
+        },
+        "flawless": {
+          "duration": 150,
+          "amplifier": 1,
+          "cooldown": 500
+        },
+        "perfect": {
+          "duration": 200,
+          "amplifier": 2,
+          "cooldown": 500
+        }
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": {
+        "key": "ranged_weapon",
+        "types": ["apotheosis:bow", "apotheosis:trident"]
+      },
+      "attribute": "apothic_attributes:draw_speed",
+      "operation": "add_multiplied_base",
+      "values": {
+        "normal": 0.5,
+        "flawless": 0.7,
+        "perfect": 0.9
+      }
+    }
+  ]
+}

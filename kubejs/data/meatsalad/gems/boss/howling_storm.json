@@ -1,0 +1,101 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "apotheosis:gem",
+  "min_purity": "normal",
+  "unique": true,
+  "weights": {
+    "frontier": {
+      "quality": 0,
+      "weight": 0
+    },
+    "ascent": {
+      "quality": 0,
+      "weight": 0
+    },
+    "summit": {
+      "quality": 0,
+      "weight": 0
+    },
+    "pinnacle": {
+      "quality": 0,
+      "weight": 0
+    }
+  },
+  "bonuses": [
+    {
+      "type": "apotheosis:mob_effect",
+      "gem_class": "apotheosis:helmet",
+      "mob_effect": "cataclysm:wetness",
+      "target": "attack_target",
+      "values": {
+        "normal": {
+          "duration": 80,
+          "amplifier": 0,
+          "cooldown": 500
+        },
+        "flawless": {
+          "duration": 140,
+          "amplifier": 1,
+          "cooldown": 500
+        },
+        "perfect": {
+          "duration": 220,
+          "amplifier": 2,
+          "cooldown": 500
+        }
+      }
+    },
+    {
+      "type": "apotheosis:enchantment",
+      "gem_class": "apotheosis:chestplate",
+      "enchantment": "sharpness",
+      "_comment": "The enchantment field is unused when global=true, but still must be a valid name",
+      "global": true,
+      "values": {
+        "normal": 2,
+        "flawless": 3,
+        "perfect": 4
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:boots",
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "add_value",
+      "values": {
+        "normal": 0.05,
+        "flawless": 0.07,
+        "perfect": 0.09
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": "apotheosis:melee_weapon",
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "add_multiplied_total",
+      "values": {
+        "normal": 0.2,
+        "flawless": 0.3,
+        "perfect": 0.4
+      }
+    },
+    {
+      "type": "apotheosis:attribute",
+      "gem_class": {
+        "key": "ranged_weapon",
+        "types": ["apotheosis:bow", "apotheosis:trident"]
+      },
+      "attribute": "apothic_attributes:arrow_velocity",
+      "operation": "add_value",
+      "values": {
+        "normal": 0.4,
+        "flawless": 0.6,
+        "perfect": 0.8
+      }
+    }
+  ]
+}

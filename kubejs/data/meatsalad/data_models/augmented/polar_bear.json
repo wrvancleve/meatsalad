@@ -1,0 +1,40 @@
+{
+  "entity": "minecraft:polar_bear",
+  "variants": [],
+  "name": {
+    "translate": "data_models.meatsalad.polar_bear_augmented",
+    "color": "#CCCCCC"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {},
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.polar_bear",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:cod",
+      "count": 48
+    },
+    {
+      "id": "potionsmaster:gallbladder",
+      "optional": true,
+      "count": 24
+    },
+    {
+      "id": "minecraft:salmon",
+      "count": 12
+    }
+  ]
+}

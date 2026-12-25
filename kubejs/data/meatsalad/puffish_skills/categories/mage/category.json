@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": false,
+  "title": "Mage",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "irons_spellbooks:hither_thither_wand"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/adventure.png"
+}

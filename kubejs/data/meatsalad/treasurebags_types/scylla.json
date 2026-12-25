@@ -1,0 +1,13 @@
+{
+  "group": "MeatSalad",
+  "display_name": {
+    "text": "Scylla Treasure Bag"
+  },
+  "loot_table": "meatsalad:bags/scylla",
+  "rarity": "rare",
+  "bag_color": "#FFC7AC70",
+  "bag_overlay_color": "#FF80A1AF",
+  "bag_string_color": "#FF93AEFF",
+  "drops_from_groups": [],
+  "visible": true
+}

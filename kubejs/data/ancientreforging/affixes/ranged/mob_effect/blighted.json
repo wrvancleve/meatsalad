@@ -1,0 +1,57 @@
+{
+    "type": "apotheosis:mob_effect",
+    "definition": {
+        "affix_type": "basic_effect",
+        "exclusive_set": [],
+        "weights": {
+            "weight": 25
+        }
+    },
+    "mob_effect": "minecraft:wither",
+    "target": "arrow_target",
+    "types": [
+        "apotheosis:bow",
+        "apotheosis:trident"
+    ],
+    "values": {
+        "ancientreforging:ancient": {
+            "duration": {
+                "min": 200.0,
+                "max": 260.0,
+                "step": 20.0
+            },
+            "amplifier": {
+                "min": 0.0,
+                "max": 3.41,
+                "step": 0.31
+            },
+            "cooldown": 240
+        },
+        "ancientreforging:celestial": {
+            "duration": {
+                "min": 260.0,
+                "max": 320.0,
+                "step": 20.0
+            },
+            "amplifier": {
+                "min": 0.0,
+                "max": 3.51,
+                "step": 0.39
+            },
+            "cooldown": 192
+        },
+        "ancientreforging:empyrean": {
+            "duration": {
+                "min": 320.0,
+                "max": 500.0,
+                "step": 20.0
+            },
+            "amplifier": {
+                "min": 0.0,
+                "max": 4.0,
+                "step": 0.5
+            },
+            "cooldown": 100
+        }
+    }
+}

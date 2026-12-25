@@ -1,40 +1,88 @@
 {
-    "ordinal": 3,
-    "color": "#BB00BB",
-    "material": "apotheosis:epic_material",
-	"weight": 90,
-	"quality": 15,
-	"rules": [{
-			"type": "stat",
-			"chance": 1.0
-		},
-		{
-			"type": "stat",
-			"chance": 1.0
-		},
-		{
-			"type": "stat",
-			"chance": 0.85
-		},
-		{
-			"type": "stat",
-			"chance": 0.65
-		},
-		{
-			"type": "ability",
-			"chance": 0.65
-		},
-		{
-			"type": "socket",
-			"chance": 1
-		},
-		{
-			"type": "socket",
-			"chance": 0.65
-		},
-		{
-			"type": "durability",
-			"chance": 0.2
-		}
-	]
+  "type": "apotheosis:rarity",
+  "color": "#BB00BB",
+  "invader_sound": "apotheosis:invader_epic",
+  "material": "apotheosis:arcane_sands",
+  "render_data": {
+    "beam_height": 3.0,
+    "beam_radius": 0.035,
+    "beam_texture": "apotheosis:textures/rarity/beam.png",
+    "glow_radius": 0.065,
+    "glow_texture": "apotheosis:textures/rarity/glow.png",
+    "particle": {
+      "enabled": true
+    },
+    "shadow": {
+      "alpha": 255,
+      "frame_time": 1.5,
+      "frames": 20,
+      "size": 0.4,
+      "texture": "apotheosis:textures/rarity/shadow_t3.png"
+    }
+  },
+  "rules": [
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:affix",
+      "affix_type": "stat"
+    },
+    {
+      "type": "apotheosis:chanced",
+      "chance": 0.5,
+      "rule": {
+        "type": "apotheosis:affix",
+        "affix_type": "stat"
+      }
+    },
+    {
+      "type": "apotheosis:chanced",
+      "chance": 0.5,
+      "rule": {
+        "type": "apotheosis:affix",
+        "affix_type": "basic_effect"
+      }
+    },
+    {
+      "type": "apotheosis:chanced",
+      "chance": 0.5,
+      "rule": {
+        "type": "apotheosis:affix",
+        "affix_type": "ability"
+      }
+    },
+    {
+      "type": "apotheosis:socket",
+      "min": 1,
+      "max": 2
+    },
+    {
+      "type": "apotheosis:durability",
+      "min": 0.25,
+      "max": 0.55
+    }
+  ],
+  "sort_index": 600,
+  "weights": {
+    "haven": {
+      "weight": 0
+    },
+    "frontier": {
+      "weight": 0
+    },
+    "ascent": {
+      "quality": 7.0,
+      "weight": 100
+    },
+    "summit": {
+      "quality": 7.0,
+      "weight": 250
+    },
+    "pinnacle": {
+      "quality": 10.0,
+      "weight": 450
+    }
+  }
 }

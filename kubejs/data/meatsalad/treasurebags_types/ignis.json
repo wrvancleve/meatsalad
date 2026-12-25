@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Ignis Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/ignis",
+  "loot_table": "meatsalad:bags/ignis",
   "rarity": "rare",
-  "bagColor": "#FFEA90",
-  "bagOverlayColor": "#733B45",
-  "bagStringColor": "#53EFF4",
-  "dropsFromGroups": []
+  "bag_color": "#FFFFEA90",
+  "bag_overlay_color": "#FF733B45",
+  "bag_string_color": "#FF53EFF4",
+  "drops_from_groups": [],
+  "visible": true
 }

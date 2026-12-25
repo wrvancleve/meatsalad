@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": false,
+  "title": "Guardian",
+  "icon": {
+    "type": "effect",
+    "data": {
+      "effect": "minecraft:absorption"
+    }
+  },
+  "background": "textures/gui/advancements/backgrounds/adventure.png"
+}

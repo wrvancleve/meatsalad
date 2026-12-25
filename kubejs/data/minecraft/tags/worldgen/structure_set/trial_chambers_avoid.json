@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:ancient_cities",
+    "irons_spellbooks:catacombs",
+    "betterstrongholds:stronghold"
+  ]
+}

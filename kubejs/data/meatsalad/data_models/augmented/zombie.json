@@ -1,0 +1,46 @@
+{
+  "entity": "minecraft:zombie",
+  "variants": ["minecraft:husk", "minecraft:zombie_villager"],
+  "name": {
+    "translate": "data_models.meatsalad.zombie_augmented",
+    "color": "#3B622F"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {},
+  "sim_cost": 128,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.zombie",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 96
+    },
+    {
+      "id": "minecraft:iron_ingot",
+      "count": 12
+    },
+    {
+      "id": "minecraft:carrot",
+      "count": 24
+    },
+    {
+      "id": "minecraft:potato",
+      "count": 24
+    },
+    {
+      "id": "minecraft:zombie_head",
+      "count": 6
+    }
+  ]
+}

@@ -7,19 +7,10 @@
       {
         "target": {
           "predicate_type": "minecraft:tag_match",
-          "tag": "forge:netherrack"
+          "tag": "c:netherracks"
         },
         "state": {
           "Name": "minecraft:nether_quartz_ore"
-        }
-      },
-      {
-        "target": {
-          "predicate_type": "minecraft:tag_match",
-          "tag": "allthemodium:ancient_stone"
-        },
-        "state": {
-          "Name": "alltheores:other_quartz_ore"
         }
       }
     ]

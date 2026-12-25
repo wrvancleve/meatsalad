@@ -1,5 +1,5 @@
 {
-  "feature": "mekanism:ore_fluorite_normal",
+  "feature": "meatsalad:ore_fluorite",
   "placement": [
     {
       "type": "minecraft:count",

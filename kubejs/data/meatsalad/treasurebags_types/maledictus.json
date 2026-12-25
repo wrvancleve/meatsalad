@@ -1,12 +1,13 @@
 {
   "group": "MeatSalad",
-  "displayName": {
+  "display_name": {
     "text": "Maledictus Treasure Bag"
   },
-  "lootTable": "meatsalad:bags/maledictus",
+  "loot_table": "meatsalad:bags/maledictus",
   "rarity": "rare",
-  "bagColor": "#3FD4B4",
-  "bagOverlayColor": "#B98A3C",
-  "bagStringColor": "#6D5966",
-  "dropsFromGroups": []
+  "bag_color": "#FF3FD4B4",
+  "bag_overlay_color": "#FFB98A3C",
+  "bag_string_color": "#FF6D5966",
+  "drops_from_groups": [],
+  "visible": true
 }

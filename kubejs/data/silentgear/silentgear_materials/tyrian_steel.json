@@ -1,96 +1,130 @@
 {
-  "type": "silentgear:standard",
-  "simple": true,
-  "harvest_tier": "minecraft:netherite",
-  "availability": {
-    "tier": 6,
-    "categories": [
-      "metal"
-    ],
-    "visible": true,
-    "gear_blacklist": [],
-    "can_salvage": true
-  },
-  "crafting_items": {
-    "main": {
-      "tag": "forge:ingots/tyrian_steel"
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "endgame"],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/tyrian_steel"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/tyrian_steel"
+      }
     }
   },
-  "name": {
-    "translate": "material.silentgear.tyrian_steel"
+  "display": {
+    "color": "#FFB01080",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.tyrian_steel"
+    },
+    "name_prefix": ""
   },
-  "stats": {
-    "main": {
-      "durability": 3652.0,
-      "armor_durability": 81.0,
-      "enchantment_value": 16.0,
-      "rarity": 100.0,
-      "charging_value": 1.1,
-      "harvest_speed": 18.0,
-      "melee_damage": 10.0,
-      "magic_damage": 6.0,
-      "attack_speed": 0.0,
-      "ranged_damage": 3.0,
-      "ranged_speed": 0.0,
-      "projectile_speed": 1.1,
-      "projectile_accuracy": 1.1,
-      "armor": 24.0,
-      "armor/helmet": 4.0,
-      "armor/chestplate": 9.0,
-      "armor/leggings": 7.0,
+  "properties": {
+    "silentgear:main": {
+      "armor": 24,
       "armor/boots": 4.0,
+      "armor/chestplate": 9.0,
+      "armor/helmet": 4,
+      "armor/leggings": 7.0,
+      "armor_durability": 81.0,
       "armor_toughness": 12.0,
-      "magic_armor": 12.0
+      "attack_damage": 10,
+      "attack_speed": 0.0,
+      "charging_value": 1.1,
+      "draw_speed": 0.0,
+      "durability": 3652.0,
+      "enchantment_value": 16.0,
+      "harvest_speed": 18.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_tyrian_steel_tools",
+        "level_hint": "4",
+        "name": "tyrian_steel"
+      },
+      "magic_armor": 12.0,
+      "magic_damage": 6.0,
+      "projectile_accuracy": 1.1,
+      "projectile_speed": 1.1,
+      "ranged_damage": 3,
+      "rarity": 100.0,
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 3,
+          "trait": "silentgear:sturdy"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:or",
+              "values": [
+                {
+                  "type": "silentgear:material_count",
+                  "count": 3
+                },
+                {
+                  "type": "silentgear:material_ratio",
+                  "ratio": 0.5
+                }
+              ]
+            }
+          ],
+          "level": 1,
+          "trait": "silentgear:void_ward"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 4,
+          "trait": "silentgear:sturdy"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 2.5
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 251.0
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_tyrian_steel_tools",
+        "level_hint": "4",
+        "name": "tyrian_steel"
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 30.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:imperial"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:gold_digger"
+        }
+      ]
     }
-  },
-  "traits": {
-    "main": [
-      {
-        "name": "silentgear:sturdy",
-        "level": 3,
-        "conditions": [
-          {
-            "type": "silentgear:material_ratio",
-            "ratio": 0.5
-          }
-        ]
-      },
-      {
-        "name": "silentgear:void_ward",
-        "level": 1,
-        "conditions": [
-          {
-            "type": "silentgear:or",
-            "values": [
-              {
-                "type": "silentgear:material_count",
-                "count": 3
-              },
-              {
-                "type": "silentgear:material_ratio",
-                "ratio": 0.5
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  "model": {
-    "main/all": [
-      {
-        "texture": "silentgear:main_generic_hc",
-        "color": "#B01080"
-      },
-      {
-        "texture": "silentgear:_highlight"
-      }
-    ],
-    "main/fragment": [
-      {
-        "texture": "silentgear:metal",
-        "color": "#B01080"
-      }
-    ]
   }
 }

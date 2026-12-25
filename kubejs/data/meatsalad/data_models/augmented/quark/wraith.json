@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "quark"
+    }
+  ],
+  "entity": "quark:wraith",
+  "name": {
+    "translate": "data_models.meatsalad.wraith_augmented",
+    "color": "#D7FBFC"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 1
+  },
+  "sim_cost": 92,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "trivia.meatsalad.wraith",
+  "fabricator_drops": [
+    {
+      "id": "quark:soul_bead",
+      "count": 3
+    }
+  ]
+}

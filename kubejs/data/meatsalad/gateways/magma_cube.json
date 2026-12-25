@@ -1,5 +1,6 @@
 {
-  "size": "medium",
+  "type": "gateways:normal",
+  "size": "large",
   "color": "#CB3D07",
   "waves": [
     {
@@ -9,20 +10,20 @@
           "nbt": {
             "Size": 1
           },
-          "count": 5
+          "count": 6,
+          "finalize_spawn": false
         }
       ],
       "rewards": [
         {
-          "type": "gateways:entity_loot",
-          "entity": "minecraft:magma_cube",
-          "nbt": {
-            "Size": 0
-          },
-          "rolls": 5
+          "type": "gateways:stack",
+          "stack": {
+            "id": "minecraft:magma_cream",
+            "count": 15
+          }
         }
       ],
-      "max_wave_time": 800,
+      "max_wave_time": 1200,
       "setup_time": 100
     },
     {
@@ -32,224 +33,278 @@
           "nbt": {
             "Size": 3
           },
-          "count": 5
+          "count": 6,
+          "finalize_spawn": false
         }
       ],
       "modifiers": [
         {
           "attribute": "generic.max_health",
-          "operation": "MULTIPLY_BASE",
+          "operation": "add_multiplied_total",
           "value": 0.15
         },
         {
           "attribute": "generic.armor",
-          "operation": "ADDITION",
+          "operation": "add_value",
           "value": 2
         },
         {
           "attribute": "generic.attack_damage",
-          "operation": "MULTIPLY_BASE",
+          "operation": "add_multiplied_total",
           "value": 0.15
         },
         {
           "attribute": "generic.knockback_resistance",
-          "operation": "ADDITION",
+          "operation": "add_value",
           "value": 0.05
         },
         {
           "attribute": "generic.movement_speed",
-          "operation": "MULTIPLY_BASE",
+          "operation": "add_multiplied_total",
           "value": 0.05
         }
       ],
       "rewards": [
         {
-          "type": "gateways:entity_loot",
-          "entity": "minecraft:magma_cube",
-          "nbt": {
-            "Size": 0
-          },
-          "rolls": 10
+          "type": "gateways:stack",
+          "stack": {
+            "id": "minecraft:magma_cream",
+            "count": 20
+          }
         }
       ],
-      "max_wave_time": 800,
+      "max_wave_time": 1200,
       "setup_time": 150
     },
     {
       "entities": [
         {
           "entity": "minecraft:magma_cube",
+          "desc": "name.meatsalad.acidic_magma_cube",
           "nbt": {
+            "CustomNameVisible": 1,
+            "CustomName": "{\"translate\":\"name.meatsalad.acidic_magma_cube\",\"color\":\"red\"}",
             "Size": 3
           },
-          "count": 7
+          "modifiers": [
+            {
+              "attribute": "apothic_attributes:armor_shred",
+              "operation": "add_value",
+              "value": 0.5
+            },
+            {
+              "attribute": "apothic_attributes:fire_damage",
+              "operation": "add_value",
+              "value": 2
+            }
+          ],
+          "count": 8,
+          "finalize_spawn": false
         }
       ],
       "modifiers": [
         {
           "attribute": "generic.max_health",
-          "operation": "MULTIPLY_BASE",
-          "value": 0.20
+          "operation": "add_multiplied_total",
+          "value": 0.15
         },
         {
           "attribute": "generic.armor",
-          "operation": "ADDITION",
-          "value": 3
+          "operation": "add_value",
+          "value": 2
         },
         {
           "attribute": "generic.attack_damage",
-          "operation": "MULTIPLY_BASE",
-          "value": 0.20
+          "operation": "add_multiplied_total",
+          "value": 0.1
         },
         {
           "attribute": "generic.knockback_resistance",
-          "operation": "ADDITION",
+          "operation": "add_value",
           "value": 0.15
         },
         {
           "attribute": "generic.movement_speed",
-          "operation": "MULTIPLY_BASE",
-          "value": 0.10
+          "operation": "add_multiplied_total",
+          "value": 0.1
         }
       ],
       "rewards": [
         {
-          "type": "gateways:entity_loot",
-          "entity": "minecraft:magma_cube",
-          "nbt": {
-            "Size": 0
-          },
-          "rolls": 15
+          "type": "gateways:stack",
+          "stack": {
+            "id": "minecraft:magma_cream",
+            "count": 30
+          }
         }
       ],
-      "max_wave_time": 800,
+      "max_wave_time": 1800,
       "setup_time": 200
     },
     {
       "entities": [
         {
           "entity": "minecraft:magma_cube",
+          "desc": "name.meatsalad.magicbane_magma_cube",
           "nbt": {
+            "CustomNameVisible": 1,
+            "CustomName": "{\"translate\":\"name.meatsalad.magicbane_magma_cube\",\"color\":\"blue\"}",
             "Size": 3
           },
-          "count": 7
+          "modifiers": [
+            {
+              "attribute": "apothic_attributes:prot_shred",
+              "operation": "add_value",
+              "value": 0.5
+            },
+            {
+              "attribute": "apothic_attributes:cold_damage",
+              "operation": "add_value",
+              "value": 2
+            }
+          ],
+          "count": 10,
+          "finalize_spawn": false
         }
       ],
       "modifiers": [
         {
           "attribute": "generic.max_health",
-          "operation": "MULTIPLY_BASE",
-          "value": 0.25
+          "operation": "add_multiplied_total",
+          "value": 0.15
         },
         {
           "attribute": "generic.armor",
-          "operation": "ADDITION",
-          "value": 5
+          "operation": "add_value",
+          "value": 2
         },
         {
           "attribute": "generic.attack_damage",
-          "operation": "MULTIPLY_BASE",
-          "value": 0.30
+          "operation": "add_multiplied_total",
+          "value": 0.1
         },
         {
           "attribute": "generic.knockback_resistance",
-          "operation": "ADDITION",
-          "value": 0.15
+          "operation": "add_value",
+          "value": 0.1
         },
         {
           "attribute": "generic.movement_speed",
-          "operation": "MULTIPLY_BASE",
-          "value": 0.15
+          "operation": "add_multiplied_total",
+          "value": 0.1
         }
       ],
       "rewards": [
         {
-          "type": "gateways:entity_loot",
-          "entity": "minecraft:magma_cube",
-          "nbt": {
-            "Size": 0
-          },
-          "rolls": 20
+          "type": "gateways:stack",
+          "stack": {
+            "id": "minecraft:magma_cream",
+            "count": 40
+          }
         }
       ],
-      "max_wave_time": 1000,
+      "max_wave_time": 2700,
       "setup_time": 280
     },
     {
       "entities": [
         {
           "entity": "minecraft:magma_cube",
+          "desc": "name.meatsalad.huge_magma_cube",
           "nbt": {
+            "CustomNameVisible": 1,
+            "CustomName": "{\"translate\":\"name.meatsalad.huge_magma_cube\",\"color\":\"red\"}",
             "Size": 7
           },
-          "count": 2
+          "modifiers": [],
+          "count": 3,
+          "finalize_spawn": false
         },
         {
           "entity": "minecraft:magma_cube",
+          "desc": "name.meatsalad.magicbane_magma_cube",
           "nbt": {
+            "CustomNameVisible": 1,
+            "CustomName": "{\"translate\":\"name.meatsalad.magicbane_magma_cube\",\"color\":\"blue\"}",
             "Size": 3
           },
-          "count": 8
+          "modifiers": [
+            {
+              "attribute": "apothic_attributes:prot_shred",
+              "operation": "add_value",
+              "value": 0.5
+            },
+            {
+              "attribute": "apothic_attributes:cold_damage",
+              "operation": "add_value",
+              "value": 2
+            }
+          ],
+          "count": 6,
+          "finalize_spawn": false
+        },
+        {
+          "entity": "minecraft:magma_cube",
+          "desc": "name.meatsalad.acidic_magma_cube",
+          "nbt": {
+            "CustomNameVisible": 1,
+            "CustomName": "{\"translate\":\"name.meatsalad.acidic_magma_cube\",\"color\":\"red\"}",
+            "Size": 3
+          },
+          "modifiers": [
+            {
+              "attribute": "apothic_attributes:armor_shred",
+              "operation": "add_value",
+              "value": 0.5
+            },
+            {
+              "attribute": "apothic_attributes:fire_damage",
+              "operation": "add_value",
+              "value": 2
+            }
+          ],
+          "count": 5,
+          "finalize_spawn": false
         }
       ],
       "modifiers": [
         {
-          "attribute": "generic.max_health",
-          "operation": "MULTIPLY_BASE",
-          "value": 0.35
-        },
-        {
           "attribute": "generic.armor",
-          "operation": "ADDITION",
-          "value": 5
-        },
-        {
-          "attribute": "generic.attack_damage",
-          "operation": "MULTIPLY_BASE",
-          "value": 0.50
+          "operation": "add_value",
+          "value": 4
         },
         {
           "attribute": "generic.knockback_resistance",
-          "operation": "ADDITION",
-          "value": 0.20
-        },
-        {
-          "attribute": "generic.movement_speed",
-          "operation": "MULTIPLY_BASE",
-          "value": 0.15
+          "operation": "add_value",
+          "value": 0.2
         }
       ],
       "rewards": [
         {
-          "type": "gateways:entity_loot",
-          "entity": "minecraft:magma_cube",
-          "nbt": {
-            "Size": 0
-          },
-          "rolls": 25
+          "type": "gateways:experience",
+          "experience": 1000,
+          "orb_size": 50
         }
       ],
-      "max_wave_time": 1200,
-      "setup_time": 340
+      "max_wave_time": 3900,
+      "setup_time": 200
     }
   ],
   "rewards": [
     {
-      "type": "gateways:entity_loot",
-      "entity": "minecraft:magma_cube",
-      "nbt": {
-        "Size": 0
-      },
-      "rolls": 50
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:magma_cream",
+        "count": 64
+      }
     },
     {
-      "type": "gateways:experience",
-      "experience": 500,
-      "orb_size": 25
+      "type": "gateways:stack",
+      "stack": {
+        "id": "minecraft:magma_cream",
+        "count": 36
+      }
     }
   ],
-  "failures": [],
-  "rules": {
-    "allow_discarding": true
-  }
+  "failures": []
 }

@@ -1,0 +1,28 @@
+{
+  "entity": "minecraft:skeleton_horse",
+  "name": {
+    "translate": "data_models.meatsalad.skeleton_horse_augmented",
+    "color": "#BABABA"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 160,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.skeleton_horse",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:bone",
+      "count": 144
+    }
+  ]
+}

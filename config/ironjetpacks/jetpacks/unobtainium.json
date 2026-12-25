@@ -5,7 +5,7 @@
   "color": "a82ce3",
   "armorPoints": 7,
   "enchantability": 18,
-  "craftingMaterial": "tag:forge:ingots/unobtainium",
+  "craftingMaterial": "tag:c:ingots/unobtainium",
   "creative": false,
   "rarity": 0,
   "toughness": 0.0,

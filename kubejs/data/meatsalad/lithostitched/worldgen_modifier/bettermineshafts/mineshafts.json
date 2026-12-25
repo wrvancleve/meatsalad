@@ -1,6 +1,6 @@
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "bettermineshafts:mineshafts",
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "bettermineshafts:mineshafts",
   "structures": [
     "bettermineshafts:mineshaft_acacia",
     "bettermineshafts:mineshaft_desert",

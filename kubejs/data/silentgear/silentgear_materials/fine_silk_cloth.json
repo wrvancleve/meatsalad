@@ -1,71 +1,53 @@
 {
-  "type": "silentgear:standard",
-  "simple": true,
-  "availability": {
-    "tier": 2,
-    "categories": [
-      "organic",
-      "cloth"
-    ],
-    "visible": true,
-    "gear_blacklist": [],
-    "can_salvage": true
-  },
-  "crafting_items": {
-    "main": {
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["organic", "cloth", "intermediate"],
+    "gear_type_blacklist": [],
+    "ingredient": {
       "item": "silentgear:fine_silk_cloth"
-    }
-  },
-  "name": {
-    "translate": "material.silentgear.fine_silk_cloth"
-  },
-  "stats": {
-    "grip": {
-      "repair_efficiency": {
-        "mul1": 0.1
-      },
-      "harvest_speed": {
-        "mul1": 0.15
-      }
     },
-    "lining": {
+    "part_substitutes": {}
+  },
+  "display": {
+    "color": "#FFC3B9A1",
+    "main_texture_type": "LOW_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.fine_silk_cloth"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:grip": {
+      "harvest_speed": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.15
+      },
+      "repair_efficiency": {
+        "operation": "MULTIPLY_BASE",
+        "value": 0.1
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:accelerate"
+        }
+      ]
+    },
+    "silentgear:lining": {
       "magic_armor": {
-        "add": 2.0
-      }
+        "operation": "ADD",
+        "value": 2.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:flexible"
+        }
+      ]
     }
-  },
-  "traits": {
-    "grip": [
-      {
-        "name": "silentgear:accelerate",
-        "level": 1
-      }
-    ],
-    "lining": [
-      {
-        "name": "silentgear:flexible",
-        "level": 4
-      }
-    ]
-  },
-  "model": {
-    "grip/all": [
-      {
-        "texture": "silentgear:grip_wool",
-        "color": "#C3B9A1"
-      }
-    ],
-    "grip/part": [
-      {
-        "texture": "silentgear:grip",
-        "color": "#C3B9A1"
-      }
-    ],
-    "lining/part": [
-      {
-        "texture": "silentgear:lining_cloth",
-        "color": "#C3B9A1"
-      }
-    ]
   }
 }

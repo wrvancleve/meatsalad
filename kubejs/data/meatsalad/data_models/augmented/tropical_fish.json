@@ -1,0 +1,32 @@
+{
+  "entity": "minecraft:tropical_fish",
+  "name": {
+    "translate": "data_models.meatsalad.tropical_fish_augmented",
+    "color": "#F16E20"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 32,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.tropical_fish",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:tropical_fish",
+      "count": 48
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 3
+    }
+  ]
+}

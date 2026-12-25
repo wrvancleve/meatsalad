@@ -1,0 +1,35 @@
+{
+  "entity": "minecraft:cod",
+  "name": {
+    "translate": "data_models.meatsalad.cod_augmented",
+    "color": "#826450"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "display": {
+    "scale": 1
+  },
+  "sim_cost": 32,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.cod",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:cod",
+      "count": 48
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 3
+    }
+  ]
+}

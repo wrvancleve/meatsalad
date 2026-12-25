@@ -1,29 +1,28 @@
 {
-    "entity": "minecraft:vindicator",
-    "variants": [],
-    "name": "entity.minecraft.vindicator",
-    "name_color": "#325566",
-    "gui_scale": 1,
-    "gui_x_offset": 0,
-    "gui_y_offset": 0,
-    "gui_z_offset": 0,
-    "sim_cost": 512,
-    "input": {
-        "item": "hostilenetworks:prediction_matrix"
-    },
-    "base_drop": {
-        "item": "hostilenetworks:overworld_prediction"
-    },
-    "trivia": "hostilenetworks.trivia.vindicator",
-    "fabricator_drops": [
-        {
-            "id": "minecraft:emerald",
-            "count": 8
-        },
-        {
-            "optional": true,
-            "item": "endrem:corrupted_eye",
-            "count": 1
-        }
-    ]
+  "entity": "minecraft:vindicator",
+  "name": {
+    "translate": "entity.minecraft.vindicator",
+    "color": "#484C46"
+  },
+  "attunement": {
+    "attunable": true,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 160,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.vindicator",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:emerald",
+      "count": 8
+    }
+  ]
 }

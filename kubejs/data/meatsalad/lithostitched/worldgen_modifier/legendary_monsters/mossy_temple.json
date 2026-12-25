@@ -1,0 +1,5 @@
+{
+  "type": "lithostitched:remove_structure_set_entries",
+  "structure_sets": "legendary_monsters:mossy_temple",
+  "structures": ["legendary_monsters:mossy_temple"]
+}

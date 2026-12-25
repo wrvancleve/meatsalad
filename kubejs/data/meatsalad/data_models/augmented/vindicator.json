@@ -1,0 +1,28 @@
+{
+  "entity": "minecraft:vindicator",
+  "name": {
+    "translate": "data_models.meatsalad.vindicator_augmented",
+    "color": "#484C46"
+  },
+  "attunement": {
+    "attunable": false,
+    "predicate": {
+      "condition": "minecraft:all_of",
+      "terms": []
+    }
+  },
+  "sim_cost": 160,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "trivia.meatsalad.vindicator",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:emerald",
+      "count": 12
+    }
+  ]
+}
