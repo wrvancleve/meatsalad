@@ -70,6 +70,10 @@ AStages.customizeStage("extra_charm_1").playerOnly()
 
 // Class Passives
 AStages.customizeStage("berserk").playerOnly()
+AStages.customizeStage("opening_strike").playerOnly()
 AStages.customizeStage("farshot").playerOnly()
+AStages.customizeStage("bowmaster_surge").playerOnly()
 AStages.customizeStage("damage_control").playerOnly()
+AStages.customizeStage("iron_will").playerOnly()
 AStages.customizeStage("mp_rage").playerOnly()
+AStages.customizeStage("arcane_reserve").playerOnly()

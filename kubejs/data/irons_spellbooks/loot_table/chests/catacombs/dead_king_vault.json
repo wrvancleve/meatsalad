@@ -91,16 +91,6 @@
       ]
     },
     {
-      "bonus_rolls": 0.0,
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "value": "irons_spellbooks:magic_items/reward_ink"
-        }
-      ],
-      "rolls": 3
-    },
-    {
       "rolls": 2,
       "entries": [
         {

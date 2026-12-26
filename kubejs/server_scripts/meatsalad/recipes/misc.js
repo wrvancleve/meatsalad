@@ -310,6 +310,9 @@ ServerEvents.recipes((event) => {
     })
     .id("meatsalad:crushing/genesis_crystal_fragment")
 
+  packAndUnpack(event, "meatsalad:adamantite_block", "meatsalad:adamantite_ingot")
+  packAndUnpack(event, "meatsalad:cobalt_block", "meatsalad:cobalt_ingot")
+  packAndUnpack(event, "meatsalad:titanium_block", "meatsalad:titanium_ingot")
   // packAndUnpack(event, "meatsalad:ender_star", "meatsalad:ender_star_fragment")
   packAndUnpack(event, "meatsalad:infinity_fabric", "meatsalad:infinity_fiber")
 

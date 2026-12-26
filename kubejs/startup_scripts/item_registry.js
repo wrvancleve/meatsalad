@@ -135,6 +135,11 @@ StartupEvents.registry("item", (event) => {
   // Materials
   // createTaggedItem("dimensional_shard", "gem")
   // createTaggedItem("dimensional_shard", "dust")
+  createMaterials([
+    { name: "adamantite", types: ["ingot"] },
+    { name: "cobalt", types: ["ingot"] },
+    { name: "titanium", types: ["ingot"] },
+  ])
   createItem("merit_coin")
   createItem("mystery_goo", "rare")
   createItem("heart_of_the_forgotten", "rare")

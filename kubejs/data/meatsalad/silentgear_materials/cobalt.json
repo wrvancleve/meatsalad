@@ -1,0 +1,123 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/cobalt"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/cobalt"
+      }
+    }
+  },
+  "display": {
+    "color": "#FF0067CC",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.meatsalad.cobalt"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 20,
+      "armor/boots": 3,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 3,
+      "armor/leggings": 6.0,
+      "armor_durability": 23.0,
+      "armor_toughness": 8.0,
+      "attack_damage": 4,
+      "attack_speed": -0.1,
+      "charging_value": 1.0,
+      "draw_speed": -0.1,
+      "durability": 1459.0,
+      "enchantment_value": 9,
+      "harvest_speed": 12,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "magic_armor": 4,
+      "magic_damage": 0,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 1.0,
+      "ranged_damage": 0.5,
+      "rarity": 83.0,
+      "repair_value": 0.5,
+      "traits": [
+        {
+          "conditions": [],
+          "level": 5,
+          "trait": "silentgear:malleable"
+        },
+        {
+          "conditions": [],
+          "level": 3,
+          "trait": "silentgear:hard"
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "ranged_damage": {
+        "operation": "ADD",
+        "value": 0.5
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 4,
+          "trait": "silentgear:flexible"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 1,
+          "trait": "silentgear:sturdy"
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.5
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 256.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 3.0
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "silentgear:incorrect_for_crimson_steel_tools",
+        "level_hint": "4",
+        "name": "crimson_steel"
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 20.0
+      },
+      "traits": [
+        {
+          "conditions": [],
+          "level": 1,
+          "trait": "silentgear:magmatic"
+        }
+      ]
+    }
+  }
+}

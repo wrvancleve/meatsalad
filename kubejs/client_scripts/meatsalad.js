@@ -478,6 +478,12 @@ ClientEvents.lang("en_us", (event) => {
     "A haunting apparition, formed from the\nlost souls trapped within the Soul Sand Valley.\nTheir remnants guide travellers towards the\nGreat Fortress."
   )
 
+  event.add("meatsalad", "material.meatsalad.adamantite", "Adamantite")
+  event.add("meatsalad", "material.meatsalad.cobalt", "Cobalt")
+  event.add("meatsalad", "material.meatsalad.palladium", "Palladium")
+  event.add("meatsalad", "material.meatsalad.unobtainium", "Unobtainium")
+  event.add("meatsalad", "material.meatsalad.vibranium", "Vibranium")
+
   //   event.add('meatsalad', 'name.meatsalad.ancient_remnant_1', 'Ancient Remnant+')
   //   event.add('meatsalad', 'name.meatsalad.ancient_remnant_2', 'Ancient Remnant++')
   //   event.add('meatsalad', 'name.meatsalad.ancient_remnant_3', 'Ancient Remnant+++')
@@ -501,9 +507,10 @@ ClientEvents.lang("en_us", (event) => {
   //     event.add('meatsalad', `slurry.kubejs.clean_${entry.material}`, global.getReadableText(`clean_${entry.material}_slurry`))
   //     event.add('meatsalad', `slurry.kubejs.dirty_${entry.material}`, global.getReadableText(`dirty_${entry.material}_slurry`))
   //   })
-  //   // Mob Effects
-  //   event.add('meatsalad', 'effect.meatsalad.bowmaster_surge', "Bowmaster's Surge")
-  //   event.add('meatsalad', 'effect.meatsalad.bowmaster_surge.description', 'Boosts speed and ranged abilities')
+
+  // Mob Effects
+  event.add("meatsalad", "effect.meatsalad.bowmaster_surge", "Bowmaster's Surge")
+  event.add("meatsalad", "effect.meatsalad.bowmaster_surge.description", "Boosts speed and ranged abilities")
   //   event.add('meatsalad', 'effect.meatsalad.magic_forbiden', 'Magic Forbiden')
   //   event.add('meatsalad', 'effect.meatsalad.magic_forbiden.description', 'Disables magic')
   //   event.add('meatsalad', 'effect.meatsalad.chaos', 'Chaos Power')
@@ -520,6 +527,7 @@ ClientEvents.lang("en_us", (event) => {
   //   event.add('meatsalad', 'effect.meatsalad.pardon_of_god_melee.description', 'Grants melee damage immunity via the divine magic of a god')
   //   event.add('meatsalad', 'effect.meatsalad.pardon_of_god_projectile', 'God\'s License: Projectile Immunity')
   //   event.add('meatsalad', 'effect.meatsalad.pardon_of_god_projectile.description', 'Grants projectile damage immunity via the divine magic of a god')
+
   // Advancements
   event.add("meatsalad", "advancements.meatsalad.enter_the_other.title", "Enter The Other")
 })

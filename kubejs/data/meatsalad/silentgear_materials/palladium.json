@@ -1,0 +1,77 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "endgame"],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/allthemodium"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/allthemodium"
+      }
+    }
+  },
+  "display": {
+    "color": "#FFFFC70C",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.meatsalad.palladium"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 20,
+      "armor/boots": 3,
+      "armor/chestplate": 8.0,
+      "armor/helmet": 3,
+      "armor/leggings": 6.0,
+      "armor_durability": 36.0,
+      "armor_toughness": 16.0,
+      "attack_damage": 6,
+      "attack_speed": 0.2,
+      "charging_value": 1.1,
+      "draw_speed": 0.1,
+      "durability": 1792.0,
+      "enchantment_value": 16,
+      "harvest_speed": 13,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "magic_armor": 8,
+      "magic_damage": 6,
+      "projectile_accuracy": 1.0,
+      "projectile_speed": 1.4,
+      "ranged_damage": 2.0,
+      "rarity": 120.0,
+      "repair_value": 0.5,
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 4,
+          "trait": "silentgear:accelerate"
+        },
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        }
+      ]
+    }
+  }
+}

@@ -26,7 +26,7 @@
   },
   "damage_control": {
     "title": "Damage Control",
-    "description": "Ability that reduces non-magic damage as your health gets lower",
+    "description": "Ability that reduces damage as your health gets lower",
     "icon": {
       "type": "item",
       "data": {
@@ -44,7 +44,32 @@
       {
         "type": "puffish_skills:command",
         "data": {
-          "command": "tellraw @s \"§6You have learned the Damage Control ability! All non-magic damge is reduced as your health gets lower!\""
+          "command": "tellraw @s \"§6You have learned the Damage Control ability! All damge is reduced as your health gets lower!\""
+        }
+      }
+    ]
+  },
+  "iron_will": {
+    "title": "Iron Will",
+    "description": "Ability that reduces incoming damage by 3% for each harmful effect on you, up to 15%.",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "minecraft:resistance"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "astages add @s iron_will",
+          "lock_command": "astages remove @s iron_will"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "tellraw @s \"§6You have learned Iron Will! Each harmful effect on you reduces incoming damage by 3%, up to 15%!\""
         }
       }
     ]
@@ -168,32 +193,6 @@
           "attribute": "apothic_attributes:life_steal",
           "value": 0.1,
           "operation": "multiply_base"
-        }
-      }
-    ]
-  },
-
-  "guardian_mastery_curios": {
-    "title": "Guardian Mastery Curios",
-    "description": "Unlock the use of the best Guardian Curios",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "meatsalad:dark_matter"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "unlock_command": "decstages add @s guardian_mastery_curios",
-          "lock_command": "decstages remove @s guardian_mastery_curios"
-        }
-      },
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "tellraw @s \"§6You can now use the best Guardian Curios!\""
         }
       }
     ]

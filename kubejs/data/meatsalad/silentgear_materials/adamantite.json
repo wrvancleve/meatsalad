@@ -1,0 +1,67 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": ["metal", "endgame"],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "tag": "c:ingots/adamantite"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/adamantite"
+      }
+    }
+  },
+  "display": {
+    "color": "#FF0067CC",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.meatsalad.adamantite"
+    },
+    "name_prefix": ""
+  },
+  "properties": {
+    "silentgear:main": {
+      "armor": 25,
+      "armor/boots": 4,
+      "armor/chestplate": 10.0,
+      "armor/helmet": 4,
+      "armor/leggings": 7.0,
+      "armor_durability": 82.0,
+      "armor_toughness": 20.0,
+      "attack_damage": 9,
+      "attack_speed": 0.1,
+      "charging_value": 1.3,
+      "draw_speed": -0.2,
+      "durability": 3840.0,
+      "enchantment_value": 20,
+      "harvest_speed": 17,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
+        "level_hint": "4",
+        "name": "netherite"
+      },
+      "magic_armor": 12,
+      "magic_damage": 8,
+      "projectile_accuracy": 1.2,
+      "projectile_speed": 1.0,
+      "ranged_damage": 3.0,
+      "rarity": 120.0,
+      "repair_value": 0.5,
+      "traits": [
+        {
+          "conditions": [
+            {
+              "type": "silentgear:material_ratio",
+              "ratio": 0.5
+            }
+          ],
+          "level": 3,
+          "trait": "silentgear:malleable"
+        }
+      ]
+    }
+  }
+}

@@ -15,6 +15,7 @@
 /shaderpacks/
 /releases/
 /world/
+.vscode/
 .qmenu_opened.marker
 banned-ips.json
 banned-players.json

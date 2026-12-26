@@ -49,6 +49,31 @@
       }
     ]
   },
+  "opening_strike": {
+    "title": "Opening Strike",
+    "description": "Ability that grants 15% bonus damage against targets at full health",
+    "icon": {
+      "type": "effect",
+      "data": {
+        "effect": "strength"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "unlock_command": "astages add @s opening_strike",
+          "lock_command": "astages remove @s opening_strike"
+        }
+      },
+      {
+        "type": "puffish_skills:command",
+        "data": {
+          "command": "tellraw @s \"§6You have learned the Opening Strike ability! Your attacks do 15% more damage against targets at full health!\""
+        }
+      }
+    ]
+  },
   "extra_ring_1": {
     "title": "+1 Ring Slot",
     "icon": {
@@ -168,32 +193,6 @@
           "attribute": "minecraft:generic.attack_damage",
           "value": 0.1,
           "operation": "multiply_base"
-        }
-      }
-    ]
-  },
-
-  "guardian_mastery_curios": {
-    "title": "Guardian Mastery Curios",
-    "description": "Unlock the use of the best Guardian Curios",
-    "icon": {
-      "type": "item",
-      "data": {
-        "item": "meatsalad:dark_matter"
-      }
-    },
-    "rewards": [
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "unlock_command": "decstages add @s guardian_mastery_curios",
-          "lock_command": "decstages remove @s guardian_mastery_curios"
-        }
-      },
-      {
-        "type": "puffish_skills:command",
-        "data": {
-          "command": "tellraw @s \"§6You can now use the best Guardian Curios!\""
         }
       }
     ]

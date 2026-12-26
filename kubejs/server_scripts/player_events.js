@@ -97,6 +97,18 @@ PlayerEvents.inventoryChanged((event) => {
   }
 })
 
+ISSEvents.spellOnCast((event) => {
+  if (!event.player) return
+  const player = event.player
+
+  if (
+    AStages.playerHasStage(player, "arcane_reserve") &&
+    player.getMagicData().getMana() >= player.getAttributeValue("irons_spellbooks:max_mana")
+  ) {
+    event.setSpellLevel(event.getSpellLevel() + 1)
+  }
+})
+
 PlayerEvents.advancement((event) => {
   const server = event.server
   const advancement = event.getAdvancement() + ""
