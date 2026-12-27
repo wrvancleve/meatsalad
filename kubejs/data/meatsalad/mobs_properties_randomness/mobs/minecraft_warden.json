@@ -1,0 +1,19 @@
+{
+  "target": "minecraft:warden",
+  "properties": [
+    {
+      "property": "attribute_modifier",
+      "attribute": "minecraft:generic.max_health",
+      "id": "meatsalad:warden_adjust_health",
+      "amount": 1.0,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "property": "attribute_modifier",
+      "attribute": "minecraft:generic.attack_damage",
+      "id": "meatsalad:warden_adjust_damage",
+      "amount": 1.0,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

@@ -22,6 +22,7 @@ RecipeViewerEvents.removeEntriesCompletely("item", (event) => {
   event.remove("silentgear:blazing_dust")
   event.remove("silentgear:glittery_dust")
   event.remove("silentgear:paint")
+  event.remove("silentgear:starmetal_dust")
 
   // Blocks
   event.remove("silentgear:alloy_forge")

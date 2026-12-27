@@ -29,6 +29,19 @@ ServerEvents.recipes((event) => {
     "silentgear:blazing_dust",
     "silentgear:glittery_dust",
     "silentgear:paint_mixer",
+
+    "silentgear:starmetal_dust",
+    "silentgear:jeweler_tools",
+    "silentgear:bracelet_template",
+    "silentgear:bracelet_blueprint",
+    "silentgear:ring_template",
+    "silentgear:ring_blueprint",
+    "silentgear:necklace_template",
+    "silentgear:necklace_blueprint",
+    "silentgear:coating_template",
+    "silentgear:coating_blueprint",
+    "silentgear:coating_smithing_template",
+    "silentgear:coating_smithing_template_duplication",
   ])
 
   // replaceShaped(

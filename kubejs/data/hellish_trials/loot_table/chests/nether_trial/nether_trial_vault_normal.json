@@ -2,32 +2,27 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "bonus_rolls": 0,
+      "bonus_rolls": 0.02,
       "entries": [
         {
           "type": "minecraft:loot_table",
           "value": "meatsalad:affix_materials/standard",
-          "weight": 1
+          "weight": 7
         },
         {
           "type": "minecraft:loot_table",
-          "value": "meatsalad:enchanted_books/random_treasure",
-          "weight": 1
+          "value": "meatsalad:enchanted_books/random_single",
+          "weight": 7
         },
         {
           "type": "minecraft:loot_table",
           "value": "meatsalad:gateway_resources/random",
-          "weight": 1
+          "weight": 7
         },
         {
           "type": "minecraft:loot_table",
           "value": "meatsalad:gems/standard",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:mace",
-          "weight": 1
+          "weight": 7
         },
         {
           "type": "minecraft:item",
@@ -43,7 +38,7 @@
             }
           ],
           "name": "minecraft:diamond",
-          "weight": 1
+          "weight": 7
         },
         {
           "type": "minecraft:item",
@@ -75,6 +70,11 @@
             }
           ],
           "name": "meatsalad:titanium_ingot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "meatsalad:heart_of_the_forgotten",
           "weight": 1
         }
       ],

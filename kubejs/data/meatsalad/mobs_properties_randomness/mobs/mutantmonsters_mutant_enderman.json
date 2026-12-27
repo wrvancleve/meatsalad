@@ -1,0 +1,19 @@
+{
+  "target": "mutantmonsters:mutant_enderman",
+  "properties": [
+    {
+      "property": "attribute_modifier",
+      "attribute": "minecraft:generic.max_health",
+      "id": "meatsalad:mutant_enderman_adjust_health",
+      "amount": 1.0,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "property": "attribute_modifier",
+      "attribute": "minecraft:generic.attack_damage",
+      "id": "meatsalad:mutant_enderman_adjust_damage",
+      "amount": 0.5,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

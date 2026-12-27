@@ -1,9 +1,6 @@
-const TagKey = Java.loadClass("net.minecraft.tags.TagKey")
-const Registries = Java.loadClass("net.minecraft.core.registries.Registries")
-
 EntityEvents.death((event) => {
   const { entity, server } = event
-  if (global.bosses.has(entity.type)) {
+  if (global.bosses.has(entity.type + "")) {
     const entityName = entity.type.split(":").pop()
     server.runCommandSilent(
       `give @a[team=Meat] treasurebags:treasure_bag[treasurebags:bag_type="meatsalad:${entityName}",silentlib:loot_container={loot_table:"meatsalad:bags/${entityName}"},rarity="rare"]`
@@ -12,7 +9,7 @@ EntityEvents.death((event) => {
 })
 
 EntityEvents.drops((event) => {
-  if (global.bosses.has(event.entity.type)) {
+  if (global.bosses.has(event.entity.type + "")) {
     event.cancel()
   }
 })
@@ -24,16 +21,12 @@ const DAMAGE_TYPES = Object.freeze({
   OTHER: 3,
 })
 
-const IS_PROJECTILE = TagKey.create(Registries.DAMAGE_TYPE, "minecraft:is_projectile")
-const IS_WITCH_RESISTANT_TO = TagKey.create(Registries.DAMAGE_TYPE, "minecraft:witch_resistant_to")
-const IS_NEO_MAGIC = TagKey.create(Registries.DAMAGE_TYPE, "neoforge:is_magic")
-
 const getDamageType = (damageSource) => {
   // 1. PROJECTILE / RANGED DAMAGE
   // Checks #minecraft:is_projectile (arrows, tridents, fireballs, wind charges, modded projectiles)
   // Also checks if the direct hitting entity differs from the attacker (e.g., an arrow shot by a skeleton)
   if (
-    damageSource.is(IS_PROJECTILE) ||
+    damageSource["is(net.minecraft.resources.ResourceKey)"]("minecraft:is_projectile") ||
     (damageSource.immediate != null && damageSource.actual != null && damageSource.immediate != damageSource.actual)
   ) {
     return DAMAGE_TYPES.RANGED
@@ -43,27 +36,27 @@ const getDamageType = (damageSource) => {
   // Checks #minecraft:witch_resistant_to (magic, indirect_magic, thorns, dragon_breath)
   // Optional: include #neoforge:is_magic if your modpack uses NeoForge's common magic tag
   if (
-    damageSource.is(IS_WITCH_RESISTANT_TO) ||
-    damageSource.is("minecraft:magic") ||
-    damageSource.is("minecraft:indirect_magic") ||
-    damageSource.is(IS_NEO_MAGIC)
+    damageSource["is(net.minecraft.tags.TagKey)"]("minecraft:witch_resistant_to") ||
+    damageSource["is(net.minecraft.resources.ResourceKey)"]("minecraft:magic") ||
+    damageSource["is(net.minecraft.resources.ResourceKey)"]("minecraft:indirect_magic") ||
+    damageSource["is(net.minecraft.tags.TagKey)"]("neoforge:is_magic")
   ) {
-    return global.DAMAGE_TYPES.MAGIC
+    return DAMAGE_TYPES.MAGIC
   }
 
   // 3. PHYSICAL / MELEE DAMAGE
   // Standard direct attacks (player_attack, mob_attack, mace_smash, sting, etc.)
   if (
-    damageSource.is("minecraft:player_attack") ||
-    damageSource.is("minecraft:mob_attack") ||
-    damageSource.is("minecraft:mob_attack_no_aggro") ||
-    damageSource.is("minecraft:mace_smash") ||
+    damageSource["is(net.minecraft.resources.ResourceKey)"]("minecraft:player_attack") ||
+    damageSource["is(net.minecraft.resources.ResourceKey)"]("minecraft:mob_attack") ||
+    damageSource["is(net.minecraft.resources.ResourceKey)"]("minecraft:mob_attack_no_aggro") ||
+    damageSource["is(net.minecraft.resources.ResourceKey)"]("minecraft:mace_smash") ||
     (damageSource.immediate != null && damageSource.immediate == damageSource.actual)
   ) {
-    return global.DAMAGE_TYPES.PHYSICAL
+    return DAMAGE_TYPES.PHYSICAL
   }
 
-  return global.DAMAGE_TYPES.OTHER
+  return DAMAGE_TYPES.OTHER
 }
 
 const modifyDamageFromPlayer = (damageSource, targetEntity, damage) => {
@@ -140,7 +133,6 @@ const modifyDamageToPlayer = (player, damage) => {
   }
 }
 
-const IS_BYPASSES_INVULNERABILITY = TagKey.create(Registries.DAMAGE_TYPE, "minecraft:bypasses_invulnerability")
 const DAMAGE_CAP_BOSS_EXCLUSIONS = new Set(["minecraft:ender_dragon", "minecraft:wither"])
 
 EntityEvents.beforeHurt((event) => {
@@ -160,9 +152,9 @@ EntityEvents.beforeHurt((event) => {
     // Handle boss damage caps
     if (
       // Exclude /kill (generic_kill), void damage (out_of_world), and world border damage
-      !event.source.is(IS_BYPASSES_INVULNERABILITY) &&
+      !event.source["is(net.minecraft.tags.TagKey)"]("minecraft:bypasses_invulnerability") &&
       // Entity type must be one of the bosses
-      global.bosses.has(event.entity.type) &&
+      global.bosses.has(event.entity.type + "") &&
       // Entity type must be a boss that isn't excluded from damage caps
       !DAMAGE_CAP_BOSS_EXCLUSIONS.has(event.entity.type)
     ) {

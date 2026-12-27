@@ -16,6 +16,8 @@ ClientEvents.lang("en_us", (event) => {
   event.add("apotheosis", "rarity.apotheosis:ancient", "Ancient")
   event.add("apotheosis", "rarity.apotheosis:celestial", "Celestial")
   event.add("apotheosis", "rarity.apotheosis:empyrean", "Empyrean")
+  event.add("apotheosis", "affix.apotheosis:melee/attribute/experienced", "Experienced")
+  event.add("apotheosis", "affix.apotheosis:melee/attribute/experienced.suffix", "of the Scholar")
   event.add("apotheosis", "affix.apotheosis:breaker/effect/excavating", "Excavating")
   event.add("apotheosis", "affix.apotheosis:breaker/effect/excavating.suffix", "of the Earthbreaker")
   event.add("apotheosis", "affix.apotheosis:breaker/effect/excavating.desc", "This tool breaks in a %sx%s area.")

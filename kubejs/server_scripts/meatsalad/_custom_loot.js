@@ -49,11 +49,11 @@ const createModTableLootEntryFactory = (type, name, defaultProps) => {
 
 CUSTOM_LOOT.entries = {
   affixMaterials: {
-    common: createItemLootEntryFactory("apotheosis:common_material", { count: [1, 6] }),
-    uncommon: createItemLootEntryFactory("apotheosis:uncommon_material", { count: [1, 6] }),
-    rare: createItemLootEntryFactory("apotheosis:rare_material", { count: [1, 6] }),
-    epic: createItemLootEntryFactory("apotheosis:epic_material", { count: [1, 6] }),
-    mythic: createItemLootEntryFactory("apotheosis:mythic_material", { count: [1, 6] }),
+    common: createItemLootEntryFactory("apotheosis:common_material", { count: [2, 6] }),
+    uncommon: createItemLootEntryFactory("apotheosis:uncommon_material", { count: [2, 6] }),
+    rare: createItemLootEntryFactory("apotheosis:rare_material", { count: [2, 6] }),
+    epic: createItemLootEntryFactory("apotheosis:epic_material", { count: [2, 6] }),
+    mythic: createItemLootEntryFactory("apotheosis:mythic_material", { count: [2, 6] }),
     basic: createModTableLootEntryFactory("affix_materials", "basic"),
     standard: createModTableLootEntryFactory("affix_materials", "standard"),
     enhanced: createModTableLootEntryFactory("affix_materials", "enhanced"),
@@ -76,8 +76,8 @@ CUSTOM_LOOT.entries = {
     premiumMagic: createModTableLootEntryFactory("gems", "premium_magic"),
   },
   enchantedBooks: {
-    randomSingle: createModTableLootEntryFactory("enchante_books", "random_single"),
-    randomSingleTreasure: createModTableLootEntryFactory("enchante_books", "random_single_treasure"),
+    randomSingle: createModTableLootEntryFactory("enchanted_books", "random_single"),
+    randomSingleTreasure: createModTableLootEntryFactory("enchanted_books", "random_single_treasure"),
   },
   ink: {
     common: createItemLootEntryFactory("irons_spellbooks:common_ink"),
@@ -138,6 +138,7 @@ CUSTOM_LOOT.entryGroups = {
     basic: [
       CUSTOM_LOOT.entries.exp(),
       CUSTOM_LOOT.entries.affixMaterials.basic(),
+      CUSTOM_LOOT.entries.enchantedBooks.randomSingleTreasure(),
       CUSTOM_LOOT.entries.gems.basic(),
       CUSTOM_LOOT.entries.spellResources.basic(),
       CUSTOM_LOOT.entries.hearts.red(),
@@ -146,6 +147,7 @@ CUSTOM_LOOT.entryGroups = {
     standard: [
       CUSTOM_LOOT.entries.exp(),
       CUSTOM_LOOT.entries.affixMaterials.standard(),
+      CUSTOM_LOOT.entries.enchantedBooks.randomSingleTreasure(),
       CUSTOM_LOOT.entries.gems.standard(),
       CUSTOM_LOOT.entries.spellResources.standard(),
       CUSTOM_LOOT.entries.hearts.red(),
@@ -155,6 +157,7 @@ CUSTOM_LOOT.entryGroups = {
     enhanced: [
       CUSTOM_LOOT.entries.exp(),
       CUSTOM_LOOT.entries.affixMaterials.enhanced(),
+      CUSTOM_LOOT.entries.enchantedBooks.randomSingleTreasure(),
       CUSTOM_LOOT.entries.gems.enhanced(),
       CUSTOM_LOOT.entries.spellResources.enhanced(),
       CUSTOM_LOOT.entries.hearts.red(),
@@ -164,6 +167,7 @@ CUSTOM_LOOT.entryGroups = {
     advanced: [
       CUSTOM_LOOT.entries.exp(),
       CUSTOM_LOOT.entries.affixMaterials.advanced(),
+      CUSTOM_LOOT.entries.enchantedBooks.randomSingleTreasure(),
       CUSTOM_LOOT.entries.gems.advanced(),
       CUSTOM_LOOT.entries.spellResources.advanced(),
       CUSTOM_LOOT.entries.hearts.red(),
@@ -175,6 +179,7 @@ CUSTOM_LOOT.entryGroups = {
     superior: [
       CUSTOM_LOOT.entries.exp(),
       CUSTOM_LOOT.entries.affixMaterials.superior(),
+      CUSTOM_LOOT.entries.enchantedBooks.randomSingleTreasure(),
       CUSTOM_LOOT.entries.gems.superior(),
       CUSTOM_LOOT.entries.spellResources.superior(),
       CUSTOM_LOOT.entries.hearts.red(),
@@ -186,6 +191,7 @@ CUSTOM_LOOT.entryGroups = {
     premium: [
       CUSTOM_LOOT.entries.exp(),
       CUSTOM_LOOT.entries.affixMaterials.premium(),
+      CUSTOM_LOOT.entries.enchantedBooks.randomSingleTreasure(),
       CUSTOM_LOOT.entries.gems.premium(),
       CUSTOM_LOOT.entries.spellResources.premium(),
       CUSTOM_LOOT.entries.hearts.red(),

@@ -5,6 +5,7 @@ LootJS.lootTables((event) => {
     "quark:entities/forgotten": ["quark:forgotten_hat"],
   }
   const TABLE_REMOVALS = [
+    "allthemodium:chest/library_loot",
     "mutantmonsters:entities/mutant_skeleton/limb",
     "mutantmonsters:entities/mutant_skeleton/pelvis",
     "mutantmonsters:entities/mutant_skeleton/rib",

@@ -1,0 +1,19 @@
+{
+  "target": "minecraft:ender_dragon",
+  "properties": [
+    {
+      "property": "attribute_modifier",
+      "attribute": "minecraft:generic.max_health",
+      "id": "meatsalad:ender_dragon_adjust_health",
+      "amount": 14.0,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "property": "attribute_modifier",
+      "attribute": "minecraft:generic.attack_damage",
+      "id": "meatsalad:ender_dragon_adjust_damage",
+      "amount": 2.0,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

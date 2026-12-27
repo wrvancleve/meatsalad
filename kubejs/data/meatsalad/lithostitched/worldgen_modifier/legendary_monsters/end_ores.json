@@ -1,0 +1,9 @@
+{
+  "type": "lithostitched:remove_features",
+  "biomes": "#minecraft:is_end",
+  "features": [
+    "legendary_monsters:enderitium_ore_placed",
+    "legendary_monsters:enderstone_deposit_placed"
+  ],
+  "step": "underground_ores"
+}

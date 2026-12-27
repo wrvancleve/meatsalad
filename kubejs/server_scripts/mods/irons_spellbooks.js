@@ -5,6 +5,15 @@ ServerEvents.tags("item", (event) => {
 ServerEvents.recipes((event) => {
   removeUsages(event, ["irons_spellbooks:rotten_spell_book"])
 
+  event.blasting("irons_spellbooks:mithril_scrap", "#c:ores/mithril").id("meatsalad:mithril_scrap_from_ore")
+  event
+    .custom({
+      type: "mekanism:enriching",
+      input: Ingredient.of("#c:ores/mithril"),
+      output: Item.of("2x irons_spellbooks:mithril_scrap"),
+    })
+    .id("meatsalad:enriching/mithril_scrap_from_ore")
+
   replaceShaped(
     event,
     ["Taa", "Bpp", "BBT"],
