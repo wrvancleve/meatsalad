@@ -67,6 +67,10 @@
       ]
     },
     "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": -0.05
+      },
       "attack_speed": {
         "operation": "MULTIPLY_TOTAL",
         "value": 0.15
@@ -95,6 +99,10 @@
       ]
     },
     "silentgear:tip": {
+      "durability": {
+        "operation": "ADD",
+        "value": 192.0
+      },
       "harvest_speed": {
         "operation": "ADD",
         "value": 2.0

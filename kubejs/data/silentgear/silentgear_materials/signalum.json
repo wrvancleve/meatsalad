@@ -62,6 +62,10 @@
       ]
     },
     "silentgear:rod": {
+      "ranged_damage": {
+        "operation": "ADD",
+        "value": 1.0
+      },
       "rarity": 50.0,
       "repair_efficiency": {
         "operation": "MULTIPLY_TOTAL",
@@ -81,6 +85,10 @@
       ]
     },
     "silentgear:tip": {
+      "durability": {
+        "operation": "ADD",
+        "value": 160.0
+      },
       "harvest_speed": {
         "operation": "ADD",
         "value": 2.0

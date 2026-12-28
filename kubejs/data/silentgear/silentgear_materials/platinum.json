@@ -65,10 +65,6 @@
         "operation": "MULTIPLY_TOTAL",
         "value": -0.05
       },
-      "ranged_damage": {
-        "operation": "ADD",
-        "value": 0.5
-      },
       "rarity": 70.0,
       "repair_efficiency": {
         "operation": "MULTIPLY_TOTAL",
@@ -88,16 +84,10 @@
       ]
     },
     "silentgear:tip": {
-      "harvest_speed": [
-        {
-          "operation": "ADD",
-          "value": 1.5
-        },
-        {
-          "operation": "MULTIPLY_TOTAL",
-          "value": 0.05
-        }
-      ]
+      "harvest_speed": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.1
+      }
     }
   }
 }

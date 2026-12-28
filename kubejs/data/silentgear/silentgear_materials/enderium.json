@@ -75,9 +75,13 @@
       ]
     },
     "silentgear:tip": {
+      "durability": {
+        "operation": "ADD",
+        "value": 240.0
+      },
       "harvest_speed": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.1
+        "value": 0.15
       }
     }
   }

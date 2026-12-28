@@ -80,11 +80,7 @@
     "silentgear:tip": {
       "durability": {
         "operation": "ADD",
-        "value": 128.0
-      },
-      "harvest_speed": {
-        "operation": "ADD",
-        "value": 0.5
+        "value": 48.0
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "silentgear:incorrect_for_iron_tools",

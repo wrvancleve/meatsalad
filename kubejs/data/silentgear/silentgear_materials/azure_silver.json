@@ -92,7 +92,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 2.5
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "silentgear:incorrect_for_azure_silver_tools",

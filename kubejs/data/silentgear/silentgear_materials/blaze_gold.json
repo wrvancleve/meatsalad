@@ -76,6 +76,10 @@
       ]
     },
     "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": -0.15
+      },
       "traits": [
         {
           "conditions": [],
@@ -87,7 +91,7 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 0.5
       },
       "durability": {
         "operation": "ADD",
@@ -95,7 +99,7 @@
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 1.5
+        "value": 2.0
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "silentgear:incorrect_for_blaze_gold_tools",

@@ -93,6 +93,12 @@
           "trait": "silentgear:lustrous"
         }
       ]
+    },
+    "silentgear:tip": {
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 2.0
+      }
     }
   }
 }

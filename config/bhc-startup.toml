@@ -6,7 +6,7 @@
 	#How often do wither bones Drop? (1.0 = 100 % and 0.0 means 0%)
 	# Default: 0.18
 	# Range: 0.0 ~ 1.0
-	boneDropRate = 0.15
+	boneDropRate = 0.0
 	#How often do echo shards drop from Warden? (1.0 = 100 % and 0.0 means 0%)
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0

@@ -3,6 +3,7 @@ ServerEvents.generateData("after_mods", (event) => {
     "ancientreforging:apothic_invaders/the_end/enderman.json",
     "ancientreforging:apothic_invaders/the_end/evoker.json",
     "ancientreforging:apothic_invaders/the_end/shulker.json",
+    "apotheosis:apothic_augments/random_affix_items.json",
     "apotheosis:apothic_invaders/overworld/bogged.json",
     "apotheosis:apothic_invaders/overworld/bogged_in_wet.json",
     "apotheosis:apothic_invaders/overworld/breeze.json",

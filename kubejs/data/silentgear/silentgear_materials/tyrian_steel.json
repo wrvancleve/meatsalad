@@ -82,6 +82,14 @@
       ]
     },
     "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.2
+      },
+      "ranged_damage": {
+        "operation": "ADD",
+        "value": 2.0
+      },
       "traits": [
         {
           "conditions": [
@@ -102,7 +110,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 251.0
+        "value": 720.0
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 3.0
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "silentgear:incorrect_for_tyrian_steel_tools",

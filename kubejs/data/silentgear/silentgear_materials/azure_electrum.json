@@ -79,8 +79,16 @@
       ]
     },
     "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": -0.05
+      },
       "projectile_speed": {
         "operation": "MULTIPLY_TOTAL",
+        "value": 1.5
+      },
+      "ranged_damage": {
+        "operation": "ADD",
         "value": 1.5
       },
       "traits": [
@@ -104,11 +112,11 @@
     "silentgear:tip": {
       "durability": {
         "operation": "ADD",
-        "value": 401.0
+        "value": 256.0
       },
       "harvest_speed": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.15
+        "value": 0.05
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "silentgear:incorrect_for_azure_electrum_tools",

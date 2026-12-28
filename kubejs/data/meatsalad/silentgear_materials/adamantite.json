@@ -15,7 +15,7 @@
     }
   },
   "display": {
-    "color": "#FF0067CC",
+    "color": "#FFEC1254",
     "main_texture_type": "HIGH_CONTRAST",
     "name": {
       "translate": "material.meatsalad.adamantite"
@@ -70,11 +70,11 @@
     "silentgear:rod": {
       "durability": {
         "operation": "MULTIPLY_TOTAL",
-        "value": 0.25
+        "value": 0.2
       },
       "ranged_damage": {
         "operation": "ADD",
-        "value": 1.0
+        "value": 2.0
       },
       "traits": [
         {
@@ -90,11 +90,11 @@
       },
       "durability": {
         "operation": "ADD",
-        "value": 600.0
+        "value": 768.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.5
+        "value": 3.0
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "silentgear:incorrect_for_azure_electrum_tools",

@@ -76,12 +76,6 @@
           "trait": "silentgear:fireproof"
         }
       ]
-    },
-    "silentgear:tip": {
-      "attack_damage": {
-        "operation": "ADD",
-        "value": 1.5
-      }
     }
   }
 }

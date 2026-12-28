@@ -65,6 +65,10 @@
         "operation": "MULTIPLY_TOTAL",
         "value": 0.15
       },
+      "attack_speed": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.1
+      },
       "ranged_damage": {
         "operation": "ADD",
         "value": 1.5
@@ -84,9 +88,17 @@
       ]
     },
     "silentgear:tip": {
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 1.0
+      },
+      "durability": {
+        "operation": "ADD",
+        "value": 320.0
+      },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.5
+        "value": 1.0
       }
     }
   }

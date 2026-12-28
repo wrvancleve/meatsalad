@@ -1,0 +1,44 @@
+{
+  "replace": false,
+  "trades": [
+    {
+      "type": "goblintraders:basic",
+      "experience": 10,
+      "max_trades": 10,
+      "offer_item": {
+        "count": 4,
+        "id": "meatsalad:cobalt_ingot"
+      },
+      "payment_item": {
+        "count": 4,
+        "id": "silentgear:crimson_steel_ingot"
+      }
+    },
+    {
+      "type": "goblintraders:basic",
+      "experience": 10,
+      "max_trades": 10,
+      "offer_item": {
+        "count": 4,
+        "id": "meatsalad:titanium_ingot"
+      },
+      "payment_item": {
+        "count": 4,
+        "id": "alltheores:steel_ingot"
+      }
+    },
+    {
+      "type": "goblintraders:basic",
+      "experience": 10,
+      "max_trades": 10,
+      "offer_item": {
+        "count": 1,
+        "id": "meatsalad:mystery_goo"
+      },
+      "payment_item": {
+        "count": 1,
+        "id": "minecraft:ender_eye"
+      }
+    }
+  ]
+}

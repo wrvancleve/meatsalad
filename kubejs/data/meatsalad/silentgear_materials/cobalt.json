@@ -3,10 +3,7 @@
   "parent": "silentgear:empty",
   "crafting": {
     "can_salvage": true,
-    "categories": [
-      "metal",
-      "endgame"
-    ],
+    "categories": ["metal", "endgame"],
     "gear_type_blacklist": [],
     "ingredient": {
       "tag": "c:ingots/cobalt"
@@ -67,9 +64,13 @@
       ]
     },
     "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.1
+      },
       "ranged_damage": {
         "operation": "ADD",
-        "value": 0.5
+        "value": 1.0
       },
       "traits": [
         {
@@ -92,15 +93,15 @@
     "silentgear:tip": {
       "attack_damage": {
         "operation": "ADD",
-        "value": 1.5
+        "value": 1.0
       },
       "durability": {
         "operation": "ADD",
-        "value": 256.0
+        "value": 288.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 3.0
+        "value": 2.5
       },
       "harvest_tier": {
         "incorrect_blocks_for_tool": "silentgear:incorrect_for_crimson_steel_tools",

@@ -194,7 +194,7 @@
 		#Range around storage in blocks at which magnet will pickup items
 		# Default: 3
 		# Range: 1 ~ 20
-		magnetRange = 3
+		magnetRange = 5
 
 	#Advanced Magnet Upgrade Settings
 	[server.advancedMagnetUpgrade]
@@ -209,7 +209,7 @@
 		#Range around storage in blocks at which magnet will pickup items
 		# Default: 5
 		# Range: 1 ~ 20
-		magnetRange = 5
+		magnetRange = 11
 
 	#Pickup Upgrade Settings
 	[server.pickupUpgrade]

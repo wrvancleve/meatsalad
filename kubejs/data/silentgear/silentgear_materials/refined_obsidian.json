@@ -83,11 +83,11 @@
     "silentgear:tip": {
       "durability": {
         "operation": "ADD",
-        "value": 512.0
+        "value": 496.0
       },
       "harvest_speed": {
         "operation": "ADD",
-        "value": 2.0
+        "value": 1.0
       },
       "traits": [
         {
