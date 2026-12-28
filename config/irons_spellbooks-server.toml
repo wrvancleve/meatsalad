@@ -41,7 +41,7 @@
 	#Whether or not spells such as Fireball or Fire Breath should destroy terrain or create fire. Default: false
 	spellGriefing = false
 	#Whether or not the wandering trader can have magic related trades, such as ink or scrolls. Default: true
-	additionalWanderingTraderTrades = true
+	additionalWanderingTraderTrades = false
 	#Whether casting spells should be disabled in adventure mode. Default: false
 	disableAdventureModeCasting = false
 	#Whether hoglins have the ability to pass overworld zombification immunity to their offspring. Default: true

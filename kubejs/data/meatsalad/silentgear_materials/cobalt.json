@@ -111,14 +111,7 @@
       "rarity": {
         "operation": "ADD",
         "value": 20.0
-      },
-      "traits": [
-        {
-          "conditions": [],
-          "level": 1,
-          "trait": "silentgear:magmatic"
-        }
-      ]
+      }
     }
   }
 }
