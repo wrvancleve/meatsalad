@@ -21,4 +21,15 @@ ServerEvents.tags("item", (event) => {
 
 ServerEvents.recipes((event) => {
   event.remove({ input: "#alltheores:ore_hammers" })
+
+  event
+    .shapeless("4x alltheores:enderium_dust", [
+      "#c:dusts/lead",
+      "#c:dusts/lead",
+      "#c:dusts/lead",
+      "#c:dusts/diamond",
+      "#c:ender_pearls",
+      "#c:ender_pearls",
+    ])
+    .id("meatsalad:enderium_dust")
 })
