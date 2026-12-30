@@ -8,6 +8,7 @@
 		id: "meatsalad:genesis_crystal"
 	}
 	id: "489BB85B0FEB514C"
+	images: [ ]
 	order_index: 1
 	quest_links: [{
 		id: "14AD2EA1285DE7AB"

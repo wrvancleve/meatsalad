@@ -7,6 +7,7 @@
 		id: "minecraft:dragon_head"
 	}
 	id: "4C4242E42EA00991"
+	images: [ ]
 	order_index: 4
 	quest_links: [ ]
 	quests: [

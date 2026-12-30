@@ -7,6 +7,7 @@
 		id: "minecraft:diamond_sword"
 	}
 	id: "11D89C2491FDB4AF"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [

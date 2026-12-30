@@ -1,7 +1,8 @@
 EntityEvents.death((event) => {
-  const { entity, server } = event
-  if (global.bosses.has(entity.type + "")) {
-    const entityName = entity.type.split(":").pop()
+  let { entity, server } = event
+  let entityType = entity.type + ""
+  if (global.bosses.has(entityType)) {
+    let entityName = entityType.split(":").pop()
     server.runCommandSilent(
       `give @a[team=Meat] treasurebags:treasure_bag[treasurebags:bag_type="meatsalad:${entityName}",silentlib:loot_container={loot_table:"meatsalad:bags/${entityName}"},rarity="rare"]`
     )
@@ -9,7 +10,8 @@ EntityEvents.death((event) => {
 })
 
 EntityEvents.drops((event) => {
-  if (global.bosses.has(event.entity.type + "")) {
+  let entityType = event.entity.type + ""
+  if (global.bosses.has(entityType)) {
     event.cancel()
   }
 })
@@ -60,12 +62,12 @@ const getDamageType = (damageSource) => {
 }
 
 const modifyDamageFromPlayer = (damageSource, targetEntity, damage) => {
-  const player = damageSource.player
-  const damageSourceType = getDamageType(damageSource)
+  let player = damageSource.player
+  let damageSourceType = getDamageType(damageSource)
   let damageAdjustment = 0.0
 
   if (AStages.playerHasStage(player, "berserk") && damageSourceType == DAMAGE_TYPES.PHYSICAL) {
-    const healthPercent = player.health / player.maxHealth
+    let healthPercent = player.health / player.maxHealth
     if (healthPercent <= 0.25) {
       damageAdjustment += 0.25
     } else if (healthPercent <= 0.5) {
@@ -82,7 +84,7 @@ const modifyDamageFromPlayer = (damageSource, targetEntity, damage) => {
   }
 
   if (AStages.playerHasStage(player, "farshot") && damageSourceType == DAMAGE_TYPES.RANGED) {
-    const distanceFromTarget = player.distanceToEntity(targetEntity)
+    let distanceFromTarget = player.distanceToEntity(targetEntity)
     if (distanceFromTarget >= 32) {
       damageAdjustment += 0.25
     } else if (distanceFromTarget >= 15) {
@@ -109,35 +111,44 @@ const countNegativeEffects = (player) => {
   return count
 }
 
-const modifyDamageToPlayer = (player, damage) => {
-  let damageAdjustment = 0.0
+// const $CuriosApi = Java.loadClass("top.theillusivec4.curios.api.CuriosApi")
 
-  if (AStages.playerHasStage(player, "damage_control")) {
-    const healthPercent = player.health / player.maxHealth
-    if (healthPercent <= 0.25) {
-      damageAdjustment -= 0.25
-    } else if (healthPercent <= 0.5) {
-      damageAdjustment -= 0.1
+const getPlayerDamageModifier = (damageSource, player) => {
+  let damageModifier = 1.0
+
+  if (damageSource.getType() !== "fall") {
+    if (AStages.playerHasStage(player, "damage_control")) {
+      let healthPercent = player.health / player.maxHealth
+      if (healthPercent <= 0.25) {
+        damageModifier -= 0.25
+      } else if (healthPercent <= 0.5) {
+        damageModifier -= 0.1
+      }
     }
-  }
 
-  if (AStages.playerHasStage(player, "iron_will")) {
-    const negativeEffectsOnPlayer = Math.min(countNegativeEffects(player), 5)
-    damageAdjustment -= negativeEffectsOnPlayer * 0.03
-  }
-
-  if (damageAdjustment != 0.0) {
-    return damage * (1 + damageAdjustment)
+    if (AStages.playerHasStage(player, "iron_will")) {
+      let negativeEffectsOnPlayer = Math.min(countNegativeEffects(player), 5)
+      damageModifier -= negativeEffectsOnPlayer * 0.03
+    }
   } else {
-    return damage
+    // $CuriosApi.getCuriosInventory(player).ifPresent((handler) => {
+    //   if (handler.findFirstCurio("meatsalad:prismatic_feather").isPresent()) {
+    //     damageModifier = 0.0
+    //   } else if (handler.findFirstCurio("meatsalad:gilded_feather").isPresent()) {
+    //     damageModifier -= 0.5
+    //   }
+    // })
   }
+
+  return damageModifier
 }
 
 const DAMAGE_CAP_BOSS_EXCLUSIONS = new Set(["minecraft:ender_dragon", "minecraft:wither"])
 
 EntityEvents.beforeHurt((event) => {
-  const entity = event.entity
+  let entity = event.entity
   if (!entity.isLiving()) return
+  let entityType = event.entity.type + ""
 
   let incomingDamage = event.damage
   let outgoingDamage = incomingDamage
@@ -147,16 +158,21 @@ EntityEvents.beforeHurt((event) => {
 
   if (entity.isPlayer()) {
     // Additional player defense here
-    outgoingDamage = modifyDamageToPlayer(entity, outgoingDamage)
+    let damageModifier = getPlayerDamageModifier(event.source, entity)
+    if (damageModifier === 0.0) {
+      event.cancel()
+      return
+    }
+    outgoingDamage *= damageModifier
   } else {
     // Handle boss damage caps
     if (
       // Exclude /kill (generic_kill), void damage (out_of_world), and world border damage
       !event.source["is(net.minecraft.tags.TagKey)"]("minecraft:bypasses_invulnerability") &&
       // Entity type must be one of the bosses
-      global.bosses.has(event.entity.type + "") &&
+      global.bosses.has(entityType) &&
       // Entity type must be a boss that isn't excluded from damage caps
-      !DAMAGE_CAP_BOSS_EXCLUSIONS.has(event.entity.type)
+      !DAMAGE_CAP_BOSS_EXCLUSIONS.has(entityType)
     ) {
       let maxHp = entity.maxHealth
 
@@ -180,26 +196,26 @@ const $MagicData = Java.loadClass("io.redspace.ironsspellbooks.api.magic.MagicDa
 
 const onPlayerHurt = (player, damage) => {
   if (AStages.playerHasStage(player, "mp_rage")) {
-    const playerMagicData = $MagicData.getPlayerMagicData(player)
+    let playerMagicData = $MagicData.getPlayerMagicData(player)
     playerMagicData.addMana(damage)
   }
 }
 
 EntityEvents.afterHurt((event) => {
-  const entity = event.entity
-  const damageSource = event.source
+  let entity = event.entity
+  let damageSource = event.source
   if (entity.isPlayer()) {
     onPlayerHurt(entity, event.damage)
   }
 
   // Check if the true attacker exists and is a player
   if (damageSource.actual && damageSource.actual.isPlayer()) {
-    const player = damageSource.actual
-    const damageSourceType = getDamageType(damageSource)
+    let player = damageSource.actual
+    let damageSourceType = getDamageType(damageSource)
 
     if (AStages.playerHasStage(player, "bowmaster_surge") && damageSourceType == DAMAGE_TYPES.RANGED) {
       if (player.hasEffect("meatsalad:bowmaster_surge")) {
-        const currentAmplifier = player.getEffect("meatsalad:bowmaster_surge").getAmplifier()
+        let currentAmplifier = player.getEffect("meatsalad:bowmaster_surge").getAmplifier()
         if (currentAmplifier < 4) {
           player.potionEffects.add(
             "meatsalad:bowmaster_surge",

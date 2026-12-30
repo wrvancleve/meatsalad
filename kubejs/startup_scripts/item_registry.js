@@ -198,6 +198,37 @@ StartupEvents.registry("item", (event) => {
   createItem("zenith_stone", "epic")
   // createItem("tachyon", "epic")
 
+  // createItem("veinseeker_charm", "rare")
+  //   .maxStackSize(1)
+  //   .tag("curios:charm")
+  //   .attachCuriosCapability(
+  //     CuriosJSCapabilityBuilder.create()
+  //       .modifyFortuneLevel((ctx, loot, stack) => 1)
+  //       .addAttribute(
+  //         "minecraft:generic.max_health",
+  //         "meatsalad:veinseeker_charm_missing_speed",
+  //         0.3,
+  //         "add_multiplied_base"
+  //       )
+  //       .curioTick((slotContext, stack) => {
+  //         const wearer = typeof slotContext.entity === "function" ? slotContext.entity() : slotContext.entity
+  //         if (!wearer || wearer.level.clientSide || wearer.level.time % 20 !== 0) return
+
+  //         // Grant Night Vision everywhere except when submerged in water or lava
+  //         if (!wearer.isInWaterOrBubble() && !wearer.isInLava()) {
+  //           wearer.potionEffects.add("minecraft:night_vision", 300, 0, false, false)
+  //         }
+  //       })
+  //       .onUnequip((slotContext, oldStack, newStack) => {
+  //         const entity = slotContext.entity()
+  //         if (entity && !entity.level.clientSide) {
+  //           entity.removeEffect("minecraft:night_vision")
+  //         }
+  //       })
+  //   )
+  // createItem("gilded_feather", "rare").maxStackSize(1).tag("curios:charm")
+  // createItem("prismatic_feather", "rare").maxStackSize(1).tag("curios:charm")
+
   // Essence Upgrade Items
   /*
   createItem("ascendant_tome", "rare", false, "Tome of Ascendance")

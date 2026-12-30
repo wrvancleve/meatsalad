@@ -98,7 +98,9 @@
         "weight": 10,
         "minCount": 1,
         "maxCount": 1
-      },
+      }
+    ],
+    "creature": [
       {
         "type": "legendary_monsters:skeloraptor",
         "weight": 10,
@@ -106,7 +108,6 @@
         "maxCount": 1
       }
     ],
-    "creature": [],
     "ambient": [],
     "water_creature": [],
     "water_ambient": [],

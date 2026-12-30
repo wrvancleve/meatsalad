@@ -8,6 +8,7 @@
 		id: "endrem:magical_eye"
 	}
 	id: "054122EF36C6BBCA"
+	images: [ ]
 	order_index: 0
 	quest_links: [
 		{

@@ -5,7 +5,7 @@ preventDespawnIfNamed = true
 [goblinTrader]
 	# The chance out of one hundred that the trader will spawn in the over world
 	# Valid range: 1 to 100 (inclusive)
-	traderSpawnChance = 25
+	traderSpawnChance = 10
 	# The amount of ticks to wait before trying to spawn a trader again if the spawn failed
 	# Valid range: 1 to 2147483647 (inclusive)
 	spawnInterval = 12000
@@ -89,7 +89,7 @@ preventDespawnIfNamed = true
 [veinGoblinTrader]
 	# The chance out of one hundred that the trader will spawn in the over world
 	# Valid range: 1 to 100 (inclusive)
-	traderSpawnChance = 25
+	traderSpawnChance = 10
 	# The amount of ticks to wait before trying to spawn a trader again if the spawn failed
 	# Valid range: 1 to 2147483647 (inclusive)
 	spawnInterval = 12000

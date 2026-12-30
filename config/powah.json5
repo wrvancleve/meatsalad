@@ -48,60 +48,60 @@
 		},
 		"magmators": {
 			"capacities": {
-				"starter": 20000,
-				"basic": 80000,
-				"hardened": 200000,
-				"blazing": 800000,
-				"niotic": 2000000,
-				"spirited": 8000000,
-				"nitro": 40000000
+				"starter": 40000,
+				"basic": 160000,
+				"hardened": 400000,
+				"blazing": 1600000,
+				"niotic": 4000000,
+				"spirited": 16000000,
+				"nitro": 80000000
 			},
 			"transfer_rates": {
-				"starter": 80,
-				"basic": 320,
-				"hardened": 800,
-				"blazing": 3200,
-				"niotic": 8000,
-				"spirited": 32000,
-				"nitro": 160000
+				"starter": 160,
+				"basic": 640,
+				"hardened": 1600,
+				"blazing": 6400,
+				"niotic": 16000,
+				"spirited": 64000,
+				"nitro": 32000
 			},
 			"generation_rates": {
-				"starter": 20,
-				"basic": 80,
-				"hardened": 200,
-				"blazing": 800,
-				"niotic": 2000,
-				"spirited": 8000,
-				"nitro": 40000
+				"starter": 40,
+				"basic": 160,
+				"hardened": 400,
+				"blazing": 1600,
+				"niotic": 4000,
+				"spirited": 16000,
+				"nitro": 80000
 			}
 		},
 		"reactors": {
 			"capacities": {
-				"starter": 250000,
-				"basic": 1000000,
-				"hardened": 2500000,
-				"blazing": 10000000,
-				"niotic": 25000000,
-				"spirited": 100000000,
-				"nitro": 500000000
+				"starter": 750000,
+				"basic": 3000000,
+				"hardened": 7500000,
+				"blazing": 30000000,
+				"niotic": 75000000,
+				"spirited": 300000000,
+				"nitro": 1500000000
 			},
 			"transfer_rates": {
-				"starter": 1000,
-				"basic": 4000,
-				"hardened": 10000,
-				"blazing": 40000,
-				"niotic": 100000,
-				"spirited": 400000,
-				"nitro": 2000000
+				"starter": 3000,
+				"basic": 12000,
+				"hardened": 30000,
+				"blazing": 120000,
+				"niotic": 300000,
+				"spirited": 1200000,
+				"nitro": 6000000
 			},
 			"generation_rates": {
-				"starter": 250,
-				"basic": 1000,
-				"hardened": 2500,
-				"blazing": 10000,
-				"niotic": 25000,
-				"spirited": 100000,
-				"nitro": 500000
+				"starter": 750,
+				"basic": 3000,
+				"hardened": 7500,
+				"blazing": 30000,
+				"niotic": 75000,
+				"spirited": 300000,
+				"nitro": 1500000
 			}
 		},
 		"solar_panels": {
@@ -135,31 +135,31 @@
 		},
 		"thermo_generators": {
 			"capacities": {
-				"starter": 20000,
-				"basic": 80000,
-				"hardened": 200000,
-				"blazing": 800000,
-				"niotic": 2000000,
-				"spirited": 8000000,
-				"nitro": 40000000
+				"starter": 40000,
+				"basic": 160000,
+				"hardened": 400000,
+				"blazing": 1600000,
+				"niotic": 4000000,
+				"spirited": 16000000,
+				"nitro": 80000000
 			},
 			"transfer_rates": {
-				"starter": 80,
-				"basic": 320,
-				"hardened": 800,
-				"blazing": 3200,
-				"niotic": 8000,
-				"spirited": 32000,
-				"nitro": 160000
+				"starter": 160,
+				"basic": 640,
+				"hardened": 1600,
+				"blazing": 6400,
+				"niotic": 16000,
+				"spirited": 64000,
+				"nitro": 320000
 			},
 			"generation_rates": {
-				"starter": 20,
-				"basic": 60,
-				"hardened": 100,
-				"blazing": 200,
-				"niotic": 400,
-				"spirited": 800,
-				"nitro": 2000
+				"starter": 40,
+				"basic": 120,
+				"hardened": 200,
+				"blazing": 400,
+				"niotic": 800,
+				"spirited": 1600,
+				"nitro": 4000
 			}
 		}
 	},

@@ -573,7 +573,7 @@ CUSTOM_LOOT.poolGroups = {
   },
   injections: {
     wither: [
-      // ItemLootPool("minecraft:nether_star"),
+      ItemLootPool("minecraft:nether_star"),
       CUSTOM_LOOT.pools.endEyes.wither(),
       CUSTOM_LOOT.pools.hearts.yellow(),
       CUSTOM_LOOT.pools.meritCoin.guaranteed(),

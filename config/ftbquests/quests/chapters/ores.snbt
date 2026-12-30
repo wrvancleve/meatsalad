@@ -7,6 +7,7 @@
 		id: "minecraft:coal_ore"
 	}
 	id: "03A4B2A3EA34F3DD"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
