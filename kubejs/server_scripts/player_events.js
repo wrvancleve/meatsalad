@@ -64,6 +64,7 @@ const advanceProgression = (server, progression) => {
 
 PlayerEvents.loggedIn((event) => {
   const player = event.player
+  const level = event.level
   if (!player.isOnScoreboardTeam("Meat")) {
     event.server.runCommandSilent(`team join Meat ${player.username}`)
   }
@@ -74,6 +75,22 @@ PlayerEvents.loggedIn((event) => {
   if (!playerData.getBoolean("classInitialized")) {
     PufferfishSkills.setLevel(player, "meatsalad:class", 1)
     playerData.putBoolean("classInitialized", true)
+  }
+
+  if (level.dimension != "minecraft:overworld" || getActiveLunarEvent(level) !== "blue") {
+    revertBlueMoonBuffs(player)
+  } else {
+    applyBlueMoonBuffs(player)
+  }
+})
+
+PlayerEvents.respawned((event) => {
+  const player = event.player
+  const level = player.level
+  if (level.dimension != "minecraft:overworld" || getActiveLunarEvent(level) !== "blue") {
+    revertBlueMoonBuffs(player)
+  } else {
+    applyBlueMoonBuffs(player)
   }
 })
 

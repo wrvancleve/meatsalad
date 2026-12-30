@@ -1,3 +1,37 @@
+const TICKS_PER_DAY = 24000
+const UNLOCK_DAY = 120
+const BLOOD_MOON_ONLY_MOBS = [
+  "mutantmonsters:mutant_creeper",
+  "mutantmonsters:mutant_skeleton",
+  "mutantmonsters:mutant_zombie",
+  "mutantmonsters:mutant_enderman",
+]
+
+EntityEvents.checkSpawn((event) => {
+  let { entity, level } = event
+  let spawnType = event.type + ""
+  let entityType = entity.type + ""
+
+  if (level.isClientSide()) return
+
+  if (BLOOD_MOON_ONLY_MOBS.includes(entityType)) {
+    // Only restrict NATURAL world spawns (allows spawners, spawn eggs, commands, etc.)
+    if (spawnType !== "NATURAL") {
+      return
+    }
+
+    let currentDay = Math.floor(level.getDayTime() / TICKS_PER_DAY)
+    if (currentDay < UNLOCK_DAY) {
+      event.cancel()
+      return
+    }
+
+    if (getActiveLunarEvent(event.level) !== "blood") {
+      event.cancel()
+    }
+  }
+})
+
 EntityEvents.death((event) => {
   let { entity, server } = event
   let entityType = entity.type + ""

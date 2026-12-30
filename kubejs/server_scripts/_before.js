@@ -401,3 +401,81 @@ const END_EYES = [
   "undead",
   "wither",
 ]
+
+const EnhancedCelestials = Java.loadClass("dev.corgitaco.enhancedcelestials2core.EnhancedCelestials")
+const BLOOD_MOON_IDS = [
+  "enhancedcelestials2defaultlunarevents:blood_moon",
+  "enhancedcelestials2defaultlunarevents:super_blood_moon",
+]
+const BLUE_MOON_IDS = [
+  "enhancedcelestials2defaultlunarevents:blue_moon",
+  "enhancedcelestials2defaultlunarevents:super_blue_moon",
+]
+
+const getLunarEvent = (level) => {
+  let worldDataOpt = EnhancedCelestials.lunarForecastWorldData(level)
+  if (!worldDataOpt || !worldDataOpt.isPresent()) {
+    return false
+  }
+
+  let eventHolder = worldDataOpt.get().currentLunarEventHolder()
+  if (eventHolder == null || !eventHolder.unwrapKey().isPresent()) {
+    return false
+  }
+
+  let eventId = String(eventHolder.unwrapKey().get().location())
+  if (BLOOD_MOON_IDS.includes(eventId)) {
+    return "blood"
+  } else if (BLUE_MOON_IDS.includes(eventId)) {
+    return "blue"
+  } else {
+    return "none"
+  }
+}
+
+const getActiveLunarEvent = (level) => {
+  let totalTime = level.getDayTime()
+  let dayTime = totalTime % 24000
+
+  // 1. Fast exit if daytime or not a full moon phase
+  if (dayTime < 12500 || level.getMoonPhase() !== 0) {
+    return "none"
+  }
+
+  let currentDay = Math.floor(totalTime / 24000)
+  let lData = level.persistentData
+
+  // 2. Return cached event string if already checked tonight
+  if (lData.contains("moonCheckDay") && lData.getInt("moonCheckDay") === currentDay) {
+    return lData.getString("moonEventType")
+  }
+
+  // 3. Run mod class check once for tonight and save the event string
+  let eventType = getLunarEvent(level) // 'blue', 'blood', or 'none'
+  lData.putInt("moonCheckDay", currentDay)
+  lData.putString("moonEventType", eventType)
+
+  return eventType
+}
+
+const BLUE_MOON_BUFFS = [
+  { id: "meatsalad:blue_moon_luck_boost", attribute: "minecraft:generic.luck", value: 10, operation: "add_value" },
+  {
+    id: "meatsalad:blue_moon_exp_boost",
+    attribute: "apothic_attributes:experience_gained",
+    value: 3,
+    operation: "add_value",
+  },
+]
+
+const applyBlueMoonBuffs = (player) => {
+  BLUE_MOON_BUFFS.forEach((buff) => {
+    player.modifyAttribute(buff.attribute, buff.id, buff.value, buff.operation)
+  })
+}
+
+const revertBlueMoonBuffs = (player) => {
+  BLUE_MOON_BUFFS.forEach((buff) => {
+    player.removeAttribute(buff.attribute, buff.id)
+  })
+}

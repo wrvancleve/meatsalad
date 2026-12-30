@@ -1,0 +1,43 @@
+{
+  "type": "enhancedcelestials2core:mob_spawn_settings",
+  "settings": {
+    "spawn_settings": {
+      "spawn_costs": {},
+      "spawners": {
+        "ambient": [],
+        "axolotls": [],
+        "creature": [],
+        "misc": [],
+        "monster": [
+          {
+            "type": "mutantmonsters:mutant_creeper",
+            "weight": 30,
+            "minCount": 1,
+            "maxCount": 1
+          },
+          {
+            "type": "mutantmonsters:mutant_enderman",
+            "weight": 30,
+            "minCount": 1,
+            "maxCount": 1
+          },
+          {
+            "type": "mutantmonsters:mutant_skeleton",
+            "weight": 30,
+            "minCount": 1,
+            "maxCount": 1
+          },
+          {
+            "type": "mutantmonsters:mutant_zombie",
+            "weight": 30,
+            "minCount": 1,
+            "maxCount": 1
+          }
+        ],
+        "underground_water_creature": [],
+        "water_ambient": [],
+        "water_creature": []
+      }
+    }
+  }
+}
