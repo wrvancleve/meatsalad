@@ -39,9 +39,9 @@
       "enchantment_value": 15,
       "harvest_speed": 10,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_crimson_steel_tools",
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
-        "name": "crimson_steel"
+        "name": "netherite"
       },
       "magic_armor": 4,
       "magic_damage": 4,
@@ -123,9 +123,9 @@
         "value": 1.5
       },
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_crimson_steel_tools",
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
         "level_hint": "4",
-        "name": "crimson_steel"
+        "name": "netherite"
       },
       "rarity": {
         "operation": "ADD",

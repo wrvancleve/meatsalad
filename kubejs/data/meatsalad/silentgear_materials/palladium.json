@@ -39,9 +39,9 @@
       "enchantment_value": 16,
       "harvest_speed": 13,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
-        "level_hint": "4",
-        "name": "netherite"
+        "incorrect_blocks_for_tool": "c:incorrect_for_allthemodium_tool",
+        "level_hint": "5",
+        "name": "palladium"
       },
       "magic_armor": 8,
       "magic_damage": 6,

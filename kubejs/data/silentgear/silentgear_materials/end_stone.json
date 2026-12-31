@@ -38,9 +38,9 @@
       "enchantment_value": 10.0,
       "harvest_speed": 7.0,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_end_stone_tools",
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_stone_tool",
         "level_hint": "1",
-        "name": "end_stone"
+        "name": "stone"
       },
       "magic_armor": 6.0,
       "magic_damage": 3.0,

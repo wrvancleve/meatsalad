@@ -39,9 +39,9 @@
       "enchantment_value": 22,
       "harvest_speed": 15,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
-        "level_hint": "4",
-        "name": "netherite"
+        "incorrect_blocks_for_tool": "c:incorrect_for_vibranium_tool",
+        "level_hint": "6",
+        "name": "vibranium"
       },
       "magic_armor": 12,
       "magic_damage": 7,

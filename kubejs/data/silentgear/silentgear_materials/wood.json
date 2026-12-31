@@ -3,10 +3,7 @@
   "parent": "silentgear:empty",
   "crafting": {
     "can_salvage": true,
-    "categories": [
-      "organic",
-      "wood"
-    ],
+    "categories": ["organic", "wood"],
     "gear_type_blacklist": [],
     "ingredient": {
       "tag": "minecraft:planks"
@@ -43,7 +40,7 @@
       "enchantment_value": 15.0,
       "harvest_speed": 2.0,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_wood_tools",
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_wooden_tool",
         "level_hint": "0",
         "name": "wood"
       },

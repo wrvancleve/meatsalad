@@ -3,10 +3,7 @@
   "parent": "silentgear:empty",
   "crafting": {
     "can_salvage": true,
-    "categories": [
-      "metal",
-      "advanced"
-    ],
+    "categories": ["metal", "advanced"],
     "gear_type_blacklist": [],
     "ingredient": {
       "tag": "c:ingots/blaze_gold"
@@ -42,9 +39,9 @@
       "enchantment_value": 25,
       "harvest_speed": 15.0,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_blaze_gold_tools",
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
-        "name": "blaze_gold"
+        "name": "iron"
       },
       "magic_armor": 8,
       "magic_damage": 5.0,
@@ -102,9 +99,9 @@
         "value": 2.0
       },
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_blaze_gold_tools",
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
-        "name": "blaze_gold"
+        "name": "iron"
       },
       "magic_damage": {
         "operation": "ADD",

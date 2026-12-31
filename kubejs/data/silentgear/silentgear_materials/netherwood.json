@@ -41,9 +41,9 @@
       "enchantment_value": 13.0,
       "harvest_speed": 2.0,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_netherwood_tools",
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_wooden_tool",
         "level_hint": "0",
-        "name": "netherwood"
+        "name": "wood"
       },
       "magic_armor": 6.0,
       "projectile_accuracy": 0.8,

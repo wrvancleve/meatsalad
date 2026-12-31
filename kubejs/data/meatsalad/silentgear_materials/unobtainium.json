@@ -39,9 +39,9 @@
       "enchantment_value": 18,
       "harvest_speed": 16,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "minecraft:incorrect_for_netherite_tool",
-        "level_hint": "4",
-        "name": "netherite"
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
       },
       "magic_armor": 16,
       "magic_damage": 8,

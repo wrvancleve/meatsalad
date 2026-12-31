@@ -39,9 +39,9 @@
       "enchantment_value": 30,
       "harvest_speed": 29.0,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_azure_electrum_tools",
-        "level_hint": "4",
-        "name": "azure_electrum"
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
       },
       "magic_armor": 20,
       "magic_damage": 10,
@@ -119,9 +119,9 @@
         "value": 0.05
       },
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_azure_electrum_tools",
-        "level_hint": "4",
-        "name": "azure_electrum"
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
       },
       "traits": [
         {

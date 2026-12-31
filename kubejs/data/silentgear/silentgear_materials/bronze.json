@@ -39,9 +39,9 @@
       "enchantment_value": 12.0,
       "harvest_speed": 6.0,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_bronze_tools",
+        "incorrect_blocks_for_tool": "minecraft:incorrect_for_iron_tool",
         "level_hint": "2",
-        "name": "bronze"
+        "name": "iron"
       },
       "magic_armor": 4,
       "magic_damage": 1.0,

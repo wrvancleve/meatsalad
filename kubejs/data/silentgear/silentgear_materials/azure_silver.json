@@ -38,9 +38,9 @@
       "enchantment_value": 28,
       "harvest_speed": 19.0,
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_azure_silver_tools",
-        "level_hint": "3",
-        "name": "azure_silver"
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
       },
       "magic_armor": 12,
       "magic_damage": 7.0,
@@ -95,9 +95,9 @@
         "value": 2.5
       },
       "harvest_tier": {
-        "incorrect_blocks_for_tool": "silentgear:incorrect_for_azure_silver_tools",
-        "level_hint": "3",
-        "name": "azure_silver"
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
       },
       "magic_damage": {
         "operation": "ADD",
