@@ -54,7 +54,7 @@
             },
             {
               "type": "gateways:gear_set",
-              "gear_set": "apotheosis:pinnacle/enchanted_netherite"
+              "gear_set": "meatsalad:pinnacle/enchanted_diamond"
             },
             {
               "type": "apotheosis:affix",
@@ -98,7 +98,7 @@
             },
             {
               "type": "gateways:gear_set",
-              "gear_set": "apotheosis:pinnacle/ranged/enchanted_netherite"
+              "gear_set": "meatsalad:pinnacle/ranged/enchanted_diamond"
             },
             {
               "type": "apotheosis:affix",
@@ -125,7 +125,7 @@
             },
             {
               "type": "gateways:gear_set",
-              "gear_set": "apotheosis:pinnacle/ranged/enchanted_netherite"
+              "gear_set": "meatsalad:pinnacle/ranged/enchanted_diamond"
             },
             {
               "type": "apotheosis:affix",
@@ -151,7 +151,7 @@
             },
             {
               "type": "gateways:gear_set",
-              "gear_set": "apotheosis:pinnacle/enchanted_netherite"
+              "gear_set": "meatsalad:pinnacle/enchanted_diamond"
             },
             {
               "type": "apotheosis:affix",

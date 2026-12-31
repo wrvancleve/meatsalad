@@ -151,7 +151,7 @@
           "modifiers": [
             {
               "type": "gateways:gear_set",
-              "gear_set": "apotheosis:summit/netherite"
+              "gear_set": "apotheosis:summit/diamond"
             },
             {
               "type": "apotheosis:affix",
